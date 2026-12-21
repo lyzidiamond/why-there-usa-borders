@@ -1576,12 +1576,25 @@
     "reviewed": null
   },
   {
+    "id": "russo-american-convention-1824",
+    "name": "Russo-American Convention of 1824",
+    "date": "1824-04-17",
+    "type": "treaty",
+    "summary": "Russia and the United States agreed on 54°40′ N on the Northwest Coast: no American settlements north of it, and no Russian ones south of it.",
+    "sources": [
+      "https://en.wikisource.org/wiki/Saint_Petersburg_Convention_(1824)"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "anglo-russian-convention-1825",
     "name": "Anglo-Russian Convention",
     "date": "1825-02-28",
     "type": "treaty",
     "summary": "Set the boundary between Russian America and British North America along the panhandle's coastal mountains, then 141° W to the Arctic Ocean.",
-    "sources": [],
+    "sources": [
+      "https://avalon.law.yale.edu/19th_century/treatywi.asp"
+    ],
     "reviewed": null
   },
   {
@@ -1590,7 +1603,9 @@
     "date": "1867-03-30",
     "type": "treaty",
     "summary": "Russia sold Alaska to the United States for $7.2 million, with the 1825 boundaries.",
-    "sources": [],
+    "sources": [
+      "https://avalon.law.yale.edu/19th_century/treatywi.asp"
+    ],
     "reviewed": null
   },
   {
@@ -1599,8 +1614,9 @@
     "date": "1903-10-20",
     "type": "court_case",
     "summary": "An international tribunal settled the panhandle line, mostly in the United States' favor. Canada got no outlet to the sea at the heads of the inlets.",
-    "verify": "The makeup of the tribunal and the vote.",
-    "sources": [],
+    "sources": [
+      "https://en.wikisource.org/wiki/Hay–Herbert_Treaty"
+    ],
     "reviewed": null
   },
   {
@@ -1743,8 +1759,10 @@
     "date": "1997-06-19",
     "type": "court_case",
     "summary": "Settled whether Alaska or the federal government owns submerged lands off the Arctic coast, including in the National Petroleum Reserve and the Arctic National Wildlife Refuge.",
-    "verify": "The date and the scope of the holding.",
-    "sources": [],
+    "verify": "The scope of the holding. The date is confirmed.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/521/1"
+    ],
     "reviewed": null
   },
   {
@@ -1841,7 +1859,9 @@
     "date": "1958-07-07",
     "type": "act",
     "summary": "Admitted Alaska as a state (January 3, 1959) and extended the Submerged Lands Act to it.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-72/pdf/STATUTE-72-Pg339.pdf"
+    ],
     "reviewed": null
   },
   {

@@ -80,6 +80,10 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
   - Borders: AL-GA-line
   - Look at: letters and reports of the 1802 commissioners (for the United States: James Madison, Albert Gallatin and Levi Lincoln); *American State Papers: Public Lands*
 
+- [ ] **Why 54°40′ and 141° for Alaska?** The [1824](https://en.wikisource.org/wiki/Saint_Petersburg_Convention_(1824)) and [1825](https://avalon.law.yale.edu/19th_century/treatywi.asp) treaties (the 1867 purchase treaty quotes the 1825 line) name the lines but don't explain them in the parts we've read.
+  - Borders: AK-CAN-panhandle, AK-CAN-141st-meridian
+  - Look at: the negotiators' letters, 1822–25 (John Quincy Adams, Henry Middleton, Stratford Canning), including those printed for the 1903 tribunal
+
 ### Confirms a fact
 - [ ] **When did Iowa's voters reject the smaller state?** We say twice, in 1845.
   - Borders: IA-MN

@@ -565,7 +565,7 @@
         "segment_id": "AK-CAN-panhandle",
         "anchor": [-132.0, 57.0],
         "physical": { "type": "mixed", "name": "Coast-range line around the Alaska panhandle (1903 tribunal)" },
-        "agreements": ["anglo-russian-convention-1825", "alaska-boundary-tribunal-1903"],
+        "agreements": ["anglo-russian-convention-1825", "alaska-boundary-tribunal-1903", "russo-american-convention-1824"],
         "established": "1903-10-20",
         "summary": "The 1825 treaty described the panhandle's line by mountains that didn't line up as expected. The Klondike gold rush made the dispute urgent, and a 1903 tribunal sided mostly with the United States.",
         "points": [
@@ -575,7 +575,7 @@
           "The panhandle stayed American, with no Canadian ports on the coast."
         ],
         "tags": ["treaty-with-britain", "gold-rush", "mountains", "boundary-dispute", "water-access"],
-        "verify": "The tribunal's makeup (3 US, 2 Canadian, 1 British) and Alverstone's vote."
+        "verify": "That two of the three members Britain appointed were Canadian. The 3–3 makeup and the 4–2 vote, with Alverstone in the majority, are confirmed."
       }
     ]
   },
