@@ -553,7 +553,8 @@
         "established": "1825-02-28",
         "summary": "Russia and Britain set the 141st meridian as the line between Russian America and British territory in 1825. The United States inherited it when it bought Alaska in 1867.",
         "points": [
-          "The 1825 treaty ran the line from Mount St. Elias north to the Arctic Ocean along 141° W.",
+          "The 1825 treaty ran the line along 141° W, from the coastal mountains north to the Arctic Ocean.",
+          "Russia had proposed 139° W. In December 1824 the British foreign secretary, George Canning, asked for 141° because it 'falls more directly on Mount Elias'.",
           "The 1867 purchase cost $7.2 million.",
           "The Klondike gold rush (1896–99) happened in Canada, just east of the line, but most prospectors came through Alaska.",
           "Surveyors marked and cleared the line in 1907–13."
@@ -565,11 +566,14 @@
         "segment_id": "AK-CAN-panhandle",
         "anchor": [-132.0, 57.0],
         "physical": { "type": "mixed", "name": "Coast-range line around the Alaska panhandle (1903 tribunal)" },
-        "agreements": ["anglo-russian-convention-1825", "alaska-boundary-tribunal-1903", "russo-american-convention-1824"],
+        "agreements": ["anglo-russian-convention-1825", "alaska-boundary-tribunal-1903", "russo-american-convention-1824", "russian-american-company-charter-1799", "russian-ukase-1821"],
         "established": "1903-10-20",
         "summary": "The 1825 treaty described the panhandle's line by mountains that didn't line up as expected. The Klondike gold rush made the dispute urgent, and a 1903 tribunal sided mostly with the United States.",
         "points": [
+          "Russia's 1799 charter for the Russian-American Company started at 55° N. In 1821 the czar claimed the coast down to 51° N, and the United States and Britain objected.",
+          "In the 1824 talks, Russia insisted on going back to 55°. That line cut off the southern tip of Prince of Wales Island, so it was moved to 54°40′ to keep the whole island Russian.",
           "The 1825 treaty put the line along the coastal mountains, no more than 10 marine leagues from the sea.",
+          "Russia insisted on the mainland strip to protect its island trading posts. Its negotiators wrote in 1824 that without it, the Russian-American Company 'would have no means of sustaining its establishments'.",
           "Canada argued for a line that would give it ports at the heads of the inlets, such as Skagway, the gateway to the Klondike.",
           "A six-member tribunal decided in 1903. The deciding vote was cast by the British member, Lord Alverstone, which infuriated Canadians.",
           "The panhandle stayed American, with no Canadian ports on the coast."

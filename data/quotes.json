@@ -263,5 +263,75 @@
     "text": "Congress opted to divide the territory's rich southern tier equally, establishing a line that was extended due south from what was then the northwest corner of Washington County to the Gulf of Mexico.",
     "segments": [],
     "agreements": []
+  },
+  {
+    "id": "stein-ak-intro-already-set",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "18",
+    "text": "Alaska's current borders were already set when the United States purchased Alaska from Russia in 1867.",
+    "segments": [
+      "AK-CAN-141st-meridian"
+    ],
+    "agreements": [
+      "alaska-purchase-1867"
+    ]
+  },
+  {
+    "id": "stein-ak-southeast-1821-claim",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "19–20",
+    "text": "In 1821, the Russian-American Company, a fur trading corporation operating under a charter from the czar, laid claim to all the land along the Alaskan coast north of the 51st parallel.",
+    "segments": [
+      "AK-CAN-panhandle"
+    ],
+    "agreements": [
+      "russian-ukase-1821"
+    ]
+  },
+  {
+    "id": "stein-ak-southeast-joint-claimants",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "19–20",
+    "text": "To counter the Russian claim, the United States and England ... became joint claimants of a huge area of land known then as the Oregon Country. They claimed the northern border of the Oregon Country to be the 55th parallel.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-ak-southeast-5440",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "19–20",
+    "text": "The first of these agreements, which was with the United States, set the southern border of Russian Alaska at 54°40′—an adjustment that preserved all of Queen Charlotte Sound and the port of Vancouver.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-ak-east-1825-strip",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "20",
+    "text": "Russia's agreement with England over Alaska ... gave Russia access as far east as the 141st meridian but withdrew its southern boundary back to the 60th parallel. With one important exception ... Russian Alaska kept the strip of land between the coast and the nearby mountains all the way down to Ketchikan, at the 55th parallel.",
+    "segments": [
+      "AK-CAN-panhandle"
+    ],
+    "agreements": [
+      "anglo-russian-convention-1825"
+    ]
+  },
+  {
+    "id": "stein-ak-east-midpoint",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "20",
+    "text": "The southern edge of Alaska forms a long arc, much of it protected by barrier islands. These barrier islands create safe harbors for ships and fishing boats, and those snug harbors are what the Russians most wanted. With this fact in mind, we can find the reason why Alaska's straight line eastern border is located at 141° W longitude. If one bisects that segment of Alaska's coastal arc in which there are barrier islands (the segment from the Sitkinak Strait, on the west, to Ketchikan, on the east), the midpoint will be approximately the 141st meridian.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-ak-east-st-elias",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "20",
+    "text": "Plus, Mount St. Elias, the second highest mountain in the US and Canada, presides over the Alaskan coast at the 141st meridian.",
+    "segments": [
+      "AK-CAN-141st-meridian"
+    ],
+    "agreements": []
   }
 ]

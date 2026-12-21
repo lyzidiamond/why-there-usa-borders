@@ -1576,13 +1576,36 @@
     "reviewed": null
   },
   {
+    "id": "russian-american-company-charter-1799",
+    "name": "Russian-American Company charter",
+    "date": "1799-07-19",
+    "type": "charter",
+    "summary": "Emperor Paul I gave the company a 20-year monopoly on the American coast from 55° N north to the Bering Strait. Dated July 8 on Russia's calendar.",
+    "sources": [
+      "https://archive.org/details/proceedingsofala02alasuoft"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "russian-ukase-1821",
+    "name": "Russian decree (ukase) of 1821",
+    "date": "1821-09-16",
+    "type": "act",
+    "summary": "Emperor Alexander I reserved trade, whaling and fishing on the American coast north of 51° N for Russian subjects, and barred foreign ships from coming within 100 Italian miles. Dated September 4 on Russia's calendar.",
+    "sources": [
+      "https://archive.org/details/proceedingsofala02alasuoft"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "russo-american-convention-1824",
     "name": "Russo-American Convention of 1824",
     "date": "1824-04-17",
     "type": "treaty",
     "summary": "Russia and the United States agreed on 54°40′ N on the Northwest Coast: no American settlements north of it, and no Russian ones south of it.",
     "sources": [
-      "https://en.wikisource.org/wiki/Saint_Petersburg_Convention_(1824)"
+      "https://en.wikisource.org/wiki/Saint_Petersburg_Convention_(1824)",
+      "https://archive.org/details/proceedingsofala02alasuoft"
     ],
     "reviewed": null
   },
@@ -1593,7 +1616,8 @@
     "type": "treaty",
     "summary": "Set the boundary between Russian America and British North America along the panhandle's coastal mountains, then 141° W to the Arctic Ocean.",
     "sources": [
-      "https://avalon.law.yale.edu/19th_century/treatywi.asp"
+      "https://avalon.law.yale.edu/19th_century/treatywi.asp",
+      "https://archive.org/details/proceedingsofala02alasuoft"
     ],
     "reviewed": null
   },
