@@ -112,5 +112,33 @@
       "AZ-UT"
     ],
     "agreements": []
+  },
+  {
+    "id": "stein-equal-states",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "7",
+    "text": "… the commitment by Congress to the principle that all states should be created equal …",
+    "segments": [
+      "KS-OK",
+      "KS-NE",
+      "NE-SD-43rd-parallel",
+      "ND-SD",
+      "ND-CAN"
+    ],
+    "agreements": []
+  },
+  {
+    "id": "stein-prairie-states-height",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "7",
+    "text": "Though the borders of each of these states was finalized at a separate time, Congress located each with the result that all four of these prairie states have three degrees of height.",
+    "segments": [
+      "KS-OK",
+      "KS-NE",
+      "NE-SD-43rd-parallel",
+      "ND-SD",
+      "ND-CAN"
+    ],
+    "agreements": []
   }
 ]

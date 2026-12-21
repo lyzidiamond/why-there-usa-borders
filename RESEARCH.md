@@ -46,7 +46,18 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
   - Borders: KS-OK; also AZ-UT, which used 37° first, in 1850
   - Look at: the 1854 Kansas–Nebraska debates (*Congressional Globe*, 33rd Congress, 1st session); the Cherokee treaties of 1828 and 1835. [1854 act](https://avalon.law.yale.edu/19th_century/kanneb.asp)
 
+- [ ] **Did Congress set out to make states equal in size?** Stein says it was committed to the principle, and that Kansas, Nebraska, South Dakota and North Dakota were each given three degrees of height. The heights are right (the Dakotas are 2.94° and 3.06°), but the acts we've read only name the lines.
+  - Borders: KS-OK, KS-NE, NE-SD-43rd-parallel, ND-SD, ND-CAN; more as Stein's other sets come in
+  - Stein's second set (p. 8): Colorado, Wyoming and Montana are four degrees tall; Washington, Oregon, Colorado, Wyoming and the Dakotas are about seven degrees wide. The Colorado (1861) and Wyoming (1868) acts do set exactly 4° by 7°. The others' widths vary (Oregon, Washington and the Dakotas run from about 7° to 8° at their widest), and Montana's southwest corner dips below 45°.
+  - Look at: Jefferson's [1784 report on the western territory](https://avalon.law.yale.edu/18th_century/jeffrep1.asp), which proposed states two degrees tall; debates and committee reports on Kansas–Nebraska (1854), Nebraska (1864, 1882) and the Dakotas (1889)
+- [ ] **Why was Dakota Territory split in two?** Our story says Republicans wanted four senators instead of two. The [1889 act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/25/STATUTE-25-Pg676.pdf) gives the line but no reason.
+  - Borders: ND-SD
+  - Look at: *Congressional Record*, 50th Congress; petitions from Dakota Territory's own conventions
+
 ### Confirms a fact
 - [ ] **When did Iowa's voters reject the smaller state?** We say twice, in 1845.
   - Borders: IA-MN
   - Look at: Iowa historical society publications; Iowa's election records
+- [ ] **Was Idaho Territory created on March 3 or March 4, 1863?** Our entry for the act says March 4, but the Idaho–Washington borders say March 3.
+  - Borders: ID-WA-snake, ID-WA-meridian
+  - Look at: the act itself, 12 Stat. 808

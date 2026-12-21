@@ -1243,7 +1243,9 @@
     "date": "1867-03-01",
     "type": "act",
     "summary": "Admitted Nebraska, after a veto override, with the Missouri River on the east and its territory lines elsewhere.",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/13/STATUTE-13-Pg47.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1301,7 +1303,9 @@
     "date": "1889-02-22",
     "type": "act",
     "summary": "Provided for statehood for North and South Dakota, Montana and Washington, and divided Dakota Territory in two. The Dakotas were admitted on November 2, 1889.",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/25/STATUTE-25-Pg676.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1319,8 +1323,9 @@
     "date": "1882-03-28",
     "type": "act",
     "summary": "Moved the land between the Keya Paha/Niobrara rivers and 43° N from Dakota Territory to Nebraska.",
-    "verify": "The date and the area covered.",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/22/STATUTE-22-Pg35.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1338,7 +1343,9 @@
     "date": "1868-07-25",
     "type": "act",
     "summary": "Created Wyoming as a rectangle: 41°–45° N, and 27°–34° west of Washington.",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/15/STATUTE-15-Pg178.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1356,7 +1363,9 @@
     "date": "1861-02-28",
     "type": "act",
     "summary": "Created Colorado as a rectangle: 37°–41° N, and 25°–32° west of Washington.",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/12/STATUTE-12-Pg172.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1385,7 +1394,9 @@
     "date": "1853-03-02",
     "type": "act",
     "summary": "Split the part of Oregon Territory north of the Columbia River, and north of 46° east of the river's bend, off as Washington Territory.",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/10/STATUTE-10-Pg172.pdf"
+    ],
     "reviewed": null
   },
   {
