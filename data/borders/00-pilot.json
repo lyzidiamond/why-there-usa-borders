@@ -1,0 +1,482 @@
+[
+  {
+    "border_id": "OK-TX",
+    "states": [
+      "OK",
+      "TX"
+    ],
+    "split_at": [
+      [
+        -100.00053,
+        36.49972
+      ],
+      [
+        -100.00053,
+        34.5605
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "OK-TX-36-30",
+        "anchor": [
+          -101.5,
+          36.5
+        ],
+        "physical": {
+          "type": "parallel",
+          "name": "36°30′ north"
+        },
+        "agreements": [
+          "missouri-compromise-1820",
+          "texas-annexation-1845",
+          "compromise-1850"
+        ],
+        "established": "1850-09-09",
+        "summary": "The top of the Texas panhandle sits on 36°30′, the Missouri Compromise line between slave and free territory, because Texas sold everything north of it to the federal government in 1850.",
+        "points": [
+          "The terms of Texas's 1845 annexation brought back the Missouri Compromise line: no slavery in any state formed from Texas land north of 36°30′.",
+          "In the Compromise of 1850, Texas gave up its claims north of 36°30′ and west of the 103rd meridian in exchange for $10 million toward its debts.",
+          "That left a strip between Kansas (37°), New Mexico (103°) and the Cherokee Outlet (100°) that belonged to no state or territory: the Public Land Strip, or 'No Man's Land'.",
+          "In 1887 settlers there tried to organize their own 'Cimarron Territory'. Congress never recognized it.",
+          "The 1890 Organic Act attached the strip to Oklahoma Territory. That's why the panhandle belongs to Oklahoma and this line is Oklahoma's border with Texas."
+        ],
+        "narrative": "The top of the Texas panhandle runs along 36°30′, the same line that divided slave territory from free territory under the Missouri Compromise of 1820. When the Republic of Texas joined the Union in 1845, it claimed land far to the north and west, up to the headwaters of the Rio Grande and into present-day Colorado and Wyoming. Congress's joint resolution of annexation brought back the old compromise line: slavery would be banned in any state formed from Texas land north of 36°30′.\n\nThat made the land north of the line almost useless to Texas, and in the Compromise of 1850 the state gave it up. Texas was deeply in debt from its years as an independent republic. It gave up its claims north of 36°30′ and west of the 103rd meridian, and in return the federal government paid $10 million toward its debts. The panhandle's flat northern edge is the line of that deal.\n\nThe land north of the line had an odd history of its own. Kansas's southern border, set in 1854, was the 37th parallel. New Mexico ended at the 103rd meridian, and the Cherokee Outlet ended at the 100th. That left a strip 35 miles tall and 167 miles long that belonged to no state or territory. Known as 'No Man's Land' or the Public Land Strip, it had no courts, no land titles and no law except what cattlemen and squatters made themselves. Its settlers even tried to organize their own 'Cimarron Territory'. In 1890 Congress attached the strip to the new Oklahoma Territory. That's why Oklahoma has a panhandle, and why this border is Oklahoma's and not Kansas's.",
+        "tags": [
+          "slavery",
+          "graticule",
+          "congressional-equality",
+          "land-speculation"
+        ],
+        "verify": "Unconfirmed: the exact dimensions of the strip (about 35 × 167 miles).",
+        "sources": [
+          "https://www.okhistory.org/publications/enc/entry?entry=NO001",
+          "https://en.wikipedia.org/wiki/Oklahoma_panhandle"
+        ]
+      },
+      {
+        "segment_id": "OK-TX-100th-meridian",
+        "anchor": [
+          -100.0005,
+          35.5
+        ],
+        "physical": {
+          "type": "meridian",
+          "name": "100th meridian west"
+        },
+        "agreements": [
+          "adams-onis-1819",
+          "texas-annexation-1845",
+          "us-v-texas-1896"
+        ],
+        "established": "1819-02-22",
+        "summary": "One step in the Adams–Onís Treaty's staircase line, drawn in 1819 from a map that put the 100th meridian about 90 miles out of place.",
+        "points": [
+          "The treaty ran the boundary up the Red River to the 100th meridian, then due north to the Arkansas River.",
+          "It named John Melish's 1818 map as its reference, and that map put the meridian about 90 miles east of its true location.",
+          "In United States v. Texas (1896), the Supreme Court ruled that the treaty meant the true meridian, located by astronomy, not the line on Melish's map.",
+          "In 1927 the Court approved a final survey of the Red River boundary and the 100th meridian.",
+          "North of 36°30′ the same meridian becomes the eastern edge of the Oklahoma panhandle."
+        ],
+        "narrative": "This north–south line is one step of the staircase John Quincy Adams and the Spanish minister Luis de Onís drew across the continent in 1819. The treaty took the boundary west along the Red River to the 100th meridian, then 'due north' along that meridian to the Arkansas River. The diplomats meant to separate American land from Spanish Texas and New Mexico. Today only the piece between the Red River and 36°30′ is still a state line. North of that, the 100th meridian became the eastern edge of the Oklahoma panhandle and the old Public Land Strip.\n\nThe treaty named a specific map, John Melish's 1818 map of the United States, as the authority for the line. Melish had placed the 100th meridian and the Red River's branches about 90 miles off from their real positions. For most of the 1800s, surveyors and lawyers argued over whether the treaty meant the meridian on Melish's map or the real one on the ground, and over which branch of the Red River it started from.\n\nIn United States v. Texas (1896), the Supreme Court ruled that the treaty meant the real meridian, located by astronomy, not the line printed on Melish's map. Surveys still disagreed about exactly where that was, and in 1927 the Court approved a final survey of the Red River boundary and the 100th meridian, fixing the line where it runs now. The Panhandle and western Oklahoma are among the driest, emptiest farmland in the country. In the 1870s the geographer John Wesley Powell made the 100th meridian famous as the rough line west of which crops can't be grown without irrigation.",
+        "tags": [
+          "treaty-with-spain",
+          "graticule",
+          "surveying",
+          "survey-error",
+          "supreme-court",
+          "geography"
+        ],
+        "verify": "Unconfirmed: John Wesley Powell's link to the 100th meridian (well known, not checked here).",
+        "sources": [
+          "https://blogs.baylor.edu/texascollection/?p=5922",
+          "https://supreme.justia.com/cases/federal/us/162/1/"
+        ]
+      },
+      {
+        "segment_id": "OK-TX-red-river",
+        "anchor": [
+          -97.0,
+          33.85
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Red River (south bank)"
+        },
+        "agreements": [
+          "adams-onis-1819",
+          "us-v-texas-1896",
+          "oklahoma-v-texas-1926",
+          "red-river-compact-2000"
+        ],
+        "established": "1819-02-22",
+        "summary": "The Adams–Onís Treaty put the US–Spain line on the Red River's south bank, so the river belongs to Oklahoma. That small detail caused a century of disputes over land and oil.",
+        "points": [
+          "The 1819 treaty followed the Red River west to the 100th meridian and made the south bank the line.",
+          "Greer County: Texas said the North Fork was the 'real' Red River. In 1896 the Supreme Court chose the southern Prairie Dog Town Fork, which moved about 1.5 million acres to Oklahoma Territory.",
+          "An oil boom around Burkburnett in 1918–19 led to fights over the riverbed. In Oklahoma v. Texas (1923) the Court held that the boundary is the south bank, not the middle of the river.",
+          "The 2000 Red River Boundary Compact fixed the line at the vegetation line on the south bank, except around Lake Texoma."
+        ],
+        "narrative": "The Adams–Onís Treaty followed the Red River west from the 'Neutral Ground' near Louisiana to the 100th meridian. It also said American territory ran only to the river's south bank, so the river itself and its islands were American. That one detail has caused fights over this border ever since.\n\nThe first fight was over which river counted. West of present-day Vernon, Texas, the Red River splits into a North Fork and a southern Prairie Dog Town Fork. Texas said the North Fork was the real Red River and organized the land between the forks as Greer County, with Texas courts and Texas land grants. The federal government said the southern fork was the boundary. In United States v. Texas (1896), the Supreme Court sided with the federal government. Greer County, about 1.5 million acres with several thousand settlers, became part of Oklahoma Territory.\n\nThe second fight was over oil. In 1918–1919 a gusher in the Burkburnett field drew wildcatters onto the Red River's sandbars. Texas, Oklahoma and the federal government (which had title to Native lands north of the river) all claimed the riverbed. In Oklahoma v. Texas (1923, final decree 1926), the Supreme Court confirmed that the boundary was the south bank, the edge of the 'cut bank' where vegetation begins, not the middle of the river. Federal surveyors then marked that wandering line in detail.\n\nA river bank moves, so arguments kept coming. In 2000 the two states signed the Red River Boundary Compact. It fixed the line at the vegetation line on the south bank, except around Lake Texoma, where the old line was kept. Congress approved it, and it took effect on August 31, 2000. The river is still Oklahoma's, so Texans who build docks or fish there deal with Oklahoma law.",
+        "tags": [
+          "treaty-with-spain",
+          "river",
+          "boundary-dispute",
+          "supreme-court",
+          "industry"
+        ],
+        "verify": "Unconfirmed: the date of the 1926 final decree.",
+        "sources": [
+          "https://supreme.justia.com/cases/federal/us/162/1/",
+          "https://www.okhistory.org/publications/enc/entry?entry=RE008",
+          "https://statutes.capitol.texas.gov/Docs/NR/htm/NR.12.htm"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "LA-TX",
+    "states": [
+      "LA",
+      "TX"
+    ],
+    "split_at": [
+      [
+        -94.04271,
+        31.99926
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "LA-TX-sabine",
+        "anchor": [
+          -93.7,
+          31.0
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Sabine River, Sabine Lake and Sabine Pass"
+        },
+        "agreements": [
+          "neutral-ground-1806",
+          "louisiana-statehood-1812",
+          "adams-onis-1819",
+          "texas-v-louisiana-1973"
+        ],
+        "established": "1819-02-22",
+        "summary": "The Sabine River became the western edge of the Louisiana Purchase in the 1819 Adams–Onís Treaty, after years when the land beside it was a lawless 'Neutral Ground'.",
+        "points": [
+          "After 1803 the United States claimed land to the Rio Grande, while Spain said Louisiana ended near the Arroyo Hondo, close to Natchitoches.",
+          "In 1806 the American and Spanish commanders agreed to keep troops out of the land between the Arroyo Hondo and the Sabine, the 'Neutral Ground'.",
+          "Louisiana's 1812 statehood act and the 1819 Adams–Onís Treaty both used the Sabine. The treaty put the line on the river's west bank.",
+          "In 1848 Congress let Texas extend its boundary to the middle of the river.",
+          "In Texas v. Louisiana (1973), the Supreme Court set the line at the middle of the Sabine River, Sabine Lake and Sabine Pass."
+        ],
+        "narrative": "When the United States bought Louisiana from France in 1803, nobody could say where it ended on the west. The United States said it ran all the way to the Rio Grande. Spain said it ended near the Arroyo Hondo, a small creek just west of the old French post at Natchitoches. In 1806 American and Spanish troops faced each other across the disputed land. Rather than fight, General James Wilkinson and Lieutenant Colonel Simón de Herrera agreed that neither side would send soldiers into the land between the Arroyo Hondo and the Sabine River. This 'Neutral Ground', also called the Sabine Free State, lasted until 1821. It filled up with fugitives, smugglers and outlaws, because no government had any authority there.\n\nWhen Louisiana became a state in 1812, Congress used the Sabine as its western edge, even though the United States didn't control the land east of it. The Adams–Onís Treaty of 1819 settled the question. The boundary would run from the Gulf of Mexico up the west bank of the Sabine to the 32nd parallel. Spain kept Texas, and the United States got Florida and a firm western edge for Louisiana.\n\nThe border stayed when Texas became an independent republic in 1836, and again when it joined the United States in 1845. Because the treaty put the line on the west bank, the river at first belonged entirely to Louisiana. In 1848 Congress allowed Texas to extend its boundary to the middle of the Sabine. Louisiana refused to accept it. The question of exactly where the line runs, through the river, Sabine Lake and the pass to the Gulf, went to the Supreme Court in Texas v. Louisiana (1973). The court ruled that the boundary follows the middle of the waterway, now one of the busiest petrochemical shipping channels in the country.",
+        "tags": [
+          "treaty-with-spain",
+          "river",
+          "boundary-dispute",
+          "supreme-court",
+          "industry"
+        ],
+        "verify": "Unconfirmed: the 1806 Neutral Ground date and the 1848 act of Congress; the scope of the 1973 decision.",
+        "sources": []
+      },
+      {
+        "segment_id": "LA-TX-meridian",
+        "anchor": [
+          -94.043,
+          32.5
+        ],
+        "physical": {
+          "type": "meridian",
+          "name": "Line due north from the Sabine at 32° N to the Red River (about 94°03′ W)"
+        },
+        "agreements": [
+          "adams-onis-1819",
+          "texas-annexation-1845"
+        ],
+        "established": "1841",
+        "summary": "Where the Sabine River bends west at 32° N, the Adams–Onís Treaty switched to a straight line due north to the Red River.",
+        "points": [
+          "The treaty ran the line up the Sabine to the 32nd parallel, then due north to the Red River.",
+          "A joint commission of the United States and the Republic of Texas finally surveyed the line in 1840–41.",
+          "Their surviving granite marker, dated 1840 and set in 1841, stands near Logansport, Louisiana and Deadwood, Texas. It's listed on the National Register of Historic Places.",
+          "When Texas joined the Union in 1845, the international line became a state line without moving.",
+          "North of the Red River, the same meridian line goes on as the Arkansas–Texas border."
+        ],
+        "narrative": "At the 32nd parallel the Sabine River bends west, away from where the treaty negotiators wanted the line to go. So the Adams–Onís Treaty told surveyors to leave the river there and run a line due north to the Red River. North of the Red River, the same line goes on as the Arkansas–Texas border.\n\nSpain, then Mexico, and then the Republic of Texas never got around to marking the line, and the land along it was thinly settled for decades. In 1840–1841 a joint commission of the United States and the Republic of Texas surveyed it at last. They set a granite marker on the Sabine and counted mile markers north from it to the Red River. The Sabine marker later fell into the river, but a second granite marker, dated 1840 and set in 1841, still stands on the meridian line between Logansport, Louisiana and Deadwood, Texas. It's listed on the National Register of Historic Places and is often called the only marker of an international boundary inside the continental United States.\n\nTexas joined the Union four years later, and the international line became a state line without being moved. The straight north–south section is a good example of a common pattern in American borders: where a river stops being convenient, surveyors switch to a line of longitude or latitude.",
+        "tags": [
+          "treaty-with-spain",
+          "graticule",
+          "surveying"
+        ],
+        "verify": "",
+        "sources": [
+          "https://en.wikipedia.org/wiki/International_Boundary_Marker",
+          "https://atlas.thc.texas.gov/NR/pdfs/77001463/77001463.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "CA-OR",
+    "states": [
+      "CA",
+      "OR"
+    ],
+    "segments": [
+      {
+        "segment_id": "CA-OR",
+        "anchor": [
+          -122,
+          42
+        ],
+        "physical": {
+          "type": "parallel",
+          "name": "42nd parallel north"
+        },
+        "agreements": [
+          "adams-onis-1819",
+          "oregon-statehood-1859"
+        ],
+        "established": "1819-02-22",
+        "summary": "The 42nd parallel was the western end of the Adams–Onís line between Spanish California and the Oregon Country. Both states kept it after the land on both sides became American.",
+        "points": [
+          "John Quincy Adams insisted on a line that reached the Pacific, and Spain agreed to the 42nd parallel in 1819.",
+          "After the Mexican Cession of 1848, both California's 1849 constitution and Oregon's 1859 statehood act reused the treaty line.",
+          "Gold-rush miners near Yreka and Jacksonville in the 1850s weren't always sure which side of the line they were on.",
+          "Surveys in the late 1860s left small kinks where the markers don't follow the true parallel.",
+          "In 1941, residents on both sides briefly declared a 'State of Jefferson' to protest neglect from both state capitals."
+        ],
+        "narrative": "The 42nd parallel is the last step of the Adams–Onís line, running from the head of the Arkansas River all the way to the Pacific. It was the treaty's most far-reaching idea. Spain's minister Luis de Onís wanted to keep the boundary far to the east and say nothing about the Pacific coast. Secretary of State John Quincy Adams insisted that the United States get a line all the way to the ocean. In return for that line, the United States gave up its claim to Texas. Spain kept California, and the United States took over Spain's claims north of the 42nd parallel, which strengthened its position against Britain in the Oregon Country.\n\nWithin 30 years both sides of the line were American. The Mexican Cession in 1848 brought California into the United States. California's 1849 constitution and Oregon's 1859 statehood act both used the old treaty parallel instead of drawing a new line. The gold rush made that urgent. In the early 1850s miners poured into the Siskiyou and Klamath country near Yreka and Jacksonville, and for a few years many settlers weren't sure which side of the line their claims were on.\n\nSurveyors crossing the Cascades and Siskiyous in the late 1860s couldn't follow the parallel perfectly, and the marked line has small zigzags. The border cuts across what local people see as one region, with timber, ranching and remote lakes on both sides. In 1941 a group of residents briefly declared a 'State of Jefferson' out of counties on both sides, to protest poor roads and neglect from both state capitals. The movement ended after Pearl Harbor, but Jefferson signs still show up in the area.",
+        "tags": [
+          "treaty-with-spain",
+          "graticule",
+          "gold-rush",
+          "surveying"
+        ],
+        "verify": "Adams and Onís's negotiating positions on the Pacific line; the 1868–70 survey and its errors; the State of Jefferson (November–December 1941)."
+      }
+    ]
+  },
+  {
+    "border_id": "ID-NV",
+    "states": [
+      "ID",
+      "NV"
+    ],
+    "segments": [
+      {
+        "segment_id": "ID-NV",
+        "anchor": [
+          -116,
+          42
+        ],
+        "physical": {
+          "type": "parallel",
+          "name": "42nd parallel north"
+        },
+        "agreements": [
+          "adams-onis-1819",
+          "idaho-territory-1863",
+          "nevada-statehood-1864"
+        ],
+        "established": "1819-02-22",
+        "summary": "Another piece of the Adams–Onís 42nd parallel, reused when Congress created Idaho Territory (1863) and admitted Nevada (1864).",
+        "points": [
+          "The 1819 treaty line once divided Spanish lands from the Oregon Country.",
+          "After 1848 it separated Oregon Territory from Utah Territory, and Congress kept it as it carved out new territories.",
+          "Nevada was rushed into statehood in 1864 to add Union votes. Its constitution was telegraphed to Washington: 16,543 words at a cost of $4,303.27.",
+          "The Duck Valley Indian Reservation (1877) straddles the line, half in Idaho and half in Nevada."
+        ],
+        "narrative": "This ruler-straight line across sagebrush desert is another piece of the 42nd parallel from the Adams–Onís Treaty, the line that once divided Spanish lands from the Oregon Country. When Mexico gave up the Southwest in 1848, the treaty line became internal: Oregon Territory lay to the north, and to the south was the huge Utah Territory created in 1850.\n\nCongress cut new territories out of that land in the 1860s, and it kept the 42nd parallel each time. Idaho Territory, created in 1863, at first covered all of present-day Idaho, Montana and most of Wyoming, and its southern edge was the old treaty line. Nevada Territory, split from Utah in 1861 after the Comstock silver strike, had the same parallel on the north. The Civil War moved Nevada along fast. The Lincoln administration wanted another reliable Republican state to ratify the Thirteenth Amendment and to vote in the 1864 election. Nevada's constitution was telegraphed to Washington in full, 16,543 words at a cost of $4,303.27, the longest and most expensive telegram on record at the time. The state was admitted on October 31, 1864, only a week before the election.\n\nOn the ground the parallel runs through some of the emptiest country in the lower 48. One of the few communities on it is the Duck Valley Indian Reservation, established by President Hayes's executive order in April 1877 for the Western Shoshone and later the Northern Paiute as well. The reservation straddles the line, so the tribes deal with both Idaho and Nevada.",
+        "tags": [
+          "treaty-with-spain",
+          "graticule",
+          "civil-war",
+          "congressional-equality"
+        ],
+        "verify": "",
+        "sources": [
+          "https://nsla.nv.gov/blog/History-of-the-Nevada-Constitution",
+          "https://en.wikipedia.org/wiki/Duck_Valley_Indian_Reservation"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "MD-PA",
+    "states": [
+      "MD",
+      "PA"
+    ],
+    "segments": [
+      {
+        "segment_id": "MD-PA",
+        "anchor": [
+          -77.5,
+          39.72
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Mason–Dixon line (about 39°43′20″ N)"
+        },
+        "agreements": [
+          "maryland-charter-1632",
+          "pennsylvania-charter-1681",
+          "penn-v-baltimore-1750",
+          "mason-dixon-1767"
+        ],
+        "established": "1767-10-09",
+        "summary": "Two royal charters overlapped, and an 80-year dispute ended with a compromise line surveyed by Charles Mason and Jeremiah Dixon. It later became the symbolic divide between North and South.",
+        "points": [
+          "Maryland's 1632 charter ran to the 40th parallel, which is north of Philadelphia. Penn's 1681 charter also claimed land near the 40th parallel.",
+          "The dispute turned violent in the 1730s (Cresap's War).",
+          "A 1732 agreement, enforced by Lord Chancellor Hardwicke in 1750, set the line 15 miles south of Philadelphia's southernmost point.",
+          "Mason and Dixon surveyed it from 1763 to 1767, setting milestones and 'crown stones' with the Penn and Calvert coats of arms.",
+          "Pennsylvania began abolishing slavery in 1780 while Maryland kept it, so 'Mason and Dixon's line' came to mean the border between free and slave states."
+        ],
+        "narrative": "Two royal charters written half a century apart caused this border. Charles I's 1632 charter gave the Calvert family, the Lords Baltimore, everything south of 'the fortieth degree of north latitude'. In 1681 Charles II gave William Penn a colony whose southern edge was described in a vague way that also began near the 40th parallel. The problem showed up quickly: the 40th parallel runs north of Philadelphia, which Penn founded in 1682. Taken literally, Maryland's charter put Penn's capital and harbor in Maryland.\n\nThe two families argued for 80 years. In the 1730s the dispute turned violent. In what's called Cresap's War, Thomas Cresap, a Maryland settler, and his followers fought with Pennsylvanians along the Susquehanna, burning homes and capturing officials. Cresap was finally besieged and arrested in 1736, and the king ordered a temporary line. The Penns and the fifth Lord Baltimore had signed a compromise in 1732, but Baltimore then claimed he had been tricked by a false map. In 1750 Lord Chancellor Hardwicke ordered both sides to honor it. The line would run west along a parallel 15 miles south of the southernmost point of Philadelphia.\n\nLocal surveyors couldn't do the work accurately, so the proprietors hired Charles Mason, an astronomer, and Jeremiah Dixon, a surveyor. They arrived in 1763, found the southernmost point of Philadelphia, measured 15 miles south from a farm west of the city, and then ran the line west using star sightings. Every mile got a limestone marker, and every fifth mile a 'crown stone' with Penn's arms on one side and Calvert's on the other. In 1767 their Iroquois guides refused to go farther at Dunkard Creek, about 233 miles west of the Delaware. The last stretch was finished in the 1780s.\n\nPennsylvania passed a gradual abolition law in 1780. Maryland didn't abolish slavery until 1864. During the Missouri debates of 1820, 'Mason and Dixon's line' became the common name for the divide between free and slave states, and it is still shorthand for North and South.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "surveying",
+          "boundary-dispute",
+          "slavery"
+        ],
+        "verify": "The 1732 agreement and Hardwicke's 1750 decree; the Harlan farm starting point (the Stargazer's Stone); the 233-mile endpoint at Dunkard Creek; that the 1820 debates popularized the name."
+      }
+    ]
+  },
+  {
+    "border_id": "MI-OH",
+    "states": [
+      "MI",
+      "OH"
+    ],
+    "segments": [
+      {
+        "segment_id": "MI-OH",
+        "anchor": [
+          -84,
+          41.71
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Harris Line, from the southern tip of Lake Michigan to the north cape of Maumee Bay"
+        },
+        "agreements": [
+          "northwest-ordinance-1787",
+          "toledo-war-1836"
+        ],
+        "established": "1836-06-15",
+        "summary": "A mapping error in the Northwest Ordinance created the disputed Toledo Strip. Ohio got it after the 1835 'Toledo War', and Michigan got the western Upper Peninsula as compensation.",
+        "points": [
+          "The 1787 Northwest Ordinance said the line would run due east from the southern tip of Lake Michigan, which maps of the day placed too far north.",
+          "Ohio's 1802 constitution bent the line northeast so the state would include the mouth of the Maumee River (Toledo). Congress never ruled on the change.",
+          "Two surveys gave two answers: the Harris Line (Ohio's version) and the Fulton Line (Michigan's).",
+          "In 1835 both sides sent militia. Shots were fired at Phillips Corners, and the only injury was a Michigan deputy stabbed with a penknife.",
+          "In 1836 Congress gave Toledo to Ohio, which had far more votes. Michigan got the western Upper Peninsula, later found to be rich in copper and iron."
+        ],
+        "narrative": "The Northwest Ordinance of 1787 said the northern states of the territory would be divided by 'an east and west line drawn through the southerly bend or extreme of Lake Michigan'. The maps Congress used, especially John Mitchell's widely copied 1755 map, put the bottom of Lake Michigan well north of its real position. At the 1802 convention that wrote Ohio's constitution, a trapper reportedly warned the delegates that a due-east line from the real tip of the lake might leave the mouth of the Maumee River, the best harbor on western Lake Erie, outside Ohio. The delegates added a clause: if that happened, the line would bend northeast to Maumee Bay. Congress admitted Ohio without ever ruling on the clause.\n\nTwo surveys followed. In 1817 the federal surveyor general, an Ohioan, sent William Harris to run Ohio's version, now the Harris Line. Michigan Territory protested and got the 1818 Fulton Line, which followed the Ordinance. The 468 square miles between the lines, the Toledo Strip, didn't matter much until the canal era. A planned canal from the Wabash would end at Toledo, which promised to make the town a major port.\n\nIn 1835 Michigan, led by its 24-year-old 'boy governor' Stevens T. Mason, was ready for statehood and claimed the strip. Ohio governor Robert Lucas sent surveyors and set up a county government there. Both states sent militia. In the 'Battle of Phillips Corners' shots were fired over the heads of Ohio surveyors. The only bloodshed came when Two Stickney, son of an Ohio partisan, stabbed a Michigan deputy sheriff with a penknife.\n\nPolitics settled it. Ohio had 19 representatives and two senators in Congress, while Michigan had a non-voting delegate, and 1836 was a presidential election year. Congress gave Toledo to Ohio. As compensation, and as a condition of statehood, it offered Michigan the western Upper Peninsula. At first Michigan refused. A second convention, held in the cold of December 1836 and nicknamed the 'Frostbitten Convention', accepted the terms, and Michigan became a state in January 1837. Within a decade, prospectors found huge deposits of copper on the Keweenaw Peninsula and iron in the Marquette Range. Most historians think Michigan got the better deal.",
+        "tags": [
+          "boundary-dispute",
+          "lake-access",
+          "industry",
+          "surveying",
+          "survey-error",
+          "congressional-equality"
+        ],
+        "verify": "Unconfirmed: the Toledo Strip's area (about 468 sq mi); the trapper story at the 1802 convention.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Toledo_War",
+          "https://www.history.com/news/the-toledo-war-when-michigan-and-ohio-nearly-came-to-blows"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "VA-WV",
+    "states": [
+      "VA",
+      "WV"
+    ],
+    "segments": [
+      {
+        "segment_id": "VA-WV",
+        "anchor": [
+          -79.8,
+          38.2
+        ],
+        "physical": {
+          "type": "ridge",
+          "name": "Allegheny Front, Shenandoah Mountain and other ridgelines (via county lines)"
+        },
+        "agreements": [
+          "west-virginia-statehood-1863",
+          "virginia-v-west-virginia-1871"
+        ],
+        "established": "1863-06-20",
+        "summary": "West Virginia split from Virginia during the Civil War. The line follows the boundaries of the counties that joined, many of which run along mountain ridges, plus a panhandle added to protect a railroad.",
+        "points": [
+          "Western Virginia had few enslaved people, and it had long resented the planter-run government in the east.",
+          "After Virginia seceded in 1861, Unionists in Wheeling formed a 'Restored Government' that consented to the split, as the Constitution requires.",
+          "Congress required gradual emancipation (the Willey Amendment), and West Virginia became a state on June 20, 1863.",
+          "Berkeley and Jefferson counties were added to protect the Baltimore & Ohio Railroad. In 1871 the Supreme Court upheld the transfer.",
+          "The two states argued over Virginia's prewar debt for decades."
+        ],
+        "narrative": "This is the only state border that came from a state splitting in two during a war. Long before 1861, Virginia had been divided along the Allegheny Mountains. In the east, tidewater and piedmont planters held most of the enslaved people and controlled the legislature. Their property was taxed lightly, and seats were apportioned in a way that counted enslaved people. In the west, small farmers and the river and coal towns had few enslaved people, and they felt shortchanged on roads, schools and representation.\n\nVirginia's convention voted to secede in April 1861, and most western delegates voted against it. Unionists met in two conventions in Wheeling and created a 'Restored Government of Virginia' under Francis Pierpont, which the Lincoln administration recognized as Virginia's legitimate government. The Constitution says no state can be divided without its legislature's consent, and the Restored Government's legislature gave that consent. It was a legal fiction, and many people in Congress, including Lincoln's own cabinet, had doubts about it. Congress made one demand, the Willey Amendment, which required gradual emancipation in the new state. Lincoln signed the bill on December 31, 1862, and West Virginia became a state on June 20, 1863.\n\nThe line follows the boundaries of the counties that joined, and in the south and center many of those run along mountain ridges. That's why the border climbs and zigzags along the Allegheny Front. The eastern panhandle was a military decision. The Baltimore & Ohio Railroad, Washington's lifeline to the West, ran through Berkeley and Jefferson counties, whose people mostly sided with the Confederacy. Those counties were added after questionable elections in 1863. After the war, Virginia sued to get them back, and in 1871 the Supreme Court ruled for West Virginia. The two states argued over Virginia's prewar debts for decades longer. West Virginia didn't finish paying its share until 1939.",
+        "tags": [
+          "civil-war",
+          "slavery",
+          "mountains",
+          "railroad",
+          "supreme-court"
+        ],
+        "verify": "Cabinet votes on admission (split 3–3); the year the debt was paid off (1939); how the 1863 Berkeley and Jefferson elections were run."
+      }
+    ]
+  },
+  {
+    "border_id": "WA-CAN",
+    "states": [
+      "WA"
+    ],
+    "segments": [
+      {
+        "segment_id": "WA-CAN",
+        "anchor": [
+          -120,
+          49
+        ],
+        "physical": {
+          "type": "parallel",
+          "name": "49th parallel north (land); Haro Strait and the Strait of Juan de Fuca (water, not drawn)"
+        },
+        "agreements": [
+          "convention-1818",
+          "oregon-treaty-1846",
+          "san-juan-arbitration-1872"
+        ],
+        "established": "1846-06-15",
+        "summary": "The 1846 Oregon Treaty extended the 49th parallel to the Pacific, ending joint US–British control of the Oregon Country, but bent the line around Vancouver Island.",
+        "points": [
+          "In 1818 the two countries agreed on the 49th parallel as far west as the Rockies, and occupied the Oregon Country jointly.",
+          "Expansionists demanded everything up to 54°40′, but President Polk, about to fight Mexico, accepted the 49th parallel.",
+          "The treaty bent the line south so that all of Vancouver Island stayed British. Point Roberts became a US exclave reachable by land only through Canada.",
+          "The treaty's wording about the channel left the San Juan Islands in dispute, which led to the 1859 'Pig War' standoff.",
+          "In 1872 Kaiser Wilhelm I, acting as arbitrator, chose Haro Strait, which gave the islands to the United States."
+        ],
+        "narrative": "In 1818 the United States and Britain agreed on the 49th parallel as their boundary from Lake of the Woods west to the 'Stony Mountains'. Neither would give way on the Oregon Country beyond the mountains, the land between Spanish California and Russian Alaska. So the two powers agreed to occupy it jointly. In practice the Hudson's Bay Company ran it from Fort Vancouver on the Columbia River, and the British expected the Columbia to be the final line.\n\nIn the 1840s, American wagon trains reached the Willamette Valley, and Democrats campaigned on taking the whole territory up to Russian Alaska at 54°40′. The slogan 'Fifty-four forty or fight' is linked to that campaign, though it may have become popular a little later. But President James K. Polk was heading into war with Mexico and didn't want a second war with Britain. In 1846 he accepted a compromise: the 49th parallel to the sea. The treaty bent the line south through the channel separating the continent from Vancouver Island, so the whole island, where the Hudson's Bay Company had just built Fort Victoria, stayed British.\n\nUsing a straight parallel had odd results. The tip of the Tsawwassen peninsula hangs below the 49th parallel, so Point Roberts, Washington, is a small piece of the United States that can only be reached by land through Canada. The treaty didn't say which channel it meant: Haro Strait or Rosario Strait. Both sides claimed the San Juan Islands between them. In 1859 an American settler shot a Hudson's Bay Company pig that was rooting in his potato patch. That started the 'Pig War', a 13-year standoff in which American and British troops shared San Juan Island. The pig was the only casualty. The 1871 Treaty of Washington sent the question to Kaiser Wilhelm I of Germany, and in 1872 he chose Haro Strait, which gave the islands to the United States.",
+        "tags": [
+          "treaty-with-britain",
+          "graticule",
+          "boundary-dispute",
+          "water-access"
+        ],
+        "verify": "When 'Fifty-four forty or fight' was first used; the details of the 1859 pig incident (Lyman Cutlar, June 15, 1859); the date of the Kaiser's award (October 21, 1872)."
+      }
+    ]
+  }
+]

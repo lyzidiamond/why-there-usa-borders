@@ -1,0 +1,1366 @@
+[
+  {
+    "border_id": "ME-NH",
+    "states": [
+      "ME",
+      "NH"
+    ],
+    "split_at": [
+      [
+        -70.97274,
+        43.57023
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "ME-NH-piscataqua",
+        "anchor": [
+          -70.85,
+          43.2
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Piscataqua and Salmon Falls rivers"
+        },
+        "agreements": [
+          "mason-gorges-division-1629",
+          "nh-maine-line-1740",
+          "new-hampshire-v-maine-1976"
+        ],
+        "established": "1740",
+        "summary": "The Piscataqua and Salmon Falls rivers have divided New Hampshire from Maine since John Mason and Ferdinando Gorges split their grant in 1629.",
+        "points": [
+          "Mason took the land southwest of the Piscataqua (New Hampshire), and Gorges took the land to the northeast (Maine).",
+          "Massachusetts absorbed Maine and for decades governed New Hampshire too, until New Hampshire became a royal province in 1679.",
+          "The king in council confirmed the river line on April 9, 1740.",
+          "In the 1970s a consent decree settled the harbor and offshore line. In 2001 the Supreme Court rejected New Hampshire's claim to the Portsmouth Naval Shipyard on Seavey's Island."
+        ],
+        "narrative": "The southern part of this border is one of the oldest lines in the country. In 1622 the Council for New England granted the land between the Merrimack and Kennebec rivers to two men, Captain John Mason and Sir Ferdinando Gorges. In 1629 they split it. Mason took the land southwest of the Piscataqua River and named it New Hampshire, after his home county of Hampshire in England. Gorges took the land to the northeast, which became the Province of Maine. Their deal made the Piscataqua and its upper branch, the Salmon Falls River, the dividing line, and it has stayed that way for almost 400 years.\n\nThe rest of the history was messier. Massachusetts Bay absorbed Maine's settlements in the 1650s, and from 1641 to 1679 it controlled New Hampshire as well. When the Crown made New Hampshire a separate royal province in 1679, the Piscataqua went back to being a line between two colonies. Massachusetts wanted to push the line north and west. In 1740 the king in council confirmed the rivers as the boundary.\n\nThe tidal mouth of the river was argued over long after Maine became a state in 1820. The Portsmouth Naval Shipyard, despite the name, sits on Seavey's Island, which is on the Maine side of the harbor. New Hampshire took Maine to the Supreme Court twice, first over lobster grounds (settled by a consent decree in 1976–77 based on the 1740 order) and then over the shipyard itself. In 2001 the court dismissed New Hampshire's claim, ruling that the state couldn't take back the position it had agreed to in 1976.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "river",
+          "boundary-dispute",
+          "supreme-court"
+        ],
+        "verify": "Unconfirmed: the dates of the 1622 grant and 1629 division; Massachusetts' control of NH from 1641 to 1679.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/New_Hampshire_v._Maine",
+          "https://www.govinfo.gov/content/pkg/USREPORTS-434/pdf/USREPORTS-434-1.pdf"
+        ]
+      },
+      {
+        "segment_id": "ME-NH-north-line",
+        "anchor": [
+          -71.03,
+          44.6
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Line 'north, two degrees westerly' from the head of the Salmon Falls River"
+        },
+        "agreements": [
+          "nh-maine-line-1740",
+          "maine-statehood-1820"
+        ],
+        "established": "1740",
+        "summary": "North of the Salmon Falls River's source, the 1740 royal decision drew a straight line 'north, two degrees westerly', a bearing that comes from colonial compass surveying.",
+        "points": [
+          "The April 9, 1740 decree ran the line from the head of the Salmon Falls River 'north, two degrees westerly'.",
+          "The bearing reflects compass surveying in the 1700s, when magnetic north was several degrees west of true north.",
+          "The line runs through the White Mountains, and few people lived along it.",
+          "When Maine split from Massachusetts in 1820, paired with Missouri in the Missouri Compromise, the line became a state border without any change."
+        ],
+        "narrative": "Above the source of the Salmon Falls River, at Great East Lake, the rivers stop helping and the border becomes a straight line running almost exactly north into the White Mountains. That line goes back to the same 1740 royal decision that ended New Hampshire's long boundary fights with Massachusetts, which then governed Maine. The king's council ordered the line to run from the head of the Salmon Falls River 'north, two degrees westerly' until it reached the edge of British territory.\n\nThe 'two degrees westerly' tells you how colonial surveyors worked. They used magnetic compasses, and in eighteenth-century New England a compass pointed several degrees west of true north. A bearing tied to the compass, or corrected for it, sets a line's angle for good, even after the magnetic field has moved and the original markers have rotted away. The tilt you can see on a modern map is a record of that early survey method.\n\nMost of the line runs through forest and mountains, past the Presidential Range, and few people lived along it for most of its history. When Maine split from Massachusetts in 1820, as part of the Missouri Compromise, which paired Maine as a free state with Missouri as a slave state, the old provincial line became a state border without any change. Later surveys in the 1800s re-marked it with granite posts.",
+        "tags": [
+          "original-colony",
+          "surveying",
+          "slavery",
+          "congressional-equality"
+        ],
+        "verify": "Unconfirmed: that the head of the Salmon Falls is at Great East Lake; when the line was re-marked.",
+        "sources": [
+          "https://www.govinfo.gov/content/pkg/USREPORTS-434/pdf/USREPORTS-434-1.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "NH-VT",
+    "states": [
+      "NH",
+      "VT"
+    ],
+    "segments": [
+      {
+        "segment_id": "NH-VT",
+        "anchor": [
+          -72.3,
+          43.6
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Connecticut River (low-water mark on the west bank)"
+        },
+        "agreements": [
+          "order-in-council-1764",
+          "vermont-statehood-1791",
+          "vermont-v-new-hampshire-1933"
+        ],
+        "established": "1764-07-20",
+        "summary": "The king in council made the Connecticut River's west bank the boundary in 1764. That started the fight that created Vermont, and it means the whole river belongs to New Hampshire.",
+        "points": [
+          "Beginning in 1749, New Hampshire's governor Benning Wentworth sold about 130 townships west of the Connecticut, the 'New Hampshire Grants'.",
+          "New York claimed the land under the Duke of York's 1664 grant, and an Order in Council of July 20, 1764 agreed.",
+          "Settlers with Wentworth titles resisted New York (the Green Mountain Boys) and declared Vermont independent in 1777.",
+          "Vermont paid New York $30,000 and became the 14th state in 1791.",
+          "In Vermont v. New Hampshire (1933), the Supreme Court set the line at the low-water mark on the Vermont shore."
+        ],
+        "narrative": "The Connecticut River became a border because two royal governors both claimed the land west of it. New Hampshire's charter didn't say where its western edge was. Its governor, Benning Wentworth, decided the province reached as far west as Massachusetts and Connecticut did, to about 20 miles from the Hudson. Starting in 1749, he sold off around 130 townships west of the Connecticut, the 'New Hampshire Grants', and made a fortune in fees. New York pointed to the Duke of York's 1664 grant, which ran east to the Connecticut River, and said all of it was New York land.\n\nIn 1764 the king's Privy Council sided with New York and made the west bank of the Connecticut the boundary. New York then told the settlers who had bought Wentworth grants that they had to buy their land again under New York titles. They refused. Ethan Allen's Green Mountain Boys drove off New York surveyors and sheriffs, and in 1777 the settlers declared their own republic, Vermont. In 1781 Vermont briefly annexed about 30 New Hampshire towns east of the river. Pressure from Congress and from George Washington made it give them back. Vermont paid New York $30,000 to drop its claims, and in 1791 it became the 14th state with the Connecticut as its eastern edge.\n\nThe 1764 wording, 'the western banks', came back in the twentieth century. Vermont argued that the boundary should be the middle of the river. In Vermont v. New Hampshire (1933) the Supreme Court held to the old order and set the line at the low-water mark on the Vermont shore. The whole river, and every bridge over it, belongs to New Hampshire.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "river",
+          "boundary-dispute",
+          "supreme-court",
+          "land-speculation"
+        ],
+        "verify": "Unconfirmed: the 1781 'East Union' annexation (about 30 towns); the holding of Vermont v. New Hampshire (1933).",
+        "sources": [
+          "https://en.wikipedia.org/wiki/New_Hampshire_Grants",
+          "https://en.Wikipedia.com/wiki/Benning_Wentworth"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "MA-NH",
+    "states": [
+      "MA",
+      "NH"
+    ],
+    "split_at": [
+      [
+        -71.29433,
+        42.69701
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "MA-NH-merrimack-arc",
+        "anchor": [
+          -71.06,
+          42.8
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Curve three miles north of the Merrimack River"
+        },
+        "agreements": [
+          "massachusetts-bay-charter-1629",
+          "nh-maine-line-1740"
+        ],
+        "established": "1741",
+        "summary": "Massachusetts' charter said 'three miles north of the Merrimack', based on a mistaken idea of where the river ran. The 1740 compromise made the line follow the river's curve to Pawtucket Falls.",
+        "points": [
+          "The 1629 charter set the limit three miles north of the Merrimack, whose writers thought ran east–west. In fact it flows south from New Hampshire's lakes.",
+          "Massachusetts claimed a line three miles north of the river's source at Lake Winnipesaukee (Endicott Rock, 1652).",
+          "The 1740 royal decision ruled for New Hampshire: three miles north of the river's lower course, from the sea to opposite Pawtucket Falls.",
+          "In 1741 the surveyor George Mitchell marked the curve, which is why the line bends with the river."
+        ],
+        "narrative": "The 1629 charter of the Massachusetts Bay Company set the colony's northern limit at a line three miles north of the Merrimack River 'or of any and every part thereof'. The people who wrote it thought the Merrimack flowed from west to east. In fact, the river comes south out of the New Hampshire lakes and only turns east toward the sea at what is now Lowell.\n\nMassachusetts read the charter generously. In 1652 it sent surveyors up the river to its source at Lake Winnipesaukee, where they carved their initials on a boulder now called Endicott Rock. It then claimed everything south of a line three miles north of that point, which would have taken most of New Hampshire and southern Maine. New Hampshire said the line meant three miles north of the river's lower, east–west course.\n\nThe argument dragged on for nearly a century. Jonathan Belcher was governor of both colonies at once in the 1730s, and New Hampshire's agents in London accused him of favoring Massachusetts. In 1740 the Privy Council ruled for New Hampshire. Along the river's lower course, the boundary would follow the Merrimack three miles to the north, curving as the river curves, from the Atlantic to a point opposite Pawtucket Falls. In 1741 the surveyor George Mitchell marked it, which is why this part of the border bends and wiggles like the river. New Hampshire got far more than it had asked for, and Belcher lost both governorships the same year.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "river",
+          "boundary-dispute",
+          "survey-error",
+          "surveying"
+        ],
+        "verify": "Unconfirmed: the 1652 Endicott Rock expedition details; Belcher's removal in 1741.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Northern_boundary_of_Massachusetts",
+          "https://atowi.org/blog/a-view-of-fort-dummer-in-1741-richard-hazens-boundary-survey"
+        ]
+      },
+      {
+        "segment_id": "MA-NH-straight-line",
+        "anchor": [
+          -72.0,
+          42.715
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Line west from opposite Pawtucket Falls (Hazzen's line, 1741)"
+        },
+        "agreements": [
+          "nh-maine-line-1740"
+        ],
+        "established": "1741",
+        "summary": "West of Pawtucket Falls, the 1740 decision ran the line 'due west'. Richard Hazzen surveyed it in 1741, and his slightly crooked line is still the border.",
+        "points": [
+          "The decree ran the line due west from opposite Pawtucket Falls until it reached 'His Majesty's other governments', meaning New York.",
+          "Richard Hazzen surveyed it in 1741. His report has been lost, but his marks survived.",
+          "The line doesn't follow a parallel exactly. It runs at a slight angle, a common result of compass surveys in the 1700s.",
+          "Some towns chartered by Massachusetts ended up in New Hampshire and had to be rechartered.",
+          "West of the Connecticut River, the same line becomes the Massachusetts–Vermont border."
+        ],
+        "narrative": "West of a point opposite Pawtucket Falls, in present-day Lowell, the 1740 royal decision dropped the river completely. From there the line was to run 'due west' until it met 'His Majesty's other governments'. That vague phrase meant New York, wherever its eastern edge turned out to be.\n\nThe surveyor Richard Hazzen ran the line in the spring of 1741, through the woods and across the Connecticut River. The 'due west' line he marked doesn't follow a parallel exactly. It runs at a slight angle, a common result of compass surveys in the 1700s, when magnetic variation was hard to correct for. Hazzen's report has been lost, but his marks survived, and the boundary still follows them.\n\nThe straight line put many towns on the 'wrong' side. Communities that had been chartered by Massachusetts and had sent representatives to Boston ended up in New Hampshire, including Nashua (then Dunstable) and towns along the Souhegan. Several had to be rechartered under New Hampshire law. West of the Connecticut River, the same line goes on as the Massachusetts–Vermont border.",
+        "tags": [
+          "original-colony",
+          "surveying",
+          "survey-error",
+          "graticule"
+        ],
+        "verify": "Unconfirmed: Nashua (Dunstable) being split between the provinces.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Northern_boundary_of_Massachusetts",
+          "https://atowi.org/blog/a-view-of-fort-dummer-in-1741-richard-hazens-boundary-survey"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "MA-VT",
+    "states": [
+      "MA",
+      "VT"
+    ],
+    "segments": [
+      {
+        "segment_id": "MA-VT",
+        "anchor": [
+          -72.9,
+          42.735
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Continuation of the 1741 Massachusetts–New Hampshire line"
+        },
+        "agreements": [
+          "nh-maine-line-1740",
+          "vermont-statehood-1791"
+        ],
+        "established": "1741",
+        "summary": "The western end of Hazzen's 1741 Massachusetts–New Hampshire line. It became Vermont's southern border before Vermont existed.",
+        "points": [
+          "The 1741 line continued west of the Connecticut River across what were then the 'New Hampshire Grants'.",
+          "The land north of it was ruled part of New York in 1764, declared itself the independent state of Vermont in 1777, and joined the Union in 1791. The line never moved.",
+          "It was rarely disputed, probably because the hill country along it attracted few settlers.",
+          "Like the rest of Hazzen's line, it doesn't follow an exact parallel."
+        ],
+        "narrative": "The Massachusetts–Vermont line is the western end of the line Richard Hazzen ran in 1741 to separate Massachusetts from New Hampshire. When he crossed the Connecticut River and kept going west into the Green Mountains, everyone assumed he was still marking New Hampshire's southern edge. The land north of his line was later sold as the 'New Hampshire Grants', and it became Vermont.\n\nSo Vermont got its southern border before it existed. When New York won control of the Grants in 1764, this line became the boundary between Massachusetts and New York's northeastern counties. When Vermont declared independence in 1777, and when it joined the Union in 1791, the line stayed where Hazzen had put it. Unlike most of New England's borders, it was never seriously disputed, probably because the land along it, the Berkshire highlands and the hill towns, was cold and poor and drew few settlers in colonial times.\n\nLike the rest of Hazzen's line, it doesn't follow an exact parallel, because of his compass error. Massachusetts towns such as Williamstown, Clarksburg and Monroe sit just south of it, and Vermont's Bennington County and Windham County just north. The line runs through the Hoosac Range and the Deerfield River valley, without any natural feature to explain it. Its location comes only from a 1741 decision about a river nearly 100 miles away.",
+        "tags": [
+          "original-colony",
+          "surveying",
+          "survey-error"
+        ],
+        "verify": "Unconfirmed: how far west Hazzen's own 1741 survey reached.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Northern_boundary_of_Massachusetts"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "NY-VT",
+    "states": [
+      "NY",
+      "VT"
+    ],
+    "split_at": [
+      [
+        -73.398,
+        43.56808
+      ],
+      [
+        -73.30253,
+        43.62572
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "NY-VT-lake-champlain",
+        "anchor": [
+          -73.36,
+          44.3
+        ],
+        "physical": {
+          "type": "lake",
+          "name": "Lake Champlain (the deepest channel)"
+        },
+        "agreements": [
+          "vermont-statehood-1791",
+          "ny-vt-line-1790"
+        ],
+        "established": "1790-10-07",
+        "summary": "Lake Champlain became Vermont's western border in the 1790 settlement that ended New York's claim to the 'New Hampshire Grants'.",
+        "points": [
+          "The lake was the main invasion route between Canada and the colonies. Forts at Crown Point and Ticonderoga guarded it.",
+          "After 1764, New York claimed the land east of the lake, and the settlers there, led by Ethan Allen's Green Mountain Boys, resisted.",
+          "In the 1790 settlement New York accepted $30,000 and Vermont's borders, which run through the lake's deepest channel.",
+          "In March 1998 a federal law named the lake a 'Great Lake' for research funding. The Senate reversed it 18 days later."
+        ],
+        "narrative": "Lake Champlain is long, narrow and deep, a natural line, and it was the main invasion route between French Canada and the English colonies for more than a century. Forts at Crown Point and Ticonderoga guarded its southern end. In 1775 Ethan Allen and the Green Mountain Boys, with Benedict Arnold, captured Ticonderoga, one of the first American victories of the Revolution.\n\nThose same Green Mountain Boys had spent the previous ten years fighting New York. After the king ruled in 1764 that New York reached all the way east to the Connecticut River, the settlers on the New Hampshire Grants refused New York's authority and eventually created Vermont. The two sides argued over where the line should run. Vermont's settlers held land east of the lake, and New York's landlords and courts held the Hudson Valley and the land west of it.\n\nThe compromise of 1790 made Lake Champlain Vermont's western border from the Canadian line south almost to Whitehall. New York gave up its claims to the Grants in exchange for $30,000, and Vermont entered the Union in 1791. The line runs through the deepest channel of the lake, which puts most of the islands of Grand Isle County on the Vermont side. The lake is now shared by New York, Vermont and Quebec. In March 1998 a federal law named it a Great Lake so that it could get research funding. After protests from the Great Lakes states, the Senate reversed the change 18 days later, though Vermont kept the funding.",
+        "tags": [
+          "original-colony",
+          "lake-access",
+          "boundary-dispute",
+          "geography"
+        ],
+        "verify": "Unconfirmed: the 1790 agreement's wording on the lake channel.",
+        "sources": [
+          "https://www.uvm.edu/seagrant/2025/03/17/why-isnt-lake-champlain-a-great-lake/"
+        ]
+      },
+      {
+        "segment_id": "NY-VT-poultney",
+        "anchor": [
+          -73.3718,
+          43.6245
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Poultney River"
+        },
+        "agreements": [
+          "ny-vt-line-1790"
+        ],
+        "established": "1790-10-07",
+        "summary": "A short stretch of the Poultney River links the Lake Champlain line to the surveyed land line, near the lake's southern tip at Whitehall.",
+        "points": [
+          "The 1790 New York–Vermont settlement used the Poultney River between the lake and the land line.",
+          "Whitehall (then Skenesborough) was the head of navigation on Lake Champlain, and Benedict Arnold built a fleet there in 1776.",
+          "The river's channel has moved over time, so the states have had to adjust the line by agreement."
+        ],
+        "narrative": "Near the southern tip of Lake Champlain, where the lake narrows near Whitehall, New York, the border follows a short stretch of the Poultney River before turning south. The 1790 agreement between New York and Vermont used the river as the connection between the lake and the surveyed land line that runs south toward Massachusetts.\n\nThe area mattered more than its size suggests. Whitehall, originally Skenesborough, was the head of navigation on Lake Champlain. In 1776 Benedict Arnold built a small American fleet there that fought the British at Valcour Island and delayed their invasion from Canada by a year. Settlers on the Vermont side and landholders on the New York side had argued over this ground since the 1760s.\n\nRivers make clear borders until they move. The Poultney's channel has shifted over the past two centuries, and the states have adjusted the line by agreement more than once. It's a small reminder that a 'natural' border is natural only until the river changes course.",
+        "tags": [
+          "river",
+          "boundary-dispute"
+        ],
+        "verify": "Unconfirmed: later adjustments to the Poultney line; Skenesborough shipbuilding of 1776.",
+        "sources": []
+      },
+      {
+        "segment_id": "NY-VT-twenty-mile-line",
+        "anchor": [
+          -73.26,
+          43.1
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Line roughly 20 miles east of the Hudson River"
+        },
+        "agreements": [
+          "ny-vt-line-1790",
+          "ct-ny-agreement-1683"
+        ],
+        "established": "1790-10-07",
+        "summary": "A surveyed line about 20 miles east of the Hudson. Neighboring colonies copied the distance from the 1683 New York–Connecticut deal.",
+        "points": [
+          "In 1683 New York and Connecticut agreed that New York would reach 20 miles east of the Hudson, and Massachusetts followed the same principle.",
+          "New Hampshire's governor Benning Wentworth used the same line as the western edge of his Vermont township grants.",
+          "In the 1790 settlement New York accepted a line along the western edges of those grant towns.",
+          "The result is that the NY–VT, NY–MA and NY–CT lines form one rough north–south line."
+        ],
+        "narrative": "South of the Poultney River, the Vermont–New York border is a surveyed line that runs roughly 20 miles east of the Hudson River. That 20-mile figure goes back to a much older compromise. In 1683 New York and Connecticut agreed that New York would reach 20 miles east of the Hudson and no farther. Massachusetts later accepted the same principle for its western edge. When New Hampshire's governor Benning Wentworth began selling townships in what became Vermont, he claimed New Hampshire reached just as far west as its neighbors, to the 20-mile line, and laid out his western towns along it.\n\nThe Crown ruled in 1764 that New York actually reached all the way east to the Connecticut River, and the line lost its meaning for a time. But it lived on in the town boundaries Wentworth had drawn. When New York finally recognized Vermont in 1790, the new line followed the western edges of those old grant towns, which in effect brought back the 20-mile line Wentworth had assumed.\n\nThat's why the New York–Vermont, New York–Massachusetts and New York–Connecticut lines line up as a single rough north–south line, all about 20 miles from the Hudson. It's one of the clearest examples on the map of a colonial compromise between neighbors being copied by one colony after another.",
+        "tags": [
+          "original-colony",
+          "surveying",
+          "land-speculation",
+          "boundary-dispute"
+        ],
+        "verify": "Unconfirmed: that the 1790 line followed the western edges of the Wentworth grant towns.",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "border_id": "MA-NY",
+    "states": [
+      "MA",
+      "NY"
+    ],
+    "segments": [
+      {
+        "segment_id": "MA-NY",
+        "anchor": [
+          -73.45,
+          42.3
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Line roughly 20 miles east of the Hudson River"
+        },
+        "agreements": [
+          "ma-ny-agreement-1773",
+          "treaty-of-hartford-1786",
+          "boston-corner-cession-1855"
+        ],
+        "established": "1787",
+        "summary": "Massachusetts' 'sea to sea' charter and New York's grant overlapped. A line about 20 miles east of the Hudson ended the dispute, and an isolated corner later moved to New York.",
+        "points": [
+          "In the mid-1700s, Massachusetts encouraged tenant farmers on New York's large manors to rebel against their landlords, which led to riots.",
+          "The colonies agreed on a line about 20 miles east of the Hudson in May 1773. The Revolution delayed it, and the line was settled in July 1787.",
+          "The Treaty of Hartford (1786) gave New York jurisdiction over western New York, and gave Massachusetts the right to sell about 6 million acres there (later the Phelps and Gorham Purchase).",
+          "Boston Corner, a triangle cut off from the rest of Massachusetts, was given to New York in 1853. An illegal prizefight was held there that October, and Congress confirmed the transfer in January 1855."
+        ],
+        "narrative": "On paper, Massachusetts' 1629 charter ran 'from sea to sea', all the way to the Pacific. New York's 1664 grant to the Duke of York ran east to the Connecticut River. Both claims overlapped across the Berkshires and the Hudson Valley. In the middle of the 1700s that turned violent. New York's great manor lords, the Livingstons and Van Rensselaers, rented land to tenant farmers, and Massachusetts encouraged those tenants to rebel and get their land from Massachusetts instead. There were riots, arrests and shootings on the manors.\n\nIn 1773 the two colonies agreed on a line about 20 miles east of the Hudson, copying the principle New York and Connecticut had used since 1683. The Revolution got in the way, and the line wasn't settled until a final agreement in July 1787. The western land claims took longer. In the 1786 Treaty of Hartford, New York kept political control of western New York, but Massachusetts got the right to sell about six million acres there. Massachusetts quickly sold it to speculators, including Phelps and Gorham and later Robert Morris.\n\nThe surveyed line left an odd corner. Boston Corner, a small triangle west of the Taconic ridge, belonged to Massachusetts, but the only way to reach it was through New York. Massachusetts officials couldn't easily get there, so outlaws and prizefighters used it. Massachusetts agreed to give the corner to New York in May 1853, and New York accepted that July. Before Congress could approve the transfer, the boxers John Morrissey and Yankee Sullivan held an illegal bare-knuckle championship fight there in October 1853, in front of more than 3,000 people. Congress confirmed the transfer in January 1855.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "boundary-dispute",
+          "land-speculation",
+          "surveying"
+        ],
+        "verify": "Unconfirmed: the tenant riots on the manors in the 1750s–60s.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Treaty_of_Hartford_(1786)",
+          "https://en.wikipedia.org/wiki/Boston_Corner,_New_York",
+          "https://www.govinfo.gov/content/pkg/STATUTE-10/pdf/STATUTE-10-Pg602.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "CT-MA",
+    "states": [
+      "CT",
+      "MA"
+    ],
+    "segments": [
+      {
+        "segment_id": "CT-MA",
+        "anchor": [
+          -72.5,
+          42.03
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Woodward and Saffery line (1642), with the Southwick Jog"
+        },
+        "agreements": [
+          "woodward-saffery-survey-1642",
+          "ct-ma-settlement-1804"
+        ],
+        "established": "1804",
+        "summary": "A 1642 survey placed Massachusetts' southern line roughly 4–7 miles too far south. The settlement of that error left the Southwick Jog.",
+        "points": [
+          "Nathaniel Woodward and Solomon Saffery marked the line in 1642, too far south.",
+          "A Connecticut survey in 1695 showed the error, but Massachusetts refused to accept it.",
+          "In 1749, Enfield, Suffield, Somers and Woodstock broke away and joined Connecticut.",
+          "Commissioners appointed in 1793 settled the line in 1804 and split the disputed land around the Congamond Lakes. That left the Southwick Jog in Massachusetts."
+        ],
+        "narrative": "Massachusetts' charter set its southern edge three miles south of the Charles River. In 1642 the colony hired two surveyors, Nathaniel Woodward and Solomon Saffery, to mark it. They didn't walk the line west through the woods. They seem to have measured at the coast and then sailed around Cape Cod and up the Connecticut River, taking star readings to find the same latitude. Their line ended up roughly four to seven miles too far south. It put the Connecticut River towns of Enfield, Suffield, Somers and Woodstock under Massachusetts, even though Connecticut people had settled much of that land.\n\nA Connecticut survey in 1695 showed the error, but Massachusetts refused to accept it. In 1749 the disputed towns, tired of Massachusetts taxes and influenced by Connecticut's more popular government, voted to join Connecticut, and Connecticut took them in. Massachusetts protested for decades but couldn't get them back.\n\nThe final settlement in 1804 explains the border's one odd feature, the Southwick Jog. Commissioners appointed in 1793 couldn't agree on the land around the Congamond Lakes, so they split it. Massachusetts kept the lakes and the land to their west, and Connecticut kept the rest. That's why a small notch drops south into Connecticut, the only break in an otherwise nearly straight line. Generations of children in Granby, Connecticut have learned their state's map by asking why that notch is there.",
+        "tags": [
+          "original-colony",
+          "survey-error",
+          "surveying",
+          "boundary-dispute"
+        ],
+        "verify": "Unconfirmed: Woodward and Saffery's method (sailing up the Connecticut); the 1749 secession of the towns.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southwick_Jog",
+          "https://www.mass.gov/news/massachusetts-takes-a-jog-the-story-behind-southwicks-curious-border"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "MA-RI",
+    "states": [
+      "MA",
+      "RI"
+    ],
+    "split_at": [
+      [
+        -71.38155,
+        42.01881
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "MA-RI-north-line",
+        "anchor": [
+          -71.6,
+          42.013
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Northern line (continuation of the 1642 Woodward–Saffery line)"
+        },
+        "agreements": [
+          "woodward-saffery-survey-1642",
+          "rhode-island-charter-1663",
+          "rhode-island-v-massachusetts-1846"
+        ],
+        "established": "1846",
+        "summary": "The eastern end of the 1642 Woodward and Saffery line. Rhode Island said it was misplaced, but the Supreme Court left it alone in 1846.",
+        "points": [
+          "The line was supposed to run three miles south of the Charles River, and the 1642 surveyors placed it too far south.",
+          "Rhode Island, chartered only in 1663, was often squeezed by its larger neighbors.",
+          "Rhode Island v. Massachusetts was one of the first Supreme Court cases between two states. In 1838 the court agreed it could hear the case.",
+          "In 1846 the court ruled for Massachusetts, because Rhode Island couldn't prove the mistake it claimed."
+        ],
+        "narrative": "Rhode Island's northern border is the eastern piece of the same line that Nathaniel Woodward and Solomon Saffery marked in 1642 for Massachusetts' southern limit. It was supposed to run three miles south of the southernmost part of the Charles River. The pair placed it too far south. In the Connecticut River valley that error lost Massachusetts several towns. Rhode Island suffered from the same error. It said the true line should be further north and that Massachusetts had taken a strip of its land.\n\nRhode Island was the least popular colony in New England. Its neighbors called it 'Rogues' Island' for its religious tolerance and its rough politics. It received its charter only in 1663, and Massachusetts, Plymouth and Connecticut all tried to shrink it. In 1832 Rhode Island took the northern line to the Supreme Court in one of the first cases between two states, Rhode Island v. Massachusetts. In 1838 the court agreed it could hear the case. In 1846 it decided for Massachusetts. Rhode Island couldn't prove the mistake it claimed, so the court left the line at the old Woodward and Saffery marker.\n\nThe result is the straight line north of Woonsocket and Burrillville. It's still marked by stones that reflect 17th-century guesses about where the Charles River ended.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "survey-error",
+          "supreme-court",
+          "boundary-dispute"
+        ],
+        "verify": "",
+        "sources": [
+          "https://supreme.justia.com/cases/federal/us/45/591/"
+        ]
+      },
+      {
+        "segment_id": "MA-RI-east-line",
+        "anchor": [
+          -71.33,
+          41.85
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Eastern line, three miles east of Narragansett Bay (adjusted 1862)"
+        },
+        "agreements": [
+          "rhode-island-charter-1663",
+          "royal-decision-1746",
+          "ma-ri-exchange-1862"
+        ],
+        "established": "1862-03-01",
+        "summary": "Rhode Island's eastern line comes from its 1663 charter, a 1746 royal decision and a land swap in 1862 to fix the line through two mill towns.",
+        "points": [
+          "The 1663 charter set the line three miles east of Narragansett Bay, which conflicted with Plymouth and later with Massachusetts.",
+          "In 1746 the king in council gave Rhode Island several towns east of the bay, including Bristol, Tiverton, Little Compton, Warren and Cumberland.",
+          "By the 1800s the line ran through two mill towns: Pawtucket, split by the Blackstone River, and Fall River.",
+          "After both states sued in 1852, a Supreme Court decree took effect in March 1862. Rhode Island got East Providence (western Seekonk) and Pawtucket, and Massachusetts got about 11 square miles at Fall River."
+        ],
+        "narrative": "Rhode Island's 1663 charter set its eastern limit at a line three miles east and northeast of Narragansett Bay. That conflicted with Plymouth Colony, and after 1691 with Massachusetts, which had taken over Plymouth and governed the shore towns along the bay. In 1746 the king in council gave Rhode Island the towns of Bristol, Tiverton, Little Compton, Warren and Cumberland, which more than doubled the land it held east of the bay.\n\nThe boundary then ran through the middle of two growing mill towns. Pawtucket was split by the Blackstone River, with part in each state. Fall River was split by the line itself, so in the mid-1800s Fall River, Massachusetts sat next to 'Fall River, Rhode Island', and police on each side couldn't easily cross into the other. These were two of the busiest textile towns in America, and the arrangement made little sense.\n\nIn 1852 both states asked the Supreme Court to settle the line. The court sent engineers to mark it in 1860, and its decree took effect in March 1862. Massachusetts gave Rhode Island the western part of Seekonk, which became East Providence, and the Massachusetts town of Pawtucket on the east bank of the Blackstone. Massachusetts got about 11 square miles that extended Fall River south to its present boundary. That's why the line has the zigzags it does today. It's one of the few state borders moved on purpose to fit how cities had grown.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "industry",
+          "boundary-dispute",
+          "supreme-court"
+        ],
+        "verify": "Unconfirmed: the towns transferred by the 1746 royal decision.",
+        "sources": [
+          "https://www.yahoo.com/news/did-rhode-island-border-story-100355992.html",
+          "https://archive.org/download/commonwealthofma00taun/commonwealthofma00taun.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "CT-RI",
+    "states": [
+      "CT",
+      "RI"
+    ],
+    "split_at": [
+      [
+        -71.79755,
+        41.4167
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "CT-RI-pawcatuck",
+        "anchor": [
+          -71.83,
+          41.37
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Pawcatuck River and Ashaway River"
+        },
+        "agreements": [
+          "rhode-island-charter-1663"
+        ],
+        "established": "1663",
+        "summary": "Rhode Island's 1663 charter set its western edge at the Pawcatuck River, settling a conflict with Connecticut's 1662 charter, which reached all the way to Narragansett Bay.",
+        "points": [
+          "Connecticut's 1662 charter reached east to Narragansett Bay, and Rhode Island's 1663 charter set its own western edge at the Pawcatuck.",
+          "The two colonies' agents, John Clarke and John Winthrop Jr., worked out the compromise in London.",
+          "The land east of the river, the Narragansett Country, stayed in dispute for decades.",
+          "Today the river runs through one community in two states: Westerly, Rhode Island and Pawcatuck, Connecticut."
+        ],
+        "narrative": "Connecticut's 1662 charter gave it everything east to Narragansett Bay, which would have taken half of Rhode Island. A year later, Rhode Island's agent John Clarke got a charter that put the line much farther west, at 'the Pawcatuck River, otherwise called Narragansett River'. Both charters came from the same king, and they contradicted each other. Clarke and Connecticut's agent, John Winthrop Jr., negotiated a compromise in London that made the Pawcatuck the boundary near the coast.\n\nThe Narragansett Country, between the bay and the Pawcatuck, was still disputed for decades. Connecticut sent settlers and officers, Rhode Island arrested them, and both sides wrote to the Crown. The Pawcatuck itself, flowing past Westerly, Rhode Island and Pawcatuck, Connecticut, was a clear line on the ground, and it held even while the land behind it was in dispute.\n\nToday the river passes through one community split between two states. Westerly and Pawcatuck share a downtown, a bridge and a local economy, but they have different taxes, schools and state laws. It's a common pattern: a river that once divided colonies now runs through the middle of a single town.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "river",
+          "boundary-dispute"
+        ],
+        "verify": "Unconfirmed: the details of the Clarke–Winthrop agreement.",
+        "sources": [
+          "https://connecticuthistory.org/surveying-connecticuts-borders/"
+        ]
+      },
+      {
+        "segment_id": "CT-RI-north-line",
+        "anchor": [
+          -71.79,
+          41.75
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Line north from the Ashaway River to the Massachusetts line"
+        },
+        "agreements": [
+          "rhode-island-charter-1663",
+          "ct-ri-agreement-1703"
+        ],
+        "established": "1728",
+        "summary": "The colonies agreed on this line in 1703 and marked it with stone heaps in 1728. Its slightly crooked course was accepted rather than corrected.",
+        "points": [
+          "The 1703 agreement ran the line from the Ashaway River to the corner of an old land purchase, then due north to Massachusetts.",
+          "Stone heaps were put along the line in 1728.",
+          "Chain-and-compass surveying left the line slightly crooked, and the states kept the old markers.",
+          "A joint survey in 1839–40 and a commission report in 1941 settled which monuments count."
+        ],
+        "narrative": "North of the Pawcatuck and Ashaway rivers, the charters gave little guidance, and for 40 years each colony tried to claim towns on the other side. In 1703 they agreed on a line running from the mouth of the Ashaway to the corner of an old land purchase and then due north to Massachusetts. In 1728 the line was marked on the ground with heaps of stones.\n\nWhen modern surveyors checked the old line, it wasn't straight. The colonial chain-and-compass crews had drifted east and west as they went, and the markers they left follow their path, not an ideal straight line. Rather than move the boundary, both states accepted the old markers. A joint survey in 1839–40 re-marked the line, and a commission report in 1941, accepted by both states, settled which monuments count.\n\nThe result is a nearly straight line with slight wobbles, running through the quiet towns of Voluntown, Sterling and Thompson on the Connecticut side and Hopkinton, Exeter, Coventry, Foster and Burrillville on the Rhode Island side. Nothing in the landscape marks it. It shows how surveyors working with chains and compasses in thick woods could leave a line that later generations simply had to accept.",
+        "tags": [
+          "original-colony",
+          "surveying",
+          "survey-error",
+          "boundary-dispute"
+        ],
+        "verify": "",
+        "sources": [
+          "https://digital.newberry.org/ahcb/documents/RI_Consolidated_Chronology.htm",
+          "https://portal.ct.gov/-/media/dot/documents/dcsurvey/ctri1997pdf.pdf",
+          "https://connecticuthistory.org/surveying-connecticuts-borders/"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "CT-NY",
+    "states": [
+      "CT",
+      "NY"
+    ],
+    "segments": [
+      {
+        "segment_id": "CT-NY",
+        "anchor": [
+          -73.52,
+          41.6
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Line roughly 20 miles east of the Hudson, with the Greenwich panhandle and the Oblong"
+        },
+        "agreements": [
+          "treaty-of-hartford-1650",
+          "ct-ny-agreement-1683",
+          "oblong-survey-1731"
+        ],
+        "established": "1731",
+        "summary": "A 1683 deal set the line 20 miles east of the Hudson, but let Connecticut keep Greenwich and Stamford in exchange for giving New York 'the Oblong'.",
+        "points": [
+          "The Duke of York's 1664 grant ran to the Connecticut River, and Connecticut's 1662 charter ran west to the Pacific.",
+          "In 1683 they agreed on a line 20 miles east of the Hudson.",
+          "Connecticut kept its coastal towns, Greenwich and Stamford, which formed a panhandle.",
+          "In return New York got 'the Oblong', a strip a little under two miles wide and about 50 miles long, roughly 61,000 acres.",
+          "The line was surveyed and marked in 1731."
+        ],
+        "narrative": "When the English took New Netherland from the Dutch in 1664, the Duke of York's grant ran east to the Connecticut River, which would have taken half of Connecticut. Connecticut's own charter of 1662 ran west to the Pacific. The king's commissioners first drew a line that made Connecticut happy, based on a mistaken idea of how the coast ran. Later governors of New York wanted it changed.\n\nIn 1683 the two colonies reached the deal that shaped this border. The general rule would be a line 20 miles east of the Hudson. But Connecticut settlers had already built towns along the coast at Greenwich and Stamford, closer than 20 miles to the river. So Connecticut kept a panhandle along Long Island Sound. In exchange, it gave New York a long, thin strip of land along the rest of the border, called 'the Oblong', a little under two miles wide and about 50 miles long, roughly 61,000 acres. That way the totals evened out. The line was finally surveyed and marked in 1731.\n\nThat's why the border has a stair-step at its southern end. Greenwich sits on a piece of Connecticut that juts southwest, and the towns of the Oblong, such as Pawling and Amenia, have been in New York ever since. The deal was an unusually tidy way of trading land of equal size.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "boundary-dispute",
+          "surveying"
+        ],
+        "verify": "Unconfirmed: the details of the 1650 Hartford treaty line.",
+        "sources": [
+          "https://colonialwarsct.org/1731.htm",
+          "https://en.wikipedia.org/wiki/Border_disputes_between_New_York_and_Connecticut"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "NJ-NY",
+    "states": [
+      "NJ",
+      "NY"
+    ],
+    "split_at": [
+      [
+        -73.89404,
+        40.99719
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "NJ-NY-harbor",
+        "anchor": [
+          -74.05,
+          40.75
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Hudson River, Upper New York Bay, Kill van Kull and Arthur Kill"
+        },
+        "agreements": [
+          "nj-ny-compact-1834",
+          "new-jersey-v-new-york-1998"
+        ],
+        "established": "1834",
+        "summary": "The 1834 compact put the boundary in the middle of the Hudson and the harbor, but gave New York the water and its islands. Ellis Island was later split.",
+        "points": [
+          "New Jersey's 1664 grant made the Hudson its eastern edge, but New York controlled the harbor.",
+          "Under the 1834 compact, the line runs down the middle of the water. New York governs the water and the islands, and New Jersey owns the land under the water on its side.",
+          "Ellis Island grew from about 3 acres to about 27.5 acres with fill added on New Jersey's side.",
+          "In New Jersey v. New York (1998), the Supreme Court gave New Jersey about 22.8 acres of the fill."
+        ],
+        "narrative": "When the Duke of York gave New Jersey to John Berkeley and George Carteret in 1664, it was described as the land between the Hudson and the Delaware, with the Hudson as its eastern edge. New York held onto the harbor and the islands in it, and for 170 years the two states argued over who controlled the water and its shipping, oyster beds and wharves.\n\nThe 1834 compact, approved by Congress, set up the unusual rules that still apply. The boundary runs down the middle of the Hudson, the bay and the kills around Staten Island. But New York has authority over the water itself and the islands in it (Staten Island, Liberty Island and Ellis Island), while New Jersey owns the land under the water on its side of the line. It was an attempt to share an extremely valuable harbor.\n\nEllis Island tested the deal. The original island, about three acres, belonged to New York. From 1890 to 1934 the federal government expanded it with fill, much of it from subway digging and ships' ballast, until it reached about 27 acres. The new land sat on New Jersey's underwater ground. In New Jersey v. New York (1998), the Supreme Court gave New Jersey the filled land, about 83 percent of the island. Most of the main immigration building is legally in New Jersey.",
+        "tags": [
+          "original-colony",
+          "river",
+          "water-access",
+          "boundary-dispute",
+          "supreme-court",
+          "industry"
+        ],
+        "verify": "",
+        "sources": [
+          "https://en.wikipedia.org/wiki/New_Jersey_v._New_York",
+          "https://www.law.cornell.edu/supremecourt/text/523/767"
+        ]
+      },
+      {
+        "segment_id": "NJ-NY-land-line",
+        "anchor": [
+          -74.3,
+          41.17
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Straight line from the Hudson at 41° N to the Delaware at Tri-States Rock (1774)"
+        },
+        "agreements": [
+          "nj-ny-boundary-commission-1769"
+        ],
+        "established": "1774",
+        "summary": "A 1769 royal commission ended a long 'border war' with a straight diagonal line from the Hudson at 41° N to the Delaware at about 41°21′ N.",
+        "points": [
+          "New Jersey claimed land north to 41°40′ on the Delaware, which overlapped with New York.",
+          "For decades settlers in the strip faced competing taxes, land titles and arrests.",
+          "A royal commission created on October 7, 1769 set the line. The legislatures ratified it in 1772, and the king approved it in 1773.",
+          "In 1774 surveyors set 48 numbered stones, one every mile. In 1882 they were replaced with granite monuments.",
+          "The line ends at Tri-States Rock in Port Jervis."
+        ],
+        "narrative": "New Jersey's original grant gave it land north to a point on the Delaware River at 41°40′ north. That would have put much of what is now Orange County, New York inside New Jersey. New York disagreed, and from the 1720s to the 1760s farmers along the disputed strip paid taxes to both colonies, had their land titles challenged by both, and sometimes fought each other. Sheriffs from one colony arrested settlers from the other, and the troubles are sometimes called a 'border war'.\n\nIn 1769 a royal commission split the difference. The line would run from the Hudson at 41° north straight northwest to the mouth of the Mahackamack (Neversink) River on the Delaware, at about 41°21′. The colonial legislatures accepted the line in 1772, and the king approved it in 1773. In 1774, just before the Revolution, surveyors finished marking it with 48 numbered stones, one every mile.\n\nThe line ends at Tri-States Rock in Port Jervis, where New York, New Jersey and Pennsylvania meet in the Delaware River. In 1882 a joint commission found most of the old stones and replaced them with granite monuments. Its diagonal shape looks out of place among the river lines around it because it was a compromise, not a natural boundary.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "boundary-dispute",
+          "surveying"
+        ],
+        "verify": "Unconfirmed: New Jersey's 41°40′ claim.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/New_York-New_Jersey_Line_War",
+          "https://jerseyhistory.org/mg0237"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "NY-PA",
+    "states": [
+      "NY",
+      "PA"
+    ],
+    "split_at": [
+      [
+        -79.7614,
+        41.99883
+      ],
+      [
+        -75.35953,
+        41.99946
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "NY-PA-delaware",
+        "anchor": [
+          -75.1,
+          41.75
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Delaware River"
+        },
+        "agreements": [
+          "pennsylvania-charter-1681",
+          "nj-ny-boundary-commission-1769"
+        ],
+        "established": "1774",
+        "summary": "William Penn's 1681 charter made the Delaware River Pennsylvania's eastern edge. North of New Jersey, it separates Pennsylvania from New York.",
+        "points": [
+          "The 1681 charter used the Delaware, one of the few interior landmarks known in London.",
+          "This stretch runs from Tri-States Rock at Port Jervis up to where the river meets the 42nd parallel.",
+          "Roebling's Delaware Aqueduct (1847–49) carried the Delaware and Hudson Canal, which shipped Pennsylvania coal, across the river. It's the oldest existing wire suspension bridge in the country.",
+          "The upper Delaware is now a National Scenic and Recreational River."
+        ],
+        "narrative": "William Penn's 1681 charter made the Delaware River his colony's eastern boundary. North of where New Jersey ends at Tri-States Rock in Port Jervis, the same river divides Pennsylvania from New York, running up through the Catskill and Pocono country to where it meets the 42nd parallel near Hancock, New York.\n\nThe Delaware was a natural choice. It was the main route inland from Philadelphia, and to the English officials writing charters in London it was one of the few known landmarks in the interior. The upper Delaware was frontier land in the 1700s. The Lenape lived there before the colonists, and Connecticut's settlers in Pennsylvania's Wyoming Valley also claimed the land along it.\n\nToday the upper Delaware is protected as a National Scenic and Recreational River. It has the oldest existing wire suspension bridge in the country, John Roebling's Delaware Aqueduct, built in 1847–49. It was built to carry the Delaware and Hudson Canal, which shipped Pennsylvania coal across the river to New York, so it shows how the border shaped trade.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "river",
+          "industry"
+        ],
+        "verify": "",
+        "sources": [
+          "https://www.nps.gov/upde/learn/historyculture/roeblingbridge.htm"
+        ]
+      },
+      {
+        "segment_id": "NY-PA-42nd-parallel",
+        "anchor": [
+          -77.5,
+          42.0
+        ],
+        "physical": {
+          "type": "parallel",
+          "name": "42nd parallel north"
+        },
+        "agreements": [
+          "pennsylvania-charter-1681",
+          "ny-pa-survey-1787"
+        ],
+        "established": "1787",
+        "summary": "Penn's charter set the northern edge at 'the beginning of the three and fortieth degree', which means the 42nd parallel. Surveyors marked it in the 1780s.",
+        "points": [
+          "The charter's wording was read as the 42nd parallel, where the 43rd degree begins.",
+          "Crews including Andrew Ellicott ran the line west from the Delaware in 1785–87, with a stone at every mile.",
+          "North of the line, New York and Massachusetts were selling large tracts to speculators, such as the Phelps and Gorham and Holland Land purchases."
+        ],
+        "narrative": "Penn's charter described the colony's northern edge as 'the beginning of the three and fortieth degree of northern latitude'. Read literally, that's the 42nd parallel, where the 43rd degree begins. Some Pennsylvanians argued for a line farther north, but after the Revolution the two states accepted 42° and appointed surveyors to mark it.\n\nIn 1785–1787 crews including Andrew Ellicott, who later surveyed Washington, D.C., ran the line west from the Delaware River through more than 250 miles of forest. They cut a wide path through the trees and set up stone markers every mile. It was one of the first major surveys of the new nation, and it gave surveyors experience with the astronomical methods used later on western borders.\n\nIt's remarkably straight for a line run by hand. Most of its markers survive, numbered from the Delaware. To the north lay land that New York and Massachusetts were then selling to speculators, the Phelps and Gorham and Holland Land purchases. To the south were Pennsylvania's own northern tier counties, such as Tioga, Potter and McKean, which were still frontier.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "graticule",
+          "surveying"
+        ],
+        "verify": "Unconfirmed: the survey dates (1785–87) and Andrew Ellicott's role.",
+        "sources": []
+      },
+      {
+        "segment_id": "NY-PA-erie-triangle",
+        "anchor": [
+          -79.76,
+          42.15
+        ],
+        "physical": {
+          "type": "meridian",
+          "name": "Eastern edge of the Erie Triangle (meridian north to Lake Erie)"
+        },
+        "agreements": [
+          "erie-triangle-purchase-1792"
+        ],
+        "established": "1792",
+        "summary": "This short meridian line is the eastern edge of the Erie Triangle, which Pennsylvania bought in 1792 to get a port on Lake Erie.",
+        "points": [
+          "On the 42nd parallel alone, Pennsylvania would have had almost no Lake Erie shore and no harbor.",
+          "New York (1781) and Massachusetts (1785) gave their claims to the federal government.",
+          "In 1792 Pennsylvania bought about 202,000 acres for $151,640.25 (75 cents an acre).",
+          "Erie's Presque Isle Bay became the base for Perry's fleet in the War of 1812."
+        ],
+        "narrative": "On the 42nd parallel alone, Pennsylvania would have had only a few miles of Lake Erie shore, and no harbor. The land north of the parallel, the 'Erie Triangle', was claimed by New York, Massachusetts, Connecticut and Virginia. New York (1781) and Massachusetts (1785) gave their claims to the federal government, which then owned the triangle.\n\nPennsylvania wanted a port on the Great Lakes, and Presque Isle Bay at Erie was the best natural harbor on the south shore of Lake Erie. In 1792 the state bought the triangle, about 202,000 acres, from the federal government for $151,640.25, or 75 cents an acre. The Iroquois also gave up their claims in separate treaties. The triangle's eastern edge, a line running due north from the 42nd parallel to the lake, became the New York–Pennsylvania border.\n\nThe purchase paid off. In 1813 Oliver Hazard Perry built his fleet at Erie and sailed out to defeat the British at the Battle of Lake Erie, sending the famous message 'We have met the enemy and they are ours'. Later Erie became a lake port and rail center. Without the Erie Triangle, Pennsylvania would have no Great Lakes shore at all. The short straight line is how it got one.",
+        "tags": [
+          "lake-access",
+          "water-access",
+          "land-speculation",
+          "graticule"
+        ],
+        "verify": "",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Erie_Triangle",
+          "https://www.erieyesterday.org/settlement-of-the-erie-triangle/"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "NJ-PA",
+    "states": [
+      "NJ",
+      "PA"
+    ],
+    "segments": [
+      {
+        "segment_id": "NJ-PA",
+        "anchor": [
+          -75.0,
+          40.5
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Delaware River (middle of the channel; islands divided by agreement)"
+        },
+        "agreements": [
+          "pennsylvania-charter-1681",
+          "nj-pa-compact-1783"
+        ],
+        "established": "1783",
+        "summary": "The Delaware River has divided New Jersey from Pennsylvania since the 1664 and 1681 grants. A 1783 compact settled who controlled the river and its islands.",
+        "points": [
+          "New Jersey's 1664 grant and Pennsylvania's 1681 charter both used the Delaware as their shared edge.",
+          "The 1783 compact gave both states shared rights on the river and divided the islands between them.",
+          "Washington crossed here on Christmas night of 1776 to attack Trenton.",
+          "Since 1961 the Delaware River Basin Commission, made up of four states and the federal government, has managed the river's water."
+        ],
+        "narrative": "The Delaware River separated New Jersey from Pennsylvania before either existed as we know them. When the Duke of York granted New Jersey in 1664, its western edge was the Delaware. When Charles II granted Pennsylvania to William Penn in 1681, its eastern edge was the same river. Penn himself had been a trustee of West Jersey before he got his own colony, so he knew the river well.\n\nThe question was who owned the water, and the islands in it. In 1783, just as the Revolution was ending, the two states signed a compact. Each would have the same rights on the river and shared jurisdiction over it, and the islands were divided between them, with most going to whichever state's shore they lay closer to. Later agreements dealt with fishing, bridges and the river's main channel.\n\nThe Delaware is still the busiest river border in the region. Washington crossed it on Christmas night of 1776 to attack Trenton. Today it carries the Philadelphia–Camden port traffic. Since 1961 it has also been managed by the Delaware River Basin Commission, a five-way agreement among New Jersey, Pennsylvania, New York, Delaware and the federal government that allocates the river's water.",
+        "tags": [
+          "original-colony",
+          "royal-charter",
+          "river",
+          "water-access"
+        ],
+        "verify": "Unconfirmed: the terms of the 1783 compact; Penn's role in West Jersey.",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "border_id": "ME-CAN",
+    "states": [
+      "ME"
+    ],
+    "split_at": [
+      [
+        -70.0564,
+        46.4166
+      ],
+      [
+        -69.22441,
+        47.45967
+      ],
+      [
+        -67.7905,
+        47.06795
+      ],
+      [
+        -67.78116,
+        45.94302
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "ME-CAN-highlands",
+        "anchor": [
+          -70.6,
+          45.6
+        ],
+        "physical": {
+          "type": "ridge",
+          "name": "The 'highlands' dividing St. Lawrence and Atlantic watersheds"
+        },
+        "agreements": [
+          "treaty-of-paris-1783",
+          "webster-ashburton-1842"
+        ],
+        "established": "1842-08-09",
+        "summary": "The 1783 Treaty of Paris put Maine's northern edge on vaguely described 'highlands'. The 1842 Webster–Ashburton Treaty kept the actual watershed along this stretch.",
+        "points": [
+          "The treaty described the line as the 'highlands which divide those rivers that empty themselves into the river St. Lawrence, from those which fall into the Atlantic Ocean'.",
+          "In much of the area there is no clear ridge, only low hills, bogs and lakes.",
+          "The United States and Britain claimed very different 'highlands', leaving about 12,000 square miles in dispute.",
+          "On this stretch, from the New Hampshire corner northeast, the 1842 treaty follows the actual watershed."
+        ],
+        "narrative": "The 1783 Treaty of Paris drew the northern boundary of Maine, then part of Massachusetts, in words rather than on a map. It ran along 'the highlands which divide those rivers that empty themselves into the river St. Lawrence, from those which fall into the Atlantic Ocean'. The negotiators in Paris had never seen this country, and the words described something that doesn't really exist. There's no single ridge, only a confusing area of low hills, bogs and lakes where the watersheds meet.\n\nWhere were the highlands? Americans pointed to a line far to the north, close to the St. Lawrence. The British pointed to a line far to the south, near Mars Hill, which would have given them a direct route for a road and later a railway from Halifax to Quebec that didn't pass through American land. The 12,000 or so square miles in between were claimed by both sides for nearly 60 years.\n\nAlong the stretch from the New Hampshire corner northeast toward the Canadian town of Saint-Zacharie, the Webster–Ashburton Treaty of 1842 kept the treaty's idea and followed the actual watershed between rivers that flow north to the St. Lawrence and rivers that flow south to the Atlantic. Today the line runs through commercial timberland and the headwaters of the Kennebec and Chaudière, and it's crossed by a handful of logging roads. The watershed is there, but the land is so flat in places that it's hard to see.",
+        "tags": [
+          "treaty-with-britain",
+          "mountains",
+          "geography",
+          "boundary-dispute"
+        ],
+        "verify": "",
+        "sources": [
+          "https://history.state.gov/milestones/1830-1860/webster-treaty"
+        ]
+      },
+      {
+        "segment_id": "ME-CAN-1842-lines",
+        "anchor": [
+          -69.6,
+          47.08
+        ],
+        "physical": {
+          "type": "survey_line",
+          "name": "Webster–Ashburton compromise lines (Southwest Branch of the St. John to Lake Pohenagamook)"
+        },
+        "agreements": [
+          "webster-ashburton-1842",
+          "netherlands-arbitration-1831"
+        ],
+        "established": "1842-08-09",
+        "summary": "Straight compromise lines from the 1842 Webster–Ashburton Treaty, which ended the Aroostook War by splitting the disputed land.",
+        "points": [
+          "In 1831 the King of the Netherlands, acting as arbitrator, proposed a split. The United States rejected it.",
+          "In 1838–39 lumbermen clashed in the Aroostook Valley, both sides sent militia, and Winfield Scott was sent to calm things down. No one was killed in battle.",
+          "Daniel Webster won over Maine partly with an old 'red line' map that seemed to support Britain's claim.",
+          "The United States got about 7,015 square miles and Britain about 5,012, including its route from Halifax to Quebec."
+        ],
+        "narrative": "These straight lines are where the treaty-makers gave up on the 1783 'highlands' and simply drew a line. After decades of failed negotiation, the United States and Britain asked the King of the Netherlands to arbitrate. In 1831 he decided the treaty's description couldn't be matched to the actual land and proposed splitting the disputed area. The United States, under pressure from Maine, rejected the award.\n\nThe dispute nearly turned into war. In 1838–1839 lumbermen from New Brunswick and Maine clashed over the timber in the Aroostook Valley. Maine sent militia, New Brunswick sent troops, Congress authorized 50,000 men, and President Van Buren sent General Winfield Scott to calm things down. The 'Aroostook War' ended with no battle deaths, but both governments saw it had to be settled.\n\nIn 1842 Secretary of State Daniel Webster and Britain's Lord Ashburton met in Washington and agreed on a compromise. Webster persuaded Maine and Massachusetts, partly by using an old map with a red line on it that seemed to support the British claim. The line runs up the Southwest Branch of the St. John River, then along a series of straight surveyed segments to Lake Pohenagamook. The United States got about 7,000 of the roughly 12,000 disputed square miles, and Britain got the land it needed for its route from Halifax to Quebec.",
+        "tags": [
+          "treaty-with-britain",
+          "surveying",
+          "boundary-dispute"
+        ],
+        "verify": "",
+        "sources": [
+          "https://history.state.gov/milestones/1830-1860/webster-treaty",
+          "https://en.wikipedia.org/wiki/Aroostook_War",
+          "https://bigthink.com/?p=73611"
+        ]
+      },
+      {
+        "segment_id": "ME-CAN-st-john",
+        "anchor": [
+          -68.4,
+          47.3
+        ],
+        "physical": {
+          "type": "river",
+          "name": "St. Francis and St. John rivers"
+        },
+        "agreements": [
+          "webster-ashburton-1842"
+        ],
+        "established": "1842-08-09",
+        "summary": "The 1842 treaty used the St. Francis and St. John rivers, which split the Acadian Madawaska community between two countries.",
+        "points": [
+          "French-speaking Acadians, displaced by the British in the 1750s, settled on both banks of the upper St. John.",
+          "The treaty put the line down the river, which divided parishes and families.",
+          "Madawaska, Maine and Edmundston, New Brunswick still share language and family ties, and the area's people still joke about the 'Republic of Madawaska'.",
+          "Maine wanted the Aroostook timber south of the river, and Britain wanted land to the north for its military road."
+        ],
+        "narrative": "The Webster–Ashburton Treaty followed the St. Francis River down to the St. John, then the St. John east to Grand Falls, New Brunswick. Choosing the river divided a community that had lived along both banks for generations.\n\nThe upper St. John valley was settled in the late 1700s by Acadians, French-speaking people expelled from Nova Scotia by the British in the 1750s and later displaced again. Their farms and parishes lined both sides of the river around Madawaska. When the treaty put the border down the middle of the river, families found themselves in two countries. Madawaska, Maine and Edmundston, New Brunswick face each other across the water, and they still share the French language, Catholic parishes and extended families. Local people once called the area the 'Republic of Madawaska', a joking name that's still used.\n\nThe St. John also explains the treaty's logic. Maine wanted the timber-rich Aroostook Valley south of the river, and Britain wanted the land to the north for its military road between Halifax and Quebec. A river that both sides could see and agree on was the obvious compromise. The Acadian community along it had no say.",
+        "tags": [
+          "treaty-with-britain",
+          "river",
+          "boundary-dispute"
+        ],
+        "verify": "Unconfirmed: when the Acadians settled the upper St. John; the 'Republic of Madawaska' name.",
+        "sources": []
+      },
+      {
+        "segment_id": "ME-CAN-north-line",
+        "anchor": [
+          -67.785,
+          46.5
+        ],
+        "physical": {
+          "type": "meridian",
+          "name": "Line due north from the source of the St. Croix River ('Monument Line')"
+        },
+        "agreements": [
+          "treaty-of-paris-1783",
+          "jay-treaty-1794",
+          "webster-ashburton-1842"
+        ],
+        "established": "1798",
+        "summary": "The 1783 treaty's line 'due north' from the source of the St. Croix, a straight line of about 78 miles (125 km) through Aroostook County.",
+        "points": [
+          "The Treaty of Paris ran the line due north from the St. Croix's source to the highlands.",
+          "A Jay Treaty commission identified the source in the 1790s, and the line was surveyed and re-marked in the 1800s.",
+          "Errors in the hand survey left small, permanent bends in the line.",
+          "Aroostook potato country lies to the west, with border towns such as Houlton and Fort Fairfield."
+        ],
+        "narrative": "The 1783 treaty said that from the source of the St. Croix River, the boundary would run 'due north' to the highlands. This long, straight line through Aroostook County is that line. It runs about 78 miles (125 km) from the monument at the St. Croix's source to the St. John River near Grand Falls.\n\nFirst, someone had to find the St. Croix's source. Under the Jay Treaty, a joint commission identified it in 1797–1798 and set a marker there. Surveyors then ran the 'due north' line in the early 1800s, and a later survey after 1842 marked it again with iron monuments. Because the line was surveyed by hand, it isn't perfectly straight. It bends slightly in places where the old crews' sightings drifted, and those bends are now permanent.\n\nThe line had a huge effect on the area. The potato farms of Aroostook County, among the most productive in the country in the twentieth century, sit just west of it. New Brunswick farms lie just east. Towns like Houlton and Fort Fairfield grew up near the line, with border crossings to the matching Canadian towns.",
+        "tags": [
+          "treaty-with-britain",
+          "graticule",
+          "surveying"
+        ],
+        "verify": "Unconfirmed: when the 'due north' line was surveyed.",
+        "sources": []
+      },
+      {
+        "segment_id": "ME-CAN-st-croix",
+        "anchor": [
+          -67.4,
+          45.4
+        ],
+        "physical": {
+          "type": "river",
+          "name": "St. Croix River and the Chiputneticook Lakes"
+        },
+        "agreements": [
+          "treaty-of-paris-1783",
+          "jay-treaty-1794"
+        ],
+        "established": "1798",
+        "summary": "The 1783 treaty began the boundary at the St. Croix River, but which river that meant had to be settled by archaeology in 1797.",
+        "points": [
+          "The British said the St. Croix was the Magaguadavic, and the Americans said it was the Schoodic.",
+          "The Jay Treaty of 1794 created a joint commission to decide.",
+          "In 1797 a team led by Robert Pagan, using Champlain's maps, found the remains of Champlain's 1604 settlement on an island in the Schoodic.",
+          "St. Croix Island is now an international historic site shared by both countries.",
+          "Calais, Maine and St. Stephen, New Brunswick face each other across the lower river."
+        ],
+        "narrative": "The 1783 Treaty of Paris made the St. Croix River the starting point of the boundary between the United States and British Nova Scotia (later New Brunswick). But nobody in the area could agree on which river was the St. Croix. The British said it was the Magaguadavic, farther west. The Americans said it was the Schoodic, farther east. The difference was hundreds of square miles.\n\nThe Jay Treaty of 1794 created one of the first international arbitration commissions to settle the question. The commissioners decided by archaeology. Samuel de Champlain had named the river in 1604 and built a short-lived French settlement on an island in it. In 1797 investigators led by Robert Pagan used Champlain's maps and dug on an island in the Schoodic and found the foundations of Champlain's buildings. That proved the Schoodic was Champlain's St. Croix, and the commission declared it the boundary in 1797–98.\n\nSt. Croix Island, where Champlain's men spent a brutal winter and nearly half died of scurvy, is now an international historic site, managed by both countries. It's one of the oldest European settlements in North America north of Florida. The river's lower course runs past Calais, Maine and St. Stephen, New Brunswick. The two towns are so close that during the War of 1812 they reportedly lent each other gunpowder for Fourth of July celebrations.",
+        "tags": [
+          "treaty-with-britain",
+          "river",
+          "boundary-dispute"
+        ],
+        "verify": "Unconfirmed: the Calais/St. Stephen gunpowder story; the scurvy death toll.",
+        "sources": [
+          "https://www.nps.gov/sacr/learn/historyculture/saint-croix-island-timeline.htm",
+          "https://www.nps.gov/articles/000/saint-croix-island-settlement.htm"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "NH-CAN",
+    "states": [
+      "NH"
+    ],
+    "split_at": [
+      [
+        -71.28428,
+        45.30241
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "NH-CAN-halls-stream",
+        "anchor": [
+          -71.45,
+          45.1
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Halls Stream"
+        },
+        "agreements": [
+          "treaty-of-paris-1783",
+          "webster-ashburton-1842"
+        ],
+        "established": "1842-08-09",
+        "summary": "The 1783 treaty's 'northwesternmost head of Connecticut River' could mean several streams. The confusion produced the independent Republic of Indian Stream, until the 1842 treaty chose Halls Stream.",
+        "points": [
+          "The United States said the head was Halls Stream, the westernmost. Britain chose a stream farther east.",
+          "The roughly 300 settlers in between were claimed by both sides, and in 1832 they declared the Republic of Indian Stream, with a 41-man militia.",
+          "New Hampshire took over the area in 1835.",
+          "The 1842 treaty chose Halls Stream. The former republic became Pittsburg, New Hampshire's largest town by area."
+        ],
+        "narrative": "The 1783 Treaty of Paris said that west of the highlands, the boundary would run to 'the northwesternmost head of Connecticut River', and from there down the 45th parallel. But the Connecticut has several possible 'heads' in its upper basin: Halls Stream, Indian Stream and Perry Stream, each claimed by someone. The United States said the head was Halls Stream, the farthest west. Britain said it was a stream farther east, which would have given Canada the land between.\n\nThe settlers in between, about 300 people, ended up with no clear government. Both New Hampshire and Lower Canada tried to tax them and draft them for militia service. In 1832 they declared themselves the independent Republic of Indian Stream, with their own constitution, assembly, courts and a militia of about 40 men. The republic lasted about three years. New Hampshire sent its militia in 1835, and the area was annexed.\n\nThe Webster–Ashburton Treaty of 1842 chose Halls Stream as the boundary and gave the former republic to the United States. Its land became the town of Pittsburg, the largest town by area in New Hampshire. Today Halls Stream is a small, quiet river, crossed by only a few roads, with an independent republic in its history.",
+        "tags": [
+          "treaty-with-britain",
+          "river",
+          "boundary-dispute"
+        ],
+        "verify": "",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Republic_of_Indian_Stream",
+          "https://pittsburg-nh.gov/history-marker/"
+        ]
+      },
+      {
+        "segment_id": "NH-CAN-highlands",
+        "anchor": [
+          -71.18,
+          45.25
+        ],
+        "physical": {
+          "type": "ridge",
+          "name": "Highlands between the Connecticut River and the St. Lawrence watersheds"
+        },
+        "agreements": [
+          "treaty-of-paris-1783",
+          "webster-ashburton-1842"
+        ],
+        "established": "1842-08-09",
+        "summary": "East of Halls Stream, New Hampshire's border follows the ridge between the Connecticut River and St. Lawrence watersheds, the western end of the 1783 'highlands'.",
+        "points": [
+          "Here the treaty's 'highlands' are a real mountain ridge, which made the line easier to find than in Maine.",
+          "Surveyors after 1842 followed the ridge crest to the corner where New Hampshire, Maine and Quebec meet.",
+          "The Connecticut River begins at Fourth Connecticut Lake, just south of the border."
+        ],
+        "narrative": "East of Halls Stream, New Hampshire's short northern border follows the ridge separating water that drains south into the Connecticut River from water that drains north toward the St. Lawrence. It's the western end of the same 'highlands' boundary from the 1783 Treaty of Paris that caused so much trouble in Maine.\n\nHere the highlands are a real ridge, part of the mountains of the far north of New Hampshire around the Connecticut Lakes. That made the boundary easier to find than in the flat, boggy land farther east. Surveyors after the 1842 treaty followed the ridge crest to the corner where New Hampshire, Maine and Quebec meet.\n\nThe area is still one of the most remote in New England. The Connecticut River begins at Fourth Connecticut Lake, a small pond just a few hundred feet south of the border. A trail leads from the border crossing on Route 3 along the boundary clearing to the river's source, so hikers can walk the line between two countries.",
+        "tags": [
+          "treaty-with-britain",
+          "mountains",
+          "geography"
+        ],
+        "verify": "Unconfirmed: the trail along the boundary to Fourth Connecticut Lake.",
+        "sources": []
+      }
+    ]
+  },
+  {
+    "border_id": "VT-CAN",
+    "states": [
+      "VT"
+    ],
+    "segments": [
+      {
+        "segment_id": "VT-CAN",
+        "anchor": [
+          -72.5,
+          45.01
+        ],
+        "physical": {
+          "type": "parallel",
+          "name": "45th parallel north (as surveyed by Valentine and Collins, 1771–74)"
+        },
+        "agreements": [
+          "royal-proclamation-1763",
+          "valentine-collins-survey-1774",
+          "treaty-of-paris-1783",
+          "webster-ashburton-1842"
+        ],
+        "established": "1774",
+        "summary": "The 45th parallel as surveyed in 1771–74 by Valentine and Collins, who placed it up to about three-quarters of a mile off. The 1842 treaty kept their line anyway.",
+        "points": [
+          "The Royal Proclamation of 1763 set Quebec's southern edge at 45° N.",
+          "John Collins and Thomas Valentine's survey placed the line north of the true parallel in places.",
+          "In 1818–19 a new survey found that a US fort under construction at Rouses Point, New York ('Fort Blunder') was actually in Canada.",
+          "The 1842 Webster–Ashburton Treaty kept the old surveyed line, which put the fort site back in the United States.",
+          "The Haskell Free Library and Opera House straddles the line between Derby Line, Vermont and Stanstead, Quebec."
+        ],
+        "narrative": "After Britain took Canada from France, the Royal Proclamation of 1763 set the southern edge of the new Province of Quebec at the 45th parallel. In 1771–1774 surveyors John Collins and Thomas Valentine marked the line east from the St. Lawrence. Their work was rushed and their instruments were limited. Their line wanders up to about a mile north of the true 45th parallel.\n\nWhen the 1783 Treaty of Paris used 'the forty-fifth degree of north latitude' as part of the American border, the question was whether it meant the real parallel or the old marked line. The difference mattered in 1818–19, when a new survey found that a large stone fort the United States had begun building at Rouses Point, New York, on Lake Champlain, actually stood in Canada. Work stopped, and the abandoned fort got the nickname 'Fort Blunder'. The 1842 Webster–Ashburton Treaty settled it by accepting the Valentine–Collins line as the boundary, even where it was wrong. That kept the fort site and several Vermont villages in the United States.\n\nThe line runs through towns built on both sides of it. The Haskell Free Library and Opera House, opened in 1904, was built on purpose to straddle the line between Derby Line, Vermont and Stanstead, Quebec. Its reading room is in Canada, the main entrance is in the United States, and a black line on the floor marks the border.",
+        "tags": [
+          "treaty-with-britain",
+          "graticule",
+          "survey-error",
+          "surveying"
+        ],
+        "verify": "Unconfirmed: the Haskell Library details (opened 1904, line on the floor).",
+        "sources": [
+          "https://en.wikipedia.com/wiki/Fort_Blunder",
+          "https://www.clintoncountyhistorical.org/news/hc-fort-montgomery"
+        ]
+      }
+    ]
+  },
+  {
+    "border_id": "NY-CAN",
+    "states": [
+      "NY"
+    ],
+    "split_at": [
+      [
+        -74.68403,
+        44.99968
+      ]
+    ],
+    "segments": [
+      {
+        "segment_id": "NY-CAN-45th-parallel",
+        "anchor": [
+          -74.0,
+          44.997
+        ],
+        "physical": {
+          "type": "parallel",
+          "name": "45th parallel north (Valentine–Collins line)"
+        },
+        "agreements": [
+          "royal-proclamation-1763",
+          "valentine-collins-survey-1774",
+          "webster-ashburton-1842"
+        ],
+        "established": "1842-08-09",
+        "summary": "New York's land border with Quebec follows the Valentine–Collins survey of the 45th parallel, the line behind the 'Fort Blunder' story at Rouses Point.",
+        "points": [
+          "The 1770s survey placed the line north of the true 45th parallel.",
+          "A US fort begun in 1816 at Rouses Point turned out, after a survey in 1818–19, to be in Canada. Work stopped.",
+          "The 1842 treaty kept the old line, and Fort Montgomery was built on the site starting in 1844.",
+          "The Akwesasne Mohawk territory straddles the border, with land in New York, Ontario and Quebec."
+        ],
+        "narrative": "New York's short land border with Quebec, from Lake Champlain west to the St. Lawrence, follows the 45th parallel as it was marked in the 1770s by John Collins and Thomas Valentine. Their line isn't the real parallel. It runs up to about a mile north of it in places, an error that had big consequences right here.\n\nAfter the War of 1812, the United States began building a large stone fort at Rouses Point, where Lake Champlain drains north into the Richelieu River. The point controls the main invasion route between Canada and New York. In 1818–19 a new survey found that the true 45th parallel ran about three-quarters of a mile south of the fort, which put it in Canada. Work stopped, and locals called the empty shell 'Fort Blunder'.\n\nThe Webster–Ashburton Treaty of 1842 kept the old Valentine–Collins line as the boundary, which moved the Rouses Point site back into the United States. Starting in 1844 the government built the much larger Fort Montgomery there, though it never saw battle. In the west the parallel passes through the Akwesasne Mohawk territory, which straddles the border and includes land in New York, Ontario and Quebec. The Mohawk Nation there has always considered the international line something imposed on it from outside.",
+        "tags": [
+          "treaty-with-britain",
+          "graticule",
+          "survey-error"
+        ],
+        "verify": "",
+        "sources": [
+          "https://en.wikipedia.com/wiki/Fort_Blunder",
+          "https://www.clintoncountyhistorical.org/news/hc-fort-montgomery"
+        ]
+      },
+      {
+        "segment_id": "NY-CAN-st-lawrence",
+        "anchor": [
+          -75.6,
+          44.6
+        ],
+        "physical": {
+          "type": "river",
+          "name": "St. Lawrence River (through the Thousand Islands)"
+        },
+        "agreements": [
+          "treaty-of-paris-1783",
+          "treaty-of-ghent-1814",
+          "boundary-commission-1822"
+        ],
+        "established": "1822",
+        "summary": "The 1783 treaty put the border in the middle of the St. Lawrence. A commission in 1822 worked out the line through the Thousand Islands.",
+        "points": [
+          "'The middle of the river' didn't settle the line among more than a thousand islands.",
+          "Under the Treaty of Ghent, an 1822 commission assigned each island entirely to one country and kept the main channels open to both.",
+          "Wolfe Island went to Canada, and Wellesley Island to the United States.",
+          "Since 1959 the St. Lawrence Seaway has carried ocean shipping along the border."
+        ],
+        "narrative": "The 1783 Treaty of Paris drew the boundary through the middle of the St. Lawrence River and the Great Lakes. The upper St. Lawrence isn't one channel, though. Between Lake Ontario and Ogdensburg it breaks up among the Thousand Islands, more than 1,800 islands of every size. Saying 'the middle of the river' didn't tell anyone which country owned which island.\n\nAfter the War of 1812, the Treaty of Ghent created commissions to settle the details. In 1822 the commissioners went through the river island by island. They didn't divide the river evenly. They drew the line so that each island went entirely to one country and the main shipping channels stayed open to both. The result is a line that winds through the islands. Wolfe Island went to Canada, and Wellesley Island and others went to the United States.\n\nThe river became a playground for the wealthy. In the Gilded Age, rich Americans built summer houses on the islands, including George Boldt's half-finished Boldt Castle on Heart Island. Later the river became an international shipping route. The St. Lawrence Seaway, built jointly by the two countries and opened in 1959, made the border the main entrance for oceangoing ships into the Great Lakes.",
+        "tags": [
+          "treaty-with-britain",
+          "river",
+          "water-access",
+          "industry"
+        ],
+        "verify": "Unconfirmed: the 1822 commission's island-by-island method; the count of over 1,800 islands.",
+        "sources": []
+      },
+      {
+        "segment_id": "NY-CAN-niagara",
+        "anchor": [
+          -79.0,
+          43.05
+        ],
+        "physical": {
+          "type": "river",
+          "name": "Niagara River (Lake Erie to Lake Ontario)"
+        },
+        "agreements": [
+          "treaty-of-paris-1783",
+          "treaty-of-ghent-1814",
+          "boundary-commission-1822"
+        ],
+        "established": "1822",
+        "summary": "The Niagara River became the border in the 1783 treaty's line through the Great Lakes. The 1822 commission settled who owned which islands.",
+        "points": [
+          "The 1783 treaty drew the line through the middle of the Great Lakes and the rivers that connect them.",
+          "The 1822 commission gave Grand Island to the United States and Navy Island to Canada.",
+          "In the War of 1812 the river was a battlefront, with fighting at Queenston Heights, Fort Erie and Lundy's Lane.",
+          "On the Underground Railroad, many freedom seekers crossed here to Canada.",
+          "A 1950 treaty limits how much water can be diverted for power and sets minimum flows over the falls."
+        ],
+        "narrative": "The Niagara River connects Lake Erie to Lake Ontario, dropping over Niagara Falls on the way. The 1783 Treaty of Paris drew the boundary through the middle of the Great Lakes and the rivers between them, so the Niagara became the line between New York and Upper Canada (now Ontario). The 1822 boundary commission later settled who got which islands. Grand Island went to the United States, and Navy Island to Canada.\n\nIn the War of 1812 the river was a battlefront. American and British forces crossed it repeatedly, with battles at Queenston Heights, Fort Erie and Lundy's Lane. In 1813 the Americans burned the Canadian town of Newark, and the British answered by burning Buffalo. Later the river became a crossing point for freedom seekers on the Underground Railroad. For many it was the last step to Canada, where slavery had been abolished.\n\nThe falls themselves are split. The large Horseshoe Falls lies mostly in Canada, and the smaller American and Bridal Veil Falls are in the United States. A 1950 treaty between the two countries limits how much water can be diverted to power plants, and it requires a minimum flow over the falls during tourist hours. The border runs right through one of North America's most famous sights.",
+        "tags": [
+          "treaty-with-britain",
+          "river",
+          "water-access",
+          "slavery",
+          "industry"
+        ],
+        "verify": "Unconfirmed: the 1950 treaty's minimum-flow rules; the burning of Newark and Buffalo.",
+        "sources": []
+      }
+    ]
+  }
+]

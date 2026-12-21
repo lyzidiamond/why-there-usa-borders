@@ -1,0 +1,552 @@
+[
+  {
+    "border_id": "MO-NE",
+    "states": ["MO", "NE"],
+    "segments": [
+      {
+        "segment_id": "MO-NE",
+        "anchor": [-95.55, 40.26],
+        "physical": { "type": "river", "name": "Missouri River" },
+        "agreements": ["platte-purchase-1837", "nebraska-statehood-1867"],
+        "established": "1867-03-01",
+        "summary": "A short stretch of the Missouri River between the Platte Purchase corner of Missouri and Nebraska. The river's shifts have left Nebraska land on the Missouri side.",
+        "points": [
+          "Missouri reached the river here after the 1837 Platte Purchase.",
+          "Nebraska took the river as its eastern edge when it became a state in 1867.",
+          "McKissick Island, cut off by a channel change, stayed Nebraska's even though it ended up east of the river."
+        ],
+        "tags": ["river", "supreme-court"],
+        "verify": "McKissick Island and the case that settled it (Missouri v. Nebraska, 1904?)."
+      }
+    ]
+  },
+  {
+    "border_id": "MO-OK",
+    "states": ["MO", "OK"],
+    "segments": [
+      {
+        "segment_id": "MO-OK",
+        "anchor": [-94.618, 36.75],
+        "physical": { "type": "meridian", "name": "Missouri's western meridian (through the mouth of the Kansas River)" },
+        "agreements": ["missouri-statehood-1821"],
+        "established": "1821-08-10",
+        "summary": "Missouri's western edge is a meridian running through the mouth of the Kansas River. South of Kansas, it separates Missouri from what was Indian Territory.",
+        "points": [
+          "Missouri's 1820 boundaries used a meridian through the mouth of the Kansas River (Kansas City).",
+          "Land to the west was set aside for nations moved from the East. This corner became the lands of the Quapaw, Seneca and other small nations.",
+          "The line became the Missouri–Oklahoma border when Oklahoma became a state in 1907."
+        ],
+        "tags": ["graticule", "indian-removal"],
+        "verify": "Which nations' land bordered this short stretch."
+      }
+    ]
+  },
+  {
+    "border_id": "KS-MO",
+    "states": ["KS", "MO"],
+    "split_at": [[-94.60731, 39.11351]],
+    "segments": [
+      {
+        "segment_id": "KS-MO-meridian",
+        "anchor": [-94.615, 38.0],
+        "physical": { "type": "meridian", "name": "Missouri's western meridian (through the mouth of the Kansas River)" },
+        "agreements": ["missouri-statehood-1821", "kansas-nebraska-act-1854"],
+        "established": "1821-08-10",
+        "summary": "Missouri's 1820 western line, a meridian through the mouth of the Kansas River, became the front line of 'Bleeding Kansas' in the fight over slavery.",
+        "points": [
+          "Missouri's boundary was a meridian through the point where the Kansas River meets the Missouri.",
+          "The 1854 Kansas–Nebraska Act let settlers vote on slavery. Proslavery Missourians, the 'Border Ruffians', crossed the line to vote in the 1855 Kansas elections.",
+          "Raids went both ways. The worst was Quantrill's raid on Lawrence, Kansas in 1863.",
+          "In 1863 the Union army's General Order No. 11 emptied several Missouri counties along the line."
+        ],
+        "tags": ["slavery", "civil-war", "graticule"],
+        "verify": ""
+      },
+      {
+        "segment_id": "KS-MO-missouri-river",
+        "anchor": [-94.95, 39.55],
+        "physical": { "type": "river", "name": "Missouri River (Platte Purchase)" },
+        "agreements": ["platte-purchase-1837", "kansas-statehood-1861"],
+        "established": "1837-03-28",
+        "summary": "North of Kansas City, Missouri reaches west to the Missouri River because of the Platte Purchase, which took the area from Native nations in 1836–37.",
+        "points": [
+          "Missouri's original line ran straight north from the mouth of the Kansas River.",
+          "The triangle between that line and the Missouri River had been promised to the Ioway, Sac and Fox and other nations.",
+          "Missouri lobbied for it, and treaties in 1836 led to its being added to the state in 1837.",
+          "The addition, about 3,100 square miles, was settled mostly by slaveholders, which added to Missouri's pro-slavery majority near the Kansas line."
+        ],
+        "tags": ["river", "indian-removal", "slavery"],
+        "verify": "The size of the Platte Purchase (about 3,149 sq mi); the treaties and dates."
+      }
+    ]
+  },
+  {
+    "border_id": "KS-NE",
+    "states": ["KS", "NE"],
+    "segments": [
+      {
+        "segment_id": "KS-NE",
+        "anchor": [-98.5, 40.0],
+        "physical": { "type": "parallel", "name": "40th parallel north" },
+        "agreements": ["kansas-nebraska-act-1854"],
+        "established": "1854-05-30",
+        "summary": "The Kansas–Nebraska Act split the land west of Missouri along the 40th parallel, creating two territories that would decide the slavery question for themselves.",
+        "points": [
+          "The 1854 act repealed the Missouri Compromise's ban on slavery north of 36°30′ and left the question to settlers ('popular sovereignty').",
+          "Splitting the land at 40° was widely understood to set up Kansas as a possible slave state and Nebraska as a free one.",
+          "The 40th parallel was later used as the baseline of the public land survey for Kansas and Nebraska, with the 6th Principal Meridian starting on it.",
+          "The fight over Kansas helped lead to the founding of the Republican Party and to the Civil War."
+        ],
+        "tags": ["slavery", "graticule", "surveying", "civil-war"],
+        "verify": "That the 6th Principal Meridian's initial point is on the 40th parallel (1856)."
+      }
+    ]
+  },
+  {
+    "border_id": "KS-OK",
+    "states": ["KS", "OK"],
+    "segments": [
+      {
+        "segment_id": "KS-OK",
+        "anchor": [-98.0, 37.0],
+        "physical": { "type": "parallel", "name": "37th parallel north" },
+        "agreements": ["kansas-nebraska-act-1854", "kansas-statehood-1861"],
+        "established": "1854-05-30",
+        "summary": "Kansas's southern line at 37° separated it from Indian Territory. It was chosen to follow the northern edge of the Cherokee lands.",
+        "points": [
+          "The Kansas–Nebraska Act set Kansas Territory's southern edge at 37°.",
+          "South of the line was the Cherokee Outlet, a hunting corridor promised to the Cherokee.",
+          "A survey error left a thin 'Cherokee Strip' inside Kansas, which led to disputes and later land sales.",
+          "In 1893 the Cherokee Outlet land run, just south of the line, was the largest of Oklahoma's land runs."
+        ],
+        "tags": ["graticule", "indian-removal", "survey-error"],
+        "verify": "The thin 'Cherokee Strip' in Kansas (about 2.5 mi) and how it arose."
+      }
+    ]
+  },
+  {
+    "border_id": "IA-NE",
+    "states": ["IA", "NE"],
+    "segments": [
+      {
+        "segment_id": "IA-NE",
+        "anchor": [-95.9, 41.3],
+        "physical": { "type": "river", "name": "Missouri River" },
+        "agreements": ["iowa-statehood-1846", "nebraska-v-iowa-1892", "iowa-nebraska-compact-1943"],
+        "established": "1846-12-28",
+        "summary": "The Missouri River separates Iowa from Nebraska. When the river jumped its banks in 1877, it left the town of Carter Lake, Iowa on the Nebraska side.",
+        "points": [
+          "Iowa's 1846 boundaries used the Missouri River on the west.",
+          "Lewis and Clark held their first council with Native leaders near here in 1804, at a place they called Council Bluff.",
+          "An 1877 flood cut off a loop of the river. In Nebraska v. Iowa (1892), the Supreme Court held that a sudden channel change (avulsion) doesn't move the boundary.",
+          "Carter Lake, Iowa is still surrounded by Nebraska on three sides, right next to Omaha's airport.",
+          "A 1943 compact between the states fixed the line along the river."
+        ],
+        "tags": ["river", "supreme-court", "boundary-dispute"],
+        "verify": "The year of the Carter Lake flood (1877); the 1943 compact."
+      }
+    ]
+  },
+  {
+    "border_id": "IA-SD",
+    "states": ["IA", "SD"],
+    "segments": [
+      {
+        "segment_id": "IA-SD",
+        "anchor": [-96.55, 43.0],
+        "physical": { "type": "river", "name": "Big Sioux River" },
+        "agreements": ["iowa-statehood-1846"],
+        "established": "1846-12-28",
+        "summary": "Iowa's 1846 compromise boundaries used the Big Sioux River in the northwest, from 43°30′ down to the Missouri at Sioux City.",
+        "points": [
+          "After Iowa's voters rejected smaller boundaries, Congress used the Big Sioux and the Missouri on the west.",
+          "The land west of the river became part of Dakota Territory in 1861.",
+          "Sioux City grew where the Big Sioux meets the Missouri."
+        ],
+        "tags": ["river", "congressional-equality"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "MN-SD",
+    "states": ["MN", "SD"],
+    "split_at": [[-96.4529, 45.29811]],
+    "segments": [
+      {
+        "segment_id": "MN-SD-line",
+        "anchor": [-96.452, 44.5],
+        "physical": { "type": "meridian", "name": "Line due south from the foot of Big Stone Lake to Iowa" },
+        "agreements": ["minnesota-enabling-act-1857"],
+        "established": "1857-02-26",
+        "summary": "Congress shaped Minnesota as a tall state running north to south, using the Red River and Big Stone Lake, then a straight line south to Iowa.",
+        "points": [
+          "Minnesota Territory reached west to the Missouri River.",
+          "One plan would have split it along 46° N into a wide state running east to west.",
+          "Congress instead chose a north–south state with the Red River valley, and drew a line due south from the foot of Big Stone Lake.",
+          "The land west of the line became part of Dakota Territory in 1861."
+        ],
+        "tags": ["graticule", "congressional-equality"],
+        "verify": "The east–west proposal at 46° N and who backed it."
+      },
+      {
+        "segment_id": "MN-SD-lakes",
+        "anchor": [-96.75, 45.55],
+        "physical": { "type": "lake", "name": "Big Stone Lake and Lake Traverse" },
+        "agreements": ["minnesota-enabling-act-1857"],
+        "established": "1857-02-26",
+        "summary": "Big Stone Lake and Lake Traverse lie on the divide between water that flows to the Gulf of Mexico and water that flows to Hudson Bay.",
+        "points": [
+          "Big Stone Lake drains south to the Minnesota River and the Mississippi.",
+          "Lake Traverse drains north through the Bois de Sioux to the Red River and Hudson Bay.",
+          "The Traverse Gap between them is one of the lowest points on the continental divide in North America."
+        ],
+        "tags": ["lake-access", "geography"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "MN-ND",
+    "states": ["MN", "ND"],
+    "segments": [
+      {
+        "segment_id": "MN-ND",
+        "anchor": [-96.85, 47.5],
+        "physical": { "type": "river", "name": "Red River of the North and the Bois de Sioux" },
+        "agreements": ["minnesota-enabling-act-1857"],
+        "established": "1858-05-11",
+        "summary": "Minnesota's western edge follows the Red River of the North, which flows north to Hudson Bay through one of the flattest valleys in the country.",
+        "points": [
+          "Minnesota's 1857 boundaries used the Red River and the Bois de Sioux, and it became a state in 1858.",
+          "The river was a fur-trade link to Canada's Red River settlement. Ox-cart trails carried goods between St. Paul and Winnipeg.",
+          "Fargo–Moorhead and Grand Forks–East Grand Forks face each other across it.",
+          "The river flows north into ice that hasn't melted yet, so it floods often. In 1997 the flood swamped Grand Forks."
+        ],
+        "tags": ["river", "geography"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "ND-SD",
+    "states": ["ND", "SD"],
+    "segments": [
+      {
+        "segment_id": "ND-SD",
+        "anchor": [-100.4, 45.944],
+        "physical": { "type": "survey_line", "name": "Seventh Standard Parallel of the federal land survey (about 45°56′ N)" },
+        "agreements": ["enabling-act-1889"],
+        "established": "1889-11-02",
+        "summary": "Dakota Territory was split in two in 1889, along a line from the federal land survey. Republicans in Congress wanted four senators instead of two.",
+        "points": [
+          "Dakota Territory had grown large, and its north and south had different railroads and centers.",
+          "The Republican Congress admitted two Dakotas instead of one, giving the party four Senate seats.",
+          "The line follows a standard parallel of the federal land survey, close to 46° N but not on it.",
+          "President Benjamin Harrison shuffled the two statehood papers so no one would know which state was admitted first."
+        ],
+        "tags": ["congressional-equality", "surveying", "railroad"],
+        "verify": "That the line is the seventh standard parallel; the shuffling story."
+      }
+    ]
+  },
+  {
+    "border_id": "NE-SD",
+    "states": ["NE", "SD"],
+    "split_at": [[-98.4672, 42.94757]],
+    "segments": [
+      {
+        "segment_id": "NE-SD-43rd-parallel",
+        "anchor": [-101.5, 43.0],
+        "physical": { "type": "parallel", "name": "43rd parallel north" },
+        "agreements": ["dakota-territory-1861", "nebraska-boundary-1882"],
+        "established": "1882-03-28",
+        "summary": "Nebraska's northern edge is the 43rd parallel, which Dakota Territory took in 1861. A strip near the Niobrara River was added to Nebraska in 1882.",
+        "points": [
+          "When Dakota Territory was created in 1861, it took the land north of 43°, though Nebraska kept land up to the Keya Paha and Niobrara rivers.",
+          "The 1868 Fort Laramie Treaty mistakenly gave the Ponca homeland on the Niobrara to the Sioux, which led to the Ponca's forced removal.",
+          "Ponca chief Standing Bear's court case (1879) established that a Native American is a 'person' under the law.",
+          "In 1882 Congress moved the land between the rivers and 43° to Nebraska, which straightened the line."
+        ],
+        "tags": ["graticule", "indian-removal"],
+        "verify": "The 1882 change and the strip it covered."
+      },
+      {
+        "segment_id": "NE-SD-missouri",
+        "anchor": [-97.4, 42.86],
+        "physical": { "type": "river", "name": "Missouri River" },
+        "agreements": ["dakota-territory-1861", "nebraska-statehood-1867"],
+        "established": "1861-03-02",
+        "summary": "East of the 43rd parallel, the Missouri River divides Nebraska from South Dakota down to Sioux City.",
+        "points": [
+          "The 1861 act creating Dakota Territory used the Missouri as part of the line.",
+          "Yankton, on the river, was Dakota Territory's first capital.",
+          "Gavins Point Dam (1957) created Lewis and Clark Lake on the line."
+        ],
+        "tags": ["river"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "MT-ND",
+    "states": ["MT", "ND"],
+    "segments": [
+      {
+        "segment_id": "MT-ND",
+        "anchor": [-104.046, 47.5],
+        "physical": { "type": "meridian", "name": "27th meridian west of Washington (about 104°03′ W)" },
+        "agreements": ["montana-territory-1864"],
+        "established": "1864-05-26",
+        "summary": "Montana Territory's eastern edge was a meridian measured from Washington, D.C., not Greenwich, a method Congress used for many western borders.",
+        "points": [
+          "From the 1840s to the 1880s, the United States often measured longitude from the Naval Observatory in Washington.",
+          "Montana Territory (1864) ended in the east at 27° west of Washington.",
+          "The Fort Union Trading Post, where the Yellowstone meets the Missouri, is right next to the line."
+        ],
+        "tags": ["graticule"],
+        "verify": "That Fort Union is on or next to the line."
+      }
+    ]
+  },
+  {
+    "border_id": "MT-SD",
+    "states": ["MT", "SD"],
+    "segments": [
+      {
+        "segment_id": "MT-SD",
+        "anchor": [-104.04, 45.5],
+        "physical": { "type": "meridian", "name": "27th meridian west of Washington" },
+        "agreements": ["montana-territory-1864"],
+        "established": "1864-05-26",
+        "summary": "A short piece of the same Washington-based meridian, between Montana and the northwest corner of South Dakota.",
+        "points": [
+          "Montana Territory's eastern line was set in 1864.",
+          "When the Dakotas were split in 1889, this short piece became South Dakota's.",
+          "The corner where Montana, South Dakota and Wyoming meet is in empty grazing country."
+        ],
+        "tags": ["graticule"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "SD-WY",
+    "states": ["SD", "WY"],
+    "segments": [
+      {
+        "segment_id": "SD-WY",
+        "anchor": [-104.055, 43.8],
+        "physical": { "type": "meridian", "name": "27th meridian west of Washington" },
+        "agreements": ["wyoming-territory-1868", "fort-laramie-treaty-1868"],
+        "established": "1868-07-25",
+        "summary": "Wyoming Territory was drawn as a rectangle in 1868. Its eastern edge passes just west of the Black Hills, which stayed in Dakota.",
+        "points": [
+          "Wyoming Territory was defined entirely by lines of latitude and longitude: 41°–45° N, and 27°–34° west of Washington.",
+          "The same year, the Fort Laramie Treaty set aside the Black Hills as part of the Great Sioux Reservation.",
+          "After gold was found in 1874, the United States took the Black Hills. The Supreme Court ruled in 1980 that the taking was illegal.",
+          "Devils Tower, on the Wyoming side, is sacred to many Plains nations."
+        ],
+        "tags": ["graticule", "indian-removal", "gold-rush", "supreme-court"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "NE-WY",
+    "states": ["NE", "WY"],
+    "segments": [
+      {
+        "segment_id": "NE-WY",
+        "anchor": [-104.053, 42.0],
+        "physical": { "type": "meridian", "name": "27th meridian west of Washington" },
+        "agreements": ["wyoming-territory-1868"],
+        "established": "1868-07-25",
+        "summary": "Nebraska Territory once reached the Rockies. Creating Wyoming in 1868 cut it back to this meridian, which left Nebraska with its panhandle.",
+        "points": [
+          "Nebraska Territory (1854) stretched west to the Continental Divide.",
+          "Colorado (1861), Dakota (1861) and Idaho (1863) took pieces of it.",
+          "Wyoming Territory (1868) took the rest west of 27° W of Washington, leaving Nebraska's panhandle.",
+          "The Oregon Trail and the Union Pacific Railroad both cross the line."
+        ],
+        "tags": ["graticule", "railroad"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "CO-NE",
+    "states": ["CO", "NE"],
+    "split_at": [[-102.05143, 41.00238]],
+    "segments": [
+      {
+        "segment_id": "CO-NE-41st-parallel",
+        "anchor": [-103.0, 41.002],
+        "physical": { "type": "parallel", "name": "41st parallel north" },
+        "agreements": ["colorado-territory-1861"],
+        "established": "1861-02-28",
+        "summary": "Colorado was drawn as a rectangle in 1861. Its northern edge at 41° N cut off the bottom of Nebraska's panhandle.",
+        "points": [
+          "The 1858–59 Pike's Peak gold rush brought thousands of settlers, who organized an unofficial 'Jefferson Territory'.",
+          "Congress created Colorado Territory as a rectangle: 37°–41° N, 25°–32° west of Washington.",
+          "Land north of 41° stayed in Nebraska, which is why Nebraska has a panhandle."
+        ],
+        "tags": ["graticule", "gold-rush"],
+        "verify": ""
+      },
+      {
+        "segment_id": "CO-NE-meridian",
+        "anchor": [-102.0515, 40.5],
+        "physical": { "type": "meridian", "name": "25th meridian west of Washington (about 102°03′ W)" },
+        "agreements": ["colorado-territory-1861"],
+        "established": "1861-02-28",
+        "summary": "The eastern edge of the Colorado rectangle meets Nebraska for a short stretch between 40° and 41° N, where Colorado's corner fits into Nebraska.",
+        "points": [
+          "Colorado's eastern edge is 25° west of Washington.",
+          "North of 40° that line separates Colorado from Nebraska, and south of it, from Kansas.",
+          "This creates the step in Nebraska's southwest corner."
+        ],
+        "tags": ["graticule"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "CO-KS",
+    "states": ["CO", "KS"],
+    "segments": [
+      {
+        "segment_id": "CO-KS",
+        "anchor": [-102.044, 38.5],
+        "physical": { "type": "meridian", "name": "25th meridian west of Washington" },
+        "agreements": ["kansas-statehood-1861", "colorado-territory-1861"],
+        "established": "1861-01-29",
+        "summary": "Kansas Territory once reached the Rockies, and Denver began as a Kansas town. When Kansas became a state in 1861, it was cut back to this meridian.",
+        "points": [
+          "Kansas Territory (1854) reached west to the Continental Divide.",
+          "Denver was founded in 1858 in what was then Arapahoe County, Kansas Territory.",
+          "When Kansas was admitted in January 1861, its western line was set at 25° west of Washington.",
+          "A month later, Congress organized Colorado Territory west of the line."
+        ],
+        "tags": ["graticule", "gold-rush", "slavery"],
+        "verify": "Denver's founding in Arapahoe County, Kansas Territory (1858)."
+      }
+    ]
+  },
+  {
+    "border_id": "CO-OK",
+    "states": ["CO", "OK"],
+    "segments": [
+      {
+        "segment_id": "CO-OK",
+        "anchor": [-102.5, 36.995],
+        "physical": { "type": "parallel", "name": "37th parallel north" },
+        "agreements": ["colorado-territory-1861", "oklahoma-statehood-1907"],
+        "established": "1861-02-28",
+        "summary": "Colorado's southern edge at 37° meets the western tip of the Oklahoma panhandle, the old 'No Man's Land'.",
+        "points": [
+          "Colorado's rectangle ends in the south at 37° N.",
+          "Below it was the Public Land Strip, which belonged to no state or territory until 1890.",
+          "Black Mesa, Oklahoma's highest point, is near the corner where Oklahoma, Colorado and New Mexico meet."
+        ],
+        "tags": ["graticule"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "NM-OK",
+    "states": ["NM", "OK"],
+    "segments": [
+      {
+        "segment_id": "NM-OK",
+        "anchor": [-103.002, 36.75],
+        "physical": { "type": "meridian", "name": "103rd meridian west" },
+        "agreements": ["compromise-1850", "oklahoma-statehood-1907"],
+        "established": "1850-09-09",
+        "summary": "The tip of the Oklahoma panhandle ends at the 103rd meridian, New Mexico's eastern line from the Compromise of 1850.",
+        "points": [
+          "The Compromise of 1850 set New Mexico Territory's eastern edge at 103° W, north of Texas.",
+          "Between 36°30′ and 37° the meridian borders the old Public Land Strip, now Oklahoma's Cimarron County.",
+          "The Santa Fe Trail's Cimarron Route ran through this corner."
+        ],
+        "tags": ["graticule", "slavery"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "NM-TX",
+    "states": ["NM", "TX"],
+    "split_at": [[-103.06432, 32.00051], [-106.61841, 32.00051]],
+    "segments": [
+      {
+        "segment_id": "NM-TX-103rd-meridian",
+        "anchor": [-103.05, 34.5],
+        "physical": { "type": "meridian", "name": "103rd meridian west (as surveyed, a few miles west of the true meridian)" },
+        "agreements": ["compromise-1850", "clark-survey-1859"],
+        "established": "1859",
+        "summary": "Texas gave up its claim to eastern New Mexico in 1850 in exchange for $10 million, with the 103rd meridian as the line. The 1859 survey placed it a few miles too far west.",
+        "points": [
+          "Texas claimed everything east of the Rio Grande, including Santa Fe.",
+          "The Compromise of 1850 fixed Texas's western line at 103° W, from 36°30′ south to 32° N.",
+          "John H. Clark's survey in 1859 marked the line west of the true 103rd meridian, and the gap is larger in some places than others.",
+          "The strip between the surveyed line and the true meridian has stayed in Texas. New Mexico has occasionally proposed claiming it."
+        ],
+        "tags": ["graticule", "survey-error", "slavery", "boundary-dispute"],
+        "verify": "The size of Clark's error (2–3 mi?); when Congress confirmed the line; New Mexico's later claims."
+      },
+      {
+        "segment_id": "NM-TX-32nd-parallel",
+        "anchor": [-105.0, 32.0],
+        "physical": { "type": "parallel", "name": "32nd parallel north" },
+        "agreements": ["compromise-1850", "clark-survey-1859"],
+        "established": "1850-09-09",
+        "summary": "From the 103rd meridian west to the Rio Grande, the Compromise of 1850 used the 32nd parallel. It cuts across the Permian Basin oil country.",
+        "points": [
+          "The 1850 settlement ran Texas's line west along 32° N to the Rio Grande.",
+          "This left El Paso in Texas.",
+          "The Guadalupe Mountains and Carlsbad are just north of the line, in New Mexico."
+        ],
+        "tags": ["graticule", "slavery", "industry"],
+        "verify": ""
+      },
+      {
+        "segment_id": "NM-TX-rio-grande",
+        "anchor": [-106.62, 31.9],
+        "physical": { "type": "river", "name": "Rio Grande (1850 channel)" },
+        "agreements": ["compromise-1850", "new-mexico-v-texas-1927"],
+        "established": "1850-09-09",
+        "summary": "The last few miles follow the Rio Grande near El Paso, where the river has moved since 1850.",
+        "points": [
+          "The 1850 line followed the Rio Grande from 32° down to Mexico.",
+          "The river shifted its channel many times.",
+          "In New Mexico v. Texas (1927), the Supreme Court fixed the line at the river's 1850 channel."
+        ],
+        "tags": ["river", "supreme-court", "boundary-dispute"],
+        "verify": "The 1927 holding."
+      }
+    ]
+  },
+  {
+    "border_id": "ND-CAN",
+    "states": ["ND"],
+    "segments": [
+      {
+        "segment_id": "ND-CAN",
+        "anchor": [-100.5, 49.0],
+        "physical": { "type": "parallel", "name": "49th parallel north" },
+        "agreements": ["convention-1818"],
+        "established": "1818-10-20",
+        "summary": "The 49th parallel, agreed with Britain in 1818, runs straight across the northern Plains, splitting the Red River and Souris River basins.",
+        "points": [
+          "The 1818 Convention swapped the irregular edge of the Louisiana Purchase for a straight line at 49°.",
+          "A joint survey marked the line across the Plains in 1872–74.",
+          "The International Peace Garden (1932) straddles the line between North Dakota and Manitoba."
+        ],
+        "tags": ["treaty-with-britain", "graticule"],
+        "verify": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,566 @@
+[
+  {
+    "border_id": "KY-OH",
+    "states": ["KY", "OH"],
+    "segments": [
+      {
+        "segment_id": "KY-OH",
+        "anchor": [-83.7, 38.7],
+        "physical": { "type": "river", "name": "Ohio River (1792 low-water mark on the north shore)" },
+        "agreements": ["virginia-cession-1784", "kentucky-statehood-1792", "ohio-v-kentucky-1980"],
+        "established": "1792-06-01",
+        "summary": "Virginia kept the Ohio River when it gave up the land north of it, and Kentucky inherited the river. The line is the river's north bank as it was in 1792.",
+        "points": [
+          "Virginia's 1784 cession gave up the land northwest of the Ohio River, but not the river itself.",
+          "Kentucky separated from Virginia in 1792 with the whole river inside its borders.",
+          "The river was the line between slave and free states. Cincinnati, across from Kentucky, was a major Underground Railroad crossing.",
+          "In Ohio v. Kentucky (1980), the Supreme Court held that the boundary is the low-water mark on the north shore as it was in 1792, not where it is now after dams raised the water."
+        ],
+        "tags": ["river", "slavery", "supreme-court"],
+        "verify": "The 1980 holding (the 1792 low-water mark)."
+      }
+    ]
+  },
+  {
+    "border_id": "IN-KY",
+    "states": ["IN", "KY"],
+    "segments": [
+      {
+        "segment_id": "IN-KY",
+        "anchor": [-86.5, 37.95],
+        "physical": { "type": "river", "name": "Ohio River (1792 low-water mark on the north shore)" },
+        "agreements": ["virginia-cession-1784", "kentucky-statehood-1792", "indiana-v-kentucky-1890"],
+        "established": "1792-06-01",
+        "summary": "The same Ohio River line, with a quirk: land that was Kentucky's in 1792 is still Kentucky's even where the river has moved.",
+        "points": [
+          "Kentucky's line is the Ohio's north bank as it was when Kentucky became a state.",
+          "Green River Island, near Evansville, was an island in Kentucky's part of the river. The channel north of it later filled in, joining it to the Indiana shore.",
+          "In Indiana v. Kentucky (1890), the Supreme Court ruled that the land is still Kentucky's.",
+          "The Ellis Park racetrack sits there today, a piece of Kentucky on the Indiana side of the river."
+        ],
+        "tags": ["river", "supreme-court", "slavery"],
+        "verify": "The 1890 decision and the Green River Island / Ellis Park details."
+      }
+    ]
+  },
+  {
+    "border_id": "IL-KY",
+    "states": ["IL", "KY"],
+    "segments": [
+      {
+        "segment_id": "IL-KY",
+        "anchor": [-88.6, 37.2],
+        "physical": { "type": "river", "name": "Ohio River (1792 low-water mark on the north shore)" },
+        "agreements": ["virginia-cession-1784", "kentucky-statehood-1792", "illinois-v-kentucky-1991"],
+        "established": "1792-06-01",
+        "summary": "The lowest stretch of the Ohio, down to Cairo. Like the rest of Kentucky's Ohio River line, it follows the north shore as it was in 1792.",
+        "points": [
+          "The Virginia cession and Kentucky statehood made the river Kentucky's.",
+          "In Illinois v. Kentucky (1991), the Supreme Court again held that the line is the 1792 low-water mark on the north shore, not the modern one.",
+          "Cairo, at the meeting of the Ohio and Mississippi, was an important Union base in the Civil War."
+        ],
+        "tags": ["river", "supreme-court"],
+        "verify": "The 1991 holding."
+      }
+    ]
+  },
+  {
+    "border_id": "IN-OH",
+    "states": ["IN", "OH"],
+    "segments": [
+      {
+        "segment_id": "IN-OH",
+        "anchor": [-84.81, 40.3],
+        "physical": { "type": "meridian", "name": "Line due north from the mouth of the Great Miami River" },
+        "agreements": ["northwest-ordinance-1787", "ohio-enabling-act-1802"],
+        "established": "1802-04-30",
+        "summary": "Ohio's western edge is a line drawn due north from the mouth of the Great Miami River, as the Northwest Ordinance's plan for dividing the territory called for.",
+        "points": [
+          "The 1787 Ordinance called for three to five states north of the Ohio, divided by north–south lines.",
+          "The Ohio Enabling Act (1802) put Ohio's western line due north from the mouth of the Great Miami River.",
+          "When the line was surveyed it angled slightly off true north.",
+          "The line meets Michigan at the Harris Line, where the Toledo War was fought."
+        ],
+        "tags": ["graticule", "surveying"],
+        "verify": "That the surveyed line is off true north, and by how much."
+      }
+    ]
+  },
+  {
+    "border_id": "IN-MI",
+    "states": ["IN", "MI"],
+    "segments": [
+      {
+        "segment_id": "IN-MI",
+        "anchor": [-85.8, 41.76],
+        "physical": { "type": "survey_line", "name": "Line ten miles north of the southern tip of Lake Michigan" },
+        "agreements": ["northwest-ordinance-1787", "indiana-enabling-act-1816"],
+        "established": "1816-04-19",
+        "summary": "Indiana moved its northern line 10 miles north of the Northwest Ordinance's line, through the southern tip of Lake Michigan, to get a shoreline on the lake.",
+        "points": [
+          "The Ordinance's dividing line ran through the southern tip of Lake Michigan, which would have left Indiana without a lake shore.",
+          "Indiana's 1816 enabling act moved the line 10 miles north.",
+          "That strip gave Indiana about 40 miles of Lake Michigan shore, where Michigan City and later Gary and Hammond grew.",
+          "Michigan Territory objected, but it had no vote in Congress. Michigan accepted the line as part of the Toledo settlement of 1836."
+        ],
+        "tags": ["lake-access", "congressional-equality", "graticule"],
+        "verify": "The length of Indiana's shoreline (about 40–45 mi); that the 1836 settlement covered the Indiana line."
+      }
+    ]
+  },
+  {
+    "border_id": "IL-IN",
+    "states": ["IL", "IN"],
+    "split_at": [[-87.53179, 39.34786]],
+    "segments": [
+      {
+        "segment_id": "IL-IN-wabash",
+        "anchor": [-87.75, 38.45],
+        "physical": { "type": "river", "name": "Wabash River" },
+        "agreements": ["northwest-ordinance-1787", "indiana-enabling-act-1816"],
+        "established": "1816-04-19",
+        "summary": "The Northwest Ordinance used the Wabash River to divide its western and middle states, up as far as the old French post at Vincennes.",
+        "points": [
+          "The 1787 Ordinance ran the line up the Wabash from the Ohio to 'Post Vincents' (Vincennes).",
+          "Indiana's 1816 enabling act kept following the Wabash past Vincennes, up to where a due-north line from Vincennes meets the river, near Terre Haute.",
+          "The Wabash was a fur-trade route and a frontier of conflict with the Shawnee and other nations, including at the Battle of Tippecanoe (1811)."
+        ],
+        "tags": ["river"],
+        "verify": "The wording of the 1816 act."
+      },
+      {
+        "segment_id": "IL-IN-meridian",
+        "anchor": [-87.527, 40.7],
+        "physical": { "type": "meridian", "name": "Line due north from the Wabash to Lake Michigan (the Vincennes meridian)" },
+        "agreements": ["northwest-ordinance-1787", "indiana-enabling-act-1816"],
+        "established": "1816-04-19",
+        "summary": "North of the Wabash, the border is the meridian of Vincennes, run due north to Lake Michigan.",
+        "points": [
+          "The Ordinance continued the line 'due north' from Vincennes.",
+          "This straight line separates the Chicago area from northwest Indiana.",
+          "Because Indiana moved its northern line 10 miles north, this meridian reaches Lake Michigan."
+        ],
+        "tags": ["graticule", "surveying"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "IL-WI",
+    "states": ["IL", "WI"],
+    "segments": [
+      {
+        "segment_id": "IL-WI",
+        "anchor": [-89.0, 42.5],
+        "physical": { "type": "parallel", "name": "42°30′ north" },
+        "agreements": ["northwest-ordinance-1787", "illinois-enabling-act-1818"],
+        "established": "1818-04-18",
+        "summary": "Illinois' territorial delegate got its northern border moved about 51 miles north of the Northwest Ordinance's line, to 42°30′. That put Chicago in Illinois.",
+        "points": [
+          "Under the Ordinance, Illinois would have ended at the latitude of Lake Michigan's southern tip, leaving out the site of Chicago.",
+          "Nathaniel Pope, the territory's delegate in Congress, amended the 1818 enabling act to move the line to 42°30′.",
+          "His argument was that a lake port would tie Illinois to the Northeast through the Great Lakes and the Erie Canal, not just to the South through the Mississippi.",
+          "The strip, now the 14 northern counties including Chicago, is about 8,500 square miles.",
+          "Wisconsin later protested that it had lost land it was owed."
+        ],
+        "tags": ["lake-access", "congressional-equality", "graticule", "slavery"],
+        "verify": "51 mi and 14 counties; the size of the strip (about 8,500 sq mi); details of Wisconsin's protests in the 1840s."
+      }
+    ]
+  },
+  {
+    "border_id": "MI-WI",
+    "states": ["MI", "WI"],
+    "split_at": [[-90.12037, 46.33684], [-88.10644, 45.91643]],
+    "segments": [
+      {
+        "segment_id": "MI-WI-montreal",
+        "anchor": [-90.25, 46.5],
+        "physical": { "type": "river", "name": "Montreal River" },
+        "agreements": ["toledo-war-1836", "wisconsin-territory-1836", "wisconsin-v-michigan-1926"],
+        "established": "1836",
+        "summary": "When Congress gave Michigan the Upper Peninsula in 1836 as compensation for Toledo, it ended the peninsula's western side at the Montreal River.",
+        "points": [
+          "The 1836 Toledo deal gave Michigan the western Upper Peninsula.",
+          "The act creating Wisconsin Territory the same year used the Montreal River and the Menominee River as the line, with a connection between them near Lac Vieux Desert.",
+          "Wisconsin and Michigan argued in court (1926–36) over which branches and water lines counted.",
+          "Ironwood (Michigan) and Hurley (Wisconsin) face each other across the river, on the Gogebic iron range."
+        ],
+        "tags": ["river", "boundary-dispute", "supreme-court", "industry"],
+        "verify": "The scope of the 1926 and 1936 Wisconsin v. Michigan decisions."
+      },
+      {
+        "segment_id": "MI-WI-lac-vieux-desert",
+        "anchor": [-89.5, 46.2],
+        "physical": { "type": "mixed", "name": "Line to Lac Vieux Desert and the Brule River" },
+        "agreements": ["wisconsin-territory-1836", "cram-survey-1841", "wisconsin-v-michigan-1926"],
+        "established": "1841",
+        "summary": "Congress described the land between the Montreal and Menominee rivers from bad maps. The surveyor found the land didn't match, so the line runs straight to Lac Vieux Desert and then down the Brule River.",
+        "points": [
+          "The 1836 description assumed the two rivers' headwaters lay close together near Lac Vieux Desert.",
+          "Captain Thomas Cram surveyed the area in 1840–41 and found the geography wasn't as described.",
+          "His line runs straight from the Montreal's headwaters to the lake, then follows the Brule River to the Menominee.",
+          "The Supreme Court later settled disputes over the line in the 1920s and 1930s."
+        ],
+        "tags": ["survey-error", "surveying", "boundary-dispute"],
+        "verify": "Cram's survey (1840–41) and what he found."
+      },
+      {
+        "segment_id": "MI-WI-menominee",
+        "anchor": [-87.75, 45.5],
+        "physical": { "type": "river", "name": "Menominee River" },
+        "agreements": ["wisconsin-territory-1836", "wisconsin-v-michigan-1926"],
+        "established": "1836",
+        "summary": "The Menominee River carries the line from the Brule down to Green Bay. It was a major logging river in the 1800s.",
+        "points": [
+          "The 1836 acts used the Menominee as part of the line.",
+          "Lumber towns at its mouth, Marinette (Wisconsin) and Menominee (Michigan), grew up facing each other across the river.",
+          "The line out through Green Bay to Lake Michigan was argued in the Wisconsin v. Michigan cases."
+        ],
+        "tags": ["river", "industry", "supreme-court"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "MI-CAN",
+    "states": ["MI"],
+    "segments": [
+      {
+        "segment_id": "MI-CAN-st-marys",
+        "anchor": [-84.3, 46.45],
+        "physical": { "type": "river", "name": "St. Marys River (Lake Superior to Lake Huron)" },
+        "agreements": ["treaty-of-paris-1783", "boundary-commission-1822", "webster-ashburton-1842"],
+        "established": "1842-08-09",
+        "summary": "The 1783 line through the Great Lakes follows the St. Marys River between Lake Superior and Lake Huron. The last island disputes there were settled in 1842.",
+        "points": [
+          "The Treaty of Paris drew the boundary through the middle of the lakes and the waters between them.",
+          "The 1822 commission couldn't agree on part of the St. Marys. The 1842 treaty gave Sugar Island to the United States.",
+          "The Soo Locks (1855), on the American side at Sault Ste. Marie, carried iron ore and grain between Lake Superior and the lower lakes.",
+          "On the map, the open-lake lines through Superior and Huron aren't drawn, because the Census outline stops at the shoreline."
+        ],
+        "tags": ["treaty-with-britain", "river", "water-access", "industry"],
+        "verify": "That Sugar Island was awarded in 1842."
+      },
+      {
+        "segment_id": "MI-CAN-st-clair",
+        "anchor": [-82.45, 42.85],
+        "physical": { "type": "river", "name": "St. Clair River" },
+        "agreements": ["treaty-of-paris-1783", "boundary-commission-1822"],
+        "established": "1822",
+        "summary": "The short St. Clair River joins Lake Huron to Lake St. Clair. The boundary runs down its channel, as set by the 1822 commission.",
+        "points": [
+          "The 1783 line through the middle of the waters was settled here by the 1822 commission.",
+          "Port Huron (Michigan) and Sarnia (Ontario) face each other at its head, linked by the Blue Water Bridge.",
+          "The river is part of the main shipping route between the upper and lower Great Lakes."
+        ],
+        "tags": ["treaty-with-britain", "river", "water-access"],
+        "verify": ""
+      },
+      {
+        "segment_id": "MI-CAN-detroit",
+        "anchor": [-83.1, 42.25],
+        "physical": { "type": "river", "name": "Detroit River" },
+        "agreements": ["treaty-of-paris-1783", "jay-treaty-1794", "boundary-commission-1822"],
+        "established": "1822",
+        "summary": "The Detroit River joins Lake St. Clair to Lake Erie. Britain held Detroit until 1796, and the river was a war front, an escape route to freedom and a smuggling route.",
+        "points": [
+          "Under the 1783 treaty Detroit was American, but Britain kept its fort there until the Jay Treaty forced it out in 1796.",
+          "In 1812 the American general William Hull surrendered Detroit to the British without a fight.",
+          "On the Underground Railroad, many freedom seekers crossed the river to Canada.",
+          "During Prohibition, much of the liquor smuggled from Canada crossed here.",
+          "The Ambassador Bridge (1929) and the Detroit–Windsor Tunnel (1930) cross it."
+        ],
+        "tags": ["treaty-with-britain", "river", "slavery", "industry"],
+        "verify": "The 1796 handover; how much Prohibition liquor was smuggled here."
+      }
+    ]
+  },
+  {
+    "border_id": "IL-MO",
+    "states": ["IL", "MO"],
+    "segments": [
+      {
+        "segment_id": "IL-MO",
+        "anchor": [-90.2, 38.6],
+        "physical": { "type": "river", "name": "Mississippi River (main channel)" },
+        "agreements": ["louisiana-purchase-1803", "illinois-enabling-act-1818", "missouri-statehood-1821"],
+        "established": "1821-08-10",
+        "summary": "The Mississippi was the western edge of the United States until the Louisiana Purchase. Illinois and Missouri then took it as their border, although the river has since moved.",
+        "points": [
+          "The 1783 treaty made the Mississippi the western edge of the United States. The Louisiana Purchase (1803) brought in the land on the far side.",
+          "Illinois (1818) and Missouri (1821) both used the river's main channel as their border.",
+          "Missouri entered as a slave state and Illinois as a free one, so the river divided slavery from freedom. Dred Scott's freedom claim was based partly on time he had spent in Illinois.",
+          "In 1881 the river cut a new channel east of Kaskaskia, Illinois' first capital. The town is now west of the river but still in Illinois, and can only be reached by land from Missouri."
+        ],
+        "tags": ["river", "slavery", "boundary-dispute"],
+        "verify": "The date of the Kaskaskia channel change (1881)."
+      }
+    ]
+  },
+  {
+    "border_id": "IA-IL",
+    "states": ["IA", "IL"],
+    "segments": [
+      {
+        "segment_id": "IA-IL",
+        "anchor": [-90.6, 41.5],
+        "physical": { "type": "river", "name": "Mississippi River (middle of the main navigable channel)" },
+        "agreements": ["illinois-enabling-act-1818", "iowa-statehood-1846", "iowa-v-illinois-1893"],
+        "established": "1846-12-28",
+        "summary": "The upper Mississippi separates Iowa from Illinois. The Supreme Court decided in 1893 that the line follows the middle of the main navigable channel, not the geographic middle of the river.",
+        "points": [
+          "Illinois took the river as its western edge in 1818, and Iowa did the same in 1846.",
+          "The first railroad bridge across the Mississippi opened between Rock Island and Davenport in 1856.",
+          "After a steamboat hit that bridge, the case was argued in court, with Abraham Lincoln representing the railroad.",
+          "In Iowa v. Illinois (1893), the Supreme Court placed the boundary in the middle of the main navigable channel."
+        ],
+        "tags": ["river", "railroad", "supreme-court"],
+        "verify": "The 1856 bridge and the Effie Afton case; the 1893 holding."
+      }
+    ]
+  },
+  {
+    "border_id": "IA-WI",
+    "states": ["IA", "WI"],
+    "segments": [
+      {
+        "segment_id": "IA-WI",
+        "anchor": [-91.15, 43.0],
+        "physical": { "type": "river", "name": "Mississippi River" },
+        "agreements": ["wisconsin-territory-1836", "iowa-territory-1838", "iowa-statehood-1846"],
+        "established": "1838-07-04",
+        "summary": "When Wisconsin Territory was created in 1836 it covered both sides of the Mississippi. In 1838 the land west of the river became Iowa Territory.",
+        "points": [
+          "Wisconsin Territory at first stretched west across the Mississippi to the Missouri River.",
+          "In 1838 Congress split off the land west of the river as Iowa Territory.",
+          "The Mississippi between them runs through the 'Driftless Area', bluff country the glaciers never flattened.",
+          "Effigy Mounds National Monument sits on the Iowa bluffs."
+        ],
+        "tags": ["river", "geography"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "MN-WI",
+    "states": ["MN", "WI"],
+    "split_at": [[-92.21255, 46.64995], [-92.35002, 46.01701], [-92.80801, 44.75149]],
+    "segments": [
+      {
+        "segment_id": "MN-WI-st-louis",
+        "anchor": [-92.12, 46.68],
+        "physical": { "type": "river", "name": "St. Louis River (to the first rapids)" },
+        "agreements": ["wisconsin-enabling-act-1846", "wisconsin-statehood-1848"],
+        "established": "1848-05-29",
+        "summary": "From Lake Superior, the border follows the St. Louis River upstream to its first rapids, splitting the harbor at Duluth and Superior.",
+        "points": [
+          "Wisconsin's enabling act and its 1848 admission used the St. Louis River from Lake Superior to the river's first rapids.",
+          "Duluth (Minnesota) and Superior (Wisconsin) share the harbor at the western tip of Lake Superior.",
+          "The harbor later became a major port for iron ore and grain."
+        ],
+        "tags": ["river", "lake-access", "industry"],
+        "verify": "The wording of the 1846/1848 acts."
+      },
+      {
+        "segment_id": "MN-WI-line",
+        "anchor": [-92.29, 46.3],
+        "physical": { "type": "survey_line", "name": "Line due south from the St. Louis rapids to the St. Croix" },
+        "agreements": ["wisconsin-enabling-act-1846", "wisconsin-statehood-1848"],
+        "established": "1848-05-29",
+        "summary": "A straight line connects the St. Louis River to the St. Croix through the pine forest. It was a compromise that left the land west of the St. Croix for the future Minnesota.",
+        "points": [
+          "The line runs south from the first rapids of the St. Louis River to the St. Croix.",
+          "Wisconsin had hoped to reach farther west, to the Rum River, which would have included the future site of Minneapolis.",
+          "Congress kept the St. Croix line, and the land left over became Minnesota Territory in 1849."
+        ],
+        "tags": ["surveying", "congressional-equality"],
+        "verify": "The Rum River proposal at Wisconsin's constitutional conventions."
+      },
+      {
+        "segment_id": "MN-WI-st-croix",
+        "anchor": [-92.7, 45.3],
+        "physical": { "type": "river", "name": "St. Croix River" },
+        "agreements": ["wisconsin-statehood-1848", "minnesota-territory-1849"],
+        "established": "1848-05-29",
+        "summary": "Wisconsin's western edge followed the St. Croix, which left settlers at Stillwater outside the new state. They launched the push to create Minnesota.",
+        "points": [
+          "Stillwater and the lumber towns along the St. Croix were left outside Wisconsin when it became a state in 1848.",
+          "That summer the 'Stillwater Convention' asked Congress to organize a new territory.",
+          "Minnesota Territory was created in 1849.",
+          "The St. Croix was one of the first rivers protected under the Wild and Scenic Rivers Act (1968)."
+        ],
+        "tags": ["river", "industry"],
+        "verify": "The Stillwater Convention (August 1848)."
+      },
+      {
+        "segment_id": "MN-WI-mississippi",
+        "anchor": [-91.8, 44.2],
+        "physical": { "type": "river", "name": "Mississippi River (Prescott to the Iowa line)" },
+        "agreements": ["wisconsin-statehood-1848", "minnesota-territory-1849"],
+        "established": "1848-05-29",
+        "summary": "Below the mouth of the St. Croix at Prescott, the Mississippi divides Wisconsin from Minnesota down to Iowa.",
+        "points": [
+          "The St. Croix meets the Mississippi at Prescott, Wisconsin.",
+          "The river widens here into Lake Pepin, where water skiing was invented in 1922.",
+          "River towns such as Winona, Red Wing and La Crosse grew from lumber and grain trade on the river."
+        ],
+        "tags": ["river"],
+        "verify": "The water skiing story (Ralph Samuelson, 1922)."
+      }
+    ]
+  },
+  {
+    "border_id": "IA-MN",
+    "states": ["IA", "MN"],
+    "segments": [
+      {
+        "segment_id": "IA-MN",
+        "anchor": [-93.5, 43.5],
+        "physical": { "type": "parallel", "name": "43°30′ north" },
+        "agreements": ["iowa-statehood-1846"],
+        "established": "1846-12-28",
+        "summary": "Iowa's northern edge was a compromise. Iowa's voters rejected a smaller state twice, and Congress settled on 43°30′.",
+        "points": [
+          "Iowa's first proposed constitution claimed a large state reaching north to the Minnesota River (the 'Lucas boundaries').",
+          "Congress offered a smaller state, the 'Nicollet boundaries', so the region could later make more free states. Iowa's voters rejected it twice, in 1845.",
+          "The 1846 compromise set the northern line at 43°30′, with the Missouri and Big Sioux rivers on the west.",
+          "The land north of the line became part of Minnesota Territory in 1849."
+        ],
+        "tags": ["graticule", "congressional-equality", "slavery"],
+        "verify": "The 'Lucas' and 'Nicollet' boundaries, and that the votes were in 1845."
+      }
+    ]
+  },
+  {
+    "border_id": "IA-MO",
+    "states": ["IA", "MO"],
+    "split_at": [[-91.72908, 40.61364]],
+    "segments": [
+      {
+        "segment_id": "IA-MO-sullivan-line",
+        "anchor": [-93.5, 40.58],
+        "physical": { "type": "survey_line", "name": "Sullivan line (1816)" },
+        "agreements": ["missouri-statehood-1821", "sullivan-survey-1816", "missouri-v-iowa-1849"],
+        "established": "1849",
+        "summary": "Missouri's constitution set its northern line on the parallel through 'the rapids of the river Des Moines', but there were two possible rapids. The 1839 'Honey War' ended with the Supreme Court choosing an older survey line.",
+        "points": [
+          "Missouri's 1820 constitution drew its northern line on the latitude of 'the rapids of the river Des Moines'.",
+          "Missouri said that meant rapids on the Des Moines River itself, farther north. Iowa said it meant the Des Moines Rapids on the Mississippi.",
+          "In 1839 Missouri tax collectors in the disputed strip were driven out, and someone cut down three honey bee trees, which gave the dispute its name, the 'Honey War'. Militias gathered but there was no battle.",
+          "In Missouri v. Iowa (1849), the Supreme Court chose the line John Sullivan had surveyed in 1816 for an Osage treaty.",
+          "The Sullivan line isn't on a true parallel."
+        ],
+        "tags": ["survey-error", "boundary-dispute", "supreme-court", "surveying"],
+        "verify": "The wording of Missouri's 1820 constitution; the bee-tree details; that the Sullivan line dates from 1816."
+      },
+      {
+        "segment_id": "IA-MO-des-moines",
+        "anchor": [-91.55, 40.48],
+        "physical": { "type": "river", "name": "Des Moines River" },
+        "agreements": ["missouri-statehood-1821", "missouri-v-iowa-1849"],
+        "established": "1821-08-10",
+        "summary": "In the far southeast, the border follows the Des Moines River from the Sullivan line down to the Mississippi at Keokuk.",
+        "points": [
+          "Missouri's constitution used the Des Moines River as its northeastern edge.",
+          "That leaves a small corner of Iowa, around Keokuk, between the Des Moines and the Mississippi.",
+          "Keokuk sits at the Mississippi's old Des Moines Rapids, one of the two 'rapids' in the Honey War dispute."
+        ],
+        "tags": ["river"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "KY-MO",
+    "states": ["KY", "MO"],
+    "segments": [
+      {
+        "segment_id": "KY-MO",
+        "anchor": [-89.2, 36.75],
+        "physical": { "type": "river", "name": "Mississippi River (including the Kentucky Bend)" },
+        "agreements": ["louisiana-purchase-1803", "missouri-statehood-1821", "missouri-v-kentucky-1871"],
+        "established": "1821-08-10",
+        "summary": "Kentucky's short Mississippi River border includes the Kentucky Bend, a looping meander that leaves a piece of Kentucky cut off from the rest of the state.",
+        "points": [
+          "The Mississippi became the line when the Louisiana Purchase and Missouri statehood brought in the land to the west.",
+          "Where 36°30′ crosses the New Madrid Bend twice, it leaves the Kentucky Bend, reachable by land only through Tennessee.",
+          "The 1811–12 New Madrid earthquakes changed this stretch of the river.",
+          "In Missouri v. Kentucky (1871), the Supreme Court ruled that Wolf Island belongs to Kentucky, although the channel had moved."
+        ],
+        "tags": ["river", "supreme-court", "geography"],
+        "verify": "The holding in the 1871 Wolf Island case."
+      }
+    ]
+  },
+  {
+    "border_id": "MN-CAN",
+    "states": ["MN"],
+    "split_at": [[-95.15359, 48.99893], [-94.68304, 48.88393], [-93.46413, 48.59179]],
+    "segments": [
+      {
+        "segment_id": "MN-CAN-49th-parallel",
+        "anchor": [-96.2, 49.0],
+        "physical": { "type": "parallel", "name": "49th parallel north" },
+        "agreements": ["convention-1818"],
+        "established": "1818-10-20",
+        "summary": "The 1818 Convention set the 49th parallel as the boundary from Lake of the Woods to the Rockies, swapping pieces of the Red River basin between the two countries.",
+        "points": [
+          "Before 1818 the boundary west of Lake of the Woods depended on the edges of the Louisiana Purchase and the Hudson's Bay Company's land.",
+          "The 49th parallel gave the United States the upper Red River valley and the Milk River basin, and gave Britain some land in the north of the Purchase.",
+          "The Red River fur-trade settlements around Pembina were cut in two.",
+          "The line was marked in the 1870s."
+        ],
+        "tags": ["treaty-with-britain", "graticule"],
+        "verify": "When the line was marked (the 1872–74 boundary survey)."
+      },
+      {
+        "segment_id": "MN-CAN-northwest-angle",
+        "anchor": [-95.1, 49.3],
+        "physical": { "type": "lake", "name": "Lake of the Woods and the Northwest Angle" },
+        "agreements": ["treaty-of-paris-1783", "convention-1818", "webster-ashburton-1842"],
+        "established": "1818-10-20",
+        "summary": "The 1783 treaty ran the line to 'the most northwestern point of the Lake of the Woods'. Joining that point to the 49th parallel created the Northwest Angle, the northernmost part of the lower 48.",
+        "points": [
+          "The 1783 treaty ran the line from that point due west to the Mississippi, whose source was believed to be farther north than it is.",
+          "The 1818 Convention ran the line south from the northwestern point to the 49th parallel instead.",
+          "That left a piece of land in the lake, the Northwest Angle, cut off from the rest of Minnesota.",
+          "It can be reached only by water across the lake or by road through Manitoba."
+        ],
+        "tags": ["treaty-with-britain", "lake-access", "survey-error", "geography"],
+        "verify": ""
+      },
+      {
+        "segment_id": "MN-CAN-rainy-river",
+        "anchor": [-94.1, 48.65],
+        "physical": { "type": "river", "name": "Rainy River" },
+        "agreements": ["treaty-of-paris-1783", "webster-ashburton-1842"],
+        "established": "1842-08-09",
+        "summary": "The Rainy River was part of the fur traders' canoe route from Lake Superior to the northwest, and the 1842 treaty confirmed it as the line.",
+        "points": [
+          "The 1783 treaty described the boundary following the water route west from Lake Superior to Lake of the Woods.",
+          "Which route that meant was unclear until the 1842 Webster–Ashburton Treaty.",
+          "International Falls (Minnesota) and Fort Frances (Ontario) face each other across the river."
+        ],
+        "tags": ["treaty-with-britain", "river"],
+        "verify": ""
+      },
+      {
+        "segment_id": "MN-CAN-boundary-waters",
+        "anchor": [-91.0, 48.1],
+        "physical": { "type": "lake", "name": "Boundary Waters lakes and rivers to the Pigeon River" },
+        "agreements": ["treaty-of-paris-1783", "webster-ashburton-1842"],
+        "established": "1842-08-09",
+        "summary": "The 1842 treaty followed the old voyageur canoe route from the Pigeon River through a chain of lakes to Rainy Lake.",
+        "points": [
+          "British negotiators had argued for a route farther south through the St. Louis River, and Americans for one farther north.",
+          "The 1842 treaty chose the route from Grand Portage through the lakes.",
+          "The Grand Portage, around the Pigeon River falls, was the main entry point for the North West Company's fur trade.",
+          "Today the route runs between the Boundary Waters Canoe Area Wilderness and Ontario's Quetico Provincial Park."
+        ],
+        "tags": ["treaty-with-britain", "river", "lake-access"],
+        "verify": "The competing routes each side argued for before 1842."
+      }
+    ]
+  }
+]

@@ -1,0 +1,612 @@
+[
+  {
+    "border_id": "DE-MD",
+    "states": ["DE", "MD"],
+    "split_at": [[-75.78881, 39.65416], [-75.69369, 38.46011]],
+    "segments": [
+      {
+        "segment_id": "DE-MD-north-line",
+        "anchor": [-75.7886, 39.69],
+        "physical": { "type": "meridian", "name": "Line due north from the tangent point to the Mason–Dixon line" },
+        "agreements": ["penn-v-baltimore-1750", "mason-dixon-1767"],
+        "established": "1765",
+        "summary": "A short line due north from where the Tangent Line touches the Twelve-Mile Circle, up to the Mason–Dixon line. It's the last piece of the Penn–Calvert compromise.",
+        "points": [
+          "The 1750 Chancery decree said that from the tangent point the line would run due north to the latitude 15 miles south of Philadelphia.",
+          "Mason and Dixon surveyed it in the mid-1760s, after finishing the Tangent Line.",
+          "Where this line, the circle and the Mason–Dixon line meet, they left a small sliver of land, 'the Wedge', that Delaware and Pennsylvania both claimed until 1921."
+        ],
+        "tags": ["original-colony", "royal-charter", "surveying", "boundary-dispute"],
+        "verify": "The year Mason and Dixon ran the north line (1765?); that the Wedge was settled in 1921."
+      },
+      {
+        "segment_id": "DE-MD-tangent-line",
+        "anchor": [-75.74, 39.05],
+        "physical": { "type": "survey_line", "name": "Tangent Line (Middle Point to the Twelve-Mile Circle)" },
+        "agreements": ["penn-v-baltimore-1750", "mason-dixon-1767"],
+        "established": "1764",
+        "summary": "About 82 miles from the middle of the Delmarva Peninsula north to a point where it just touches the Twelve-Mile Circle around New Castle. Running it accurately was Mason and Dixon's first job.",
+        "points": [
+          "The 1732 agreement and the 1750 decree defined Delaware's western edge as a line from the midpoint of the Transpeninsular Line, drawn so it just touches the circle around New Castle.",
+          "Colonial surveyors couldn't get the line to meet the circle accurately, which is why the Penns and Calverts hired Mason and Dixon.",
+          "Mason and Dixon re-ran the Tangent Line in 1763–64, before they started on the more famous east–west line.",
+          "The Middle Point marker, where it begins, still stands near Delmar."
+        ],
+        "tags": ["original-colony", "surveying", "boundary-dispute"],
+        "verify": "The 1763–64 dates; that the Middle Point marker survives and where it is. (Measured length on the map is about 82 mi / 133 km.)"
+      },
+      {
+        "segment_id": "DE-MD-transpeninsular",
+        "anchor": [-75.4, 38.452],
+        "physical": { "type": "survey_line", "name": "Transpeninsular Line (from Fenwick Island west to the Middle Point)" },
+        "agreements": ["penn-v-baltimore-1750"],
+        "established": "1751",
+        "summary": "An east–west line across the Delmarva Peninsula, surveyed in 1750–51. It begins at Fenwick Island because the map used in the 1732 agreement put 'Cape Henlopen' about 20 miles south of the real cape.",
+        "points": [
+          "The 1732 Penn–Calvert agreement started Delaware's southern line at 'Cape Henlopen'.",
+          "The map attached to it put the name on a point at what is now Fenwick Island, well south of the real Cape Henlopen, and that gave Delaware extra land.",
+          "Lord Baltimore later said he had been tricked, but the 1750 Chancery decree upheld the map.",
+          "Surveyors from both colonies ran the line from Fenwick Island west to the Chesapeake in 1750–51. Its midpoint became the start of the Tangent Line.",
+          "The Fenwick Island stone (1751) is one of the oldest boundary markers in the country."
+        ],
+        "tags": ["original-colony", "royal-charter", "survey-error", "surveying", "boundary-dispute"],
+        "verify": "The size of the Cape Henlopen map error (about 20 mi); the survey dates (1750–51); that the Fenwick Island marker survives."
+      }
+    ]
+  },
+  {
+    "border_id": "DE-PA",
+    "states": ["DE", "PA"],
+    "segments": [
+      {
+        "segment_id": "DE-PA",
+        "anchor": [-75.6, 39.83],
+        "physical": { "type": "arc", "name": "Twelve-Mile Circle centered on New Castle" },
+        "agreements": ["duke-of-york-deeds-1682", "penn-v-baltimore-1750"],
+        "established": "1701",
+        "summary": "Delaware's rounded top is an arc of a circle with a 12-mile radius, centered on the town of New Castle. It's the only true arc among the borders between states.",
+        "points": [
+          "The Duke of York gave Penn the 'Three Lower Counties' (Delaware), including the land within 12 miles of New Castle, in 1682.",
+          "Surveyors marked the arc around 1701, measuring from New Castle's courthouse.",
+          "Delaware stayed a separate colony under Penn, and it became its own state in 1776.",
+          "Where the arc, Maryland's north line and the Mason–Dixon line meet, a small sliver, 'the Wedge', was disputed until 1921, when it went to Delaware."
+        ],
+        "tags": ["original-colony", "royal-charter", "surveying", "boundary-dispute"],
+        "verify": "The survey date of the arc (1701; Isaac Taylor and Thomas Pierson?); the center (the courthouse cupola?); the 1921 Wedge settlement."
+      }
+    ]
+  },
+  {
+    "border_id": "DE-NJ",
+    "states": ["DE", "NJ"],
+    "segments": [
+      {
+        "segment_id": "DE-NJ",
+        "anchor": [-75.5, 39.7],
+        "physical": { "type": "river", "name": "Delaware River (New Jersey's low-water mark within the Twelve-Mile Circle)" },
+        "agreements": ["duke-of-york-deeds-1682", "new-jersey-v-delaware-1934", "new-jersey-v-delaware-2008"],
+        "established": "1934",
+        "summary": "Within the Twelve-Mile Circle, Delaware owns the river all the way to the New Jersey shore. That has led to two Supreme Court cases.",
+        "points": [
+          "Because the 1682 grant included everything within 12 miles of New Castle, Delaware claimed the river up to the low-water mark on the New Jersey side.",
+          "In New Jersey v. Delaware (1934), the Supreme Court agreed. Below the circle, the line runs down the middle of the channel.",
+          "The same rule left a few small pieces of New Jersey, such as Finns Point and Killcohook, on Delaware's side of the line, made from dredged fill and old channel changes.",
+          "In 2008 the Court ruled that Delaware could block a natural gas terminal pier that New Jersey had approved, because the pier would reach into Delaware's water."
+        ],
+        "tags": ["original-colony", "river", "supreme-court", "industry"],
+        "verify": "The 1934 holding; that Finns Point/Killcohook are NJ land on the DE side of the line; the 2008 BP Crown Landing case."
+      }
+    ]
+  },
+  {
+    "border_id": "DC-MD",
+    "states": ["DC", "MD"],
+    "segments": [
+      {
+        "segment_id": "DC-MD",
+        "anchor": [-76.95, 38.92],
+        "physical": { "type": "survey_line", "name": "Sides of the original ten-mile square" },
+        "agreements": ["residence-act-1790"],
+        "established": "1791",
+        "summary": "Three sides of the original diamond-shaped federal district, a ten-mile square on land Maryland and Virginia gave up. It was marked with boundary stones in 1791–92.",
+        "points": [
+          "The Residence Act of 1790 let President Washington choose a site of up to ten miles square on the Potomac.",
+          "Washington set the square with its corners pointing north, south, east and west, starting at Jones Point in Alexandria.",
+          "Andrew Ellicott surveyed it, with Benjamin Banneker, a free Black astronomer, doing early astronomical work.",
+          "Forty sandstone markers were set a mile apart, and many survive.",
+          "Since Virginia's side was returned in 1846, these three sides are all that's left of the original square."
+        ],
+        "tags": ["surveying", "geography"],
+        "verify": "Banneker's role and how long he worked (1791); the number of stones (40) and how many survive."
+      }
+    ]
+  },
+  {
+    "border_id": "DC-VA",
+    "states": ["DC", "VA"],
+    "segments": [
+      {
+        "segment_id": "DC-VA",
+        "anchor": [-77.07, 38.88],
+        "physical": { "type": "river", "name": "Potomac River (high-water mark on the Virginia shore)" },
+        "agreements": ["residence-act-1790", "alexandria-retrocession-1846"],
+        "established": "1846-07-09",
+        "summary": "DC's Virginia side was returned to Virginia in 1846. The border is now the Potomac's Virginia shore, because the river came to DC from Maryland.",
+        "points": [
+          "The original square included Alexandria and what is now Arlington, south of the Potomac.",
+          "Alexandria's merchants felt neglected by Congress, and they worried that Congress might restrict the slave trade, which was a big business in the city.",
+          "In 1846 Congress returned the land south of the river to Virginia, and Virginia accepted.",
+          "Maryland's charter gave it the whole Potomac, and DC inherited that, so the line runs along the Virginia shore. That's why the islands in the river, such as Theodore Roosevelt Island, are in DC."
+        ],
+        "tags": ["slavery", "river", "congressional-equality"],
+        "verify": "Whether the line is the high-water mark on the Virginia shore; the role of the slave trade in the decision to return the land."
+      }
+    ]
+  },
+  {
+    "border_id": "MD-VA",
+    "states": ["MD", "VA"],
+    "segments": [
+      {
+        "segment_id": "MD-VA-potomac",
+        "anchor": [-77.45, 39.1],
+        "physical": { "type": "river", "name": "Potomac River (low-water mark on the Virginia shore)" },
+        "agreements": ["maryland-charter-1632", "mount-vernon-compact-1785", "black-jenkins-award-1877", "virginia-v-maryland-2003"],
+        "established": "1877",
+        "summary": "Maryland's 1632 charter ran to the far (south) bank of the Potomac, so the river belongs to Maryland, though Virginia has the right to use it.",
+        "points": [
+          "The charter put Maryland's southern edge at the 'further bank' of the Potomac.",
+          "The 1785 Mount Vernon Compact, negotiated at Washington's home, shared navigation and fishing rights. Its success helped lead to the Constitutional Convention.",
+          "The 1877 Black–Jenkins arbitration placed the line at the low-water mark on the Virginia shore.",
+          "In Virginia v. Maryland (2003), the Supreme Court ruled that Virginia can draw water and build piers out into the river without Maryland's permission.",
+          "On the map, the tidal river below Alexandria isn't drawn, because the Census outline stops at the shoreline."
+        ],
+        "tags": ["original-colony", "royal-charter", "river", "water-access", "supreme-court"],
+        "verify": "The Black–Jenkins award (1877) and the low-water-mark line; that the Mount Vernon Compact led to the Annapolis Convention."
+      },
+      {
+        "segment_id": "MD-VA-eastern-shore",
+        "anchor": [-75.45, 38.0],
+        "physical": { "type": "survey_line", "name": "Scarborough–Calvert line across the Delmarva Peninsula, plus the water line through Pocomoke Sound" },
+        "agreements": ["scarborough-calvert-line-1668", "black-jenkins-award-1877"],
+        "established": "1668",
+        "summary": "On the Delmarva Peninsula, Maryland and Virginia are divided by a line surveyed in 1668, which runs slightly north of east from Pocomoke Sound to the Atlantic.",
+        "points": [
+          "Maryland's charter used Watkins Point as its southern limit on the Eastern Shore, but nobody agreed where that was.",
+          "In 1668 Edmund Scarborough (Virginia) and Philip Calvert (Maryland) ran a line east from the point to the ocean.",
+          "The line drifts north of due east, and that is the line still in use.",
+          "The water line through Pocomoke and Tangier sounds, which decides whether Smith and Tangier islands are in Maryland or Virginia, was settled by the 1877 arbitration. It isn't drawn here."
+        ],
+        "tags": ["original-colony", "royal-charter", "surveying", "boundary-dispute"],
+        "verify": "The date (1668) and the people (Scarborough and Calvert); that the line runs north of east."
+      }
+    ]
+  },
+  {
+    "border_id": "MD-WV",
+    "states": ["MD", "WV"],
+    "split_at": [[-79.48682, 39.20596]],
+    "segments": [
+      {
+        "segment_id": "MD-WV-potomac",
+        "anchor": [-78.5, 39.55],
+        "physical": { "type": "river", "name": "Potomac River and its North Branch (south bank)" },
+        "agreements": ["maryland-charter-1632", "fairfax-stone-1746", "maryland-v-west-virginia-1910"],
+        "established": "1746",
+        "summary": "Maryland's narrow middle follows the Potomac upstream to its North Branch, the source the Crown chose over Maryland's claim to the larger South Branch.",
+        "points": [
+          "Maryland's charter ran west to the 'first fountain' of the Potomac. Which branch counted mattered for hundreds of square miles.",
+          "Lord Fairfax, who owned the Northern Neck of Virginia, sent surveyors who put the Fairfax Stone at the head of the North Branch in 1746.",
+          "Maryland argued for the South Branch, but lost. The Supreme Court confirmed the North Branch line in Maryland v. West Virginia (1910).",
+          "The narrow strip that resulted, less than two miles wide at Hancock, is the thinnest point of any state."
+        ],
+        "tags": ["original-colony", "royal-charter", "river", "boundary-dispute", "supreme-court"],
+        "verify": "The 1746 Fairfax Stone and who surveyed it (Thomas Lewis and Peter Jefferson?); the width at Hancock (about 1.8 mi)."
+      },
+      {
+        "segment_id": "MD-WV-deakins-line",
+        "anchor": [-79.48, 39.5],
+        "physical": { "type": "meridian", "name": "Line north from the Fairfax Stone (Deakins line)" },
+        "agreements": ["fairfax-stone-1746", "maryland-v-west-virginia-1910"],
+        "established": "1788",
+        "summary": "From the Fairfax Stone, Maryland's western edge runs north to Pennsylvania, along a line marked by Francis Deakins in 1788 that doesn't quite run true north.",
+        "points": [
+          "Maryland's western limit was a meridian north from the Potomac's source.",
+          "Francis Deakins marked a line in 1788 while laying out military bounty lots in western Maryland. It angles slightly away from true north.",
+          "Maryland later argued that the true meridian would give it more land, but in 1910 the Supreme Court upheld the Deakins line because it had been accepted for so long.",
+          "That line is the western edge of Garrett County."
+        ],
+        "tags": ["survey-error", "surveying", "supreme-court"],
+        "verify": "Deakins's 1788 survey and its purpose (bounty lands); the reasoning in the 1910 decision (long acceptance)."
+      }
+    ]
+  },
+  {
+    "border_id": "PA-WV",
+    "states": ["PA", "WV"],
+    "split_at": [[-80.51945, 39.72139]],
+    "segments": [
+      {
+        "segment_id": "PA-WV-mason-dixon",
+        "anchor": [-80.0, 39.721],
+        "physical": { "type": "parallel", "name": "Western extension of the Mason–Dixon line (about 39°43′ N)" },
+        "agreements": ["mason-dixon-1767", "baltimore-agreement-1779"],
+        "established": "1784",
+        "summary": "Mason and Dixon stopped in 1767, before they reached Pennsylvania's western limit. After years of conflict with Virginia over the Pittsburgh area, the two states agreed in 1779 to extend the line west.",
+        "points": [
+          "Mason and Dixon's Iroquois escort refused to go farther at Dunkard Creek in 1767.",
+          "Virginia claimed southwestern Pennsylvania, including Pittsburgh. It set up its own counties and courts there, and in the 1770s Lord Dunmore's officials held Fort Pitt.",
+          "The 1779 Baltimore agreement extended the Mason–Dixon latitude five degrees of longitude west of the Delaware.",
+          "Astronomers including David Rittenhouse and Andrew Ellicott finished the line in 1784."
+        ],
+        "tags": ["original-colony", "graticule", "surveying", "boundary-dispute"],
+        "verify": "Dunmore's officials at Fort Pitt (renamed Fort Dunmore, 1774); the 1784 completion and who did the work."
+      },
+      {
+        "segment_id": "PA-WV-meridian",
+        "anchor": [-80.519, 40.2],
+        "physical": { "type": "meridian", "name": "Pennsylvania's western meridian (five degrees west of the Delaware)" },
+        "agreements": ["pennsylvania-charter-1681", "baltimore-agreement-1779"],
+        "established": "1785",
+        "summary": "Pennsylvania's western edge is a meridian five degrees of longitude west of the Delaware River. Virginia kept the strip between that meridian and the Ohio River, which became West Virginia's northern panhandle.",
+        "points": [
+          "Penn's charter set the colony's width at five degrees of longitude from the Delaware.",
+          "Surveyors ran the meridian north from the end of the Mason–Dixon line in 1785–86.",
+          "The land between the meridian and the Ohio River stayed in Virginia, which explains the thin northern panhandle around Wheeling.",
+          "Wheeling, in that panhandle, later hosted the conventions that created West Virginia."
+        ],
+        "tags": ["original-colony", "royal-charter", "graticule", "surveying"],
+        "verify": "The year the western meridian was surveyed (1785–86)."
+      }
+    ]
+  },
+  {
+    "border_id": "OH-PA",
+    "states": ["OH", "PA"],
+    "segments": [
+      {
+        "segment_id": "OH-PA",
+        "anchor": [-80.519, 41.3],
+        "physical": { "type": "meridian", "name": "Pennsylvania's western meridian (five degrees west of the Delaware)" },
+        "agreements": ["pennsylvania-charter-1681", "northwest-ordinance-1787"],
+        "established": "1786",
+        "summary": "The same meridian that ends Pennsylvania, continued north from the Ohio River to Lake Erie. Land west of it became federal territory, and then Ohio.",
+        "points": [
+          "Penn's charter limited the colony to five degrees of longitude west of the Delaware.",
+          "Surveyors ran the meridian north to Lake Erie in 1786.",
+          "West of the line was Connecticut's 'Western Reserve' and other land claimed by states and then given to the federal government. The Northwest Ordinance organized it in 1787.",
+          "The federal Seven Ranges survey of 1785, the first under the rectangular land survey system, began where this line crosses the Ohio River."
+        ],
+        "tags": ["original-colony", "royal-charter", "graticule", "surveying"],
+        "verify": "The year the meridian survey north of the Ohio was finished (1786); the Seven Ranges 'Point of Beginning' at the PA line on the Ohio."
+      }
+    ]
+  },
+  {
+    "border_id": "OH-WV",
+    "states": ["OH", "WV"],
+    "segments": [
+      {
+        "segment_id": "OH-WV",
+        "anchor": [-81.3, 39.4],
+        "physical": { "type": "river", "name": "Ohio River (low-water mark on the north bank)" },
+        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "west-virginia-statehood-1863"],
+        "established": "1784",
+        "summary": "Virginia gave up its land north of the Ohio River in 1784 but kept the river. The line is on the Ohio shore, so the river belongs to West Virginia.",
+        "points": [
+          "Virginia's colonial claims reached north and west of the Ohio River.",
+          "In 1784 Virginia ceded the land northwest of the river to the United States, which became the Northwest Territory.",
+          "The cession kept the river itself in Virginia, so the boundary is the north (Ohio) bank.",
+          "When West Virginia split off in 1863, it took over the river along with the land.",
+          "In the 1800s the Ohio was also the line between slave and free states."
+        ],
+        "tags": ["river", "slavery", "civil-war"],
+        "verify": "Whether the OH–WV line is set at the 1792 low-water mark, as the Supreme Court held for Ohio v. Kentucky (1980)."
+      }
+    ]
+  },
+  {
+    "border_id": "KY-WV",
+    "states": ["KY", "WV"],
+    "segments": [
+      {
+        "segment_id": "KY-WV",
+        "anchor": [-82.4, 37.85],
+        "physical": { "type": "river", "name": "Big Sandy River and Tug Fork" },
+        "agreements": ["kentucky-statehood-1792", "west-virginia-statehood-1863"],
+        "established": "1792-06-01",
+        "summary": "When Virginia let Kentucky go in 1792, the Big Sandy and Tug Fork became the line. Later the river was home to the Hatfield–McCoy feud.",
+        "points": [
+          "In 1776 Virginia created Kentucky County, with the Big Sandy as its eastern edge.",
+          "Virginia's 1789 act allowing Kentucky's separation kept the old county boundaries, and Kentucky became a state in 1792.",
+          "When West Virginia split from Virginia in 1863, it got the land on the other side.",
+          "From the 1860s to the 1890s the Hatfields (West Virginia) and McCoys (Kentucky) feuded across the Tug Fork.",
+          "Coal mining and railroads later developed both sides of the valley."
+        ],
+        "tags": ["river", "civil-war", "industry"],
+        "verify": "That Kentucky County's eastern edge was the Big Sandy (1776)."
+      }
+    ]
+  },
+  {
+    "border_id": "KY-VA",
+    "states": ["KY", "VA"],
+    "segments": [
+      {
+        "segment_id": "KY-VA",
+        "anchor": [-82.7, 37.05],
+        "physical": { "type": "ridge", "name": "Cumberland Mountain and Pine Mountain ridgelines" },
+        "agreements": ["kentucky-statehood-1792"],
+        "established": "1792-06-01",
+        "summary": "Kentucky was separated from Virginia along the crest of the Cumberland Mountains, the ridge settlers crossed at the Cumberland Gap.",
+        "points": [
+          "Virginia's Kentucky County (1776) was bounded on the southeast by the Cumberland Mountains.",
+          "The 1789 separation act kept that line when Kentucky became a state in 1792.",
+          "Daniel Boone's Wilderness Road (1775) crossed the ridge at the Cumberland Gap, near where Kentucky, Virginia and Tennessee meet.",
+          "Joint commissions surveyed the ridge line in the early 1800s."
+        ],
+        "tags": ["mountains", "geography"],
+        "verify": "Which ridges the line actually follows (Cumberland Mountain vs. Pine Mountain); when it was surveyed."
+      }
+    ]
+  },
+  {
+    "border_id": "NC-VA",
+    "states": ["NC", "VA"],
+    "segments": [
+      {
+        "segment_id": "NC-VA",
+        "anchor": [-78.5, 36.55],
+        "physical": { "type": "parallel", "name": "36°30′ north, as surveyed in 1728 and 1749" },
+        "agreements": ["carolina-charter-1665", "dividing-line-1728"],
+        "established": "1728",
+        "summary": "Carolina's 1665 charter moved its northern edge to 36°30′. William Byrd II surveyed the line through the Great Dismal Swamp in 1728 and wrote a mocking account of the trip.",
+        "points": [
+          "Carolina's first charter (1663) ran to 36° N. The second (1665) moved the line north to 36°30′.",
+          "In 1728 a joint commission led by Virginia's William Byrd II surveyed the line west from the coast, through the Great Dismal Swamp.",
+          "Byrd's 'History of the Dividing Line' famously made fun of North Carolinians.",
+          "In 1749 Joshua Fry and Peter Jefferson (Thomas Jefferson's father) extended the line farther west.",
+          "Like most hand surveys, the line drifts off the true parallel in places."
+        ],
+        "tags": ["original-colony", "royal-charter", "graticule", "surveying"],
+        "verify": "How far Byrd's 1728 line reached; the 1749 Fry–Jefferson extension; how far the line strays from 36°30′."
+      }
+    ]
+  },
+  {
+    "border_id": "TN-VA",
+    "states": ["TN", "VA"],
+    "segments": [
+      {
+        "segment_id": "TN-VA",
+        "anchor": [-82.5, 36.6],
+        "physical": { "type": "parallel", "name": "Intended 36°30′, as surveyed by Thomas Walker (1779–80) and adjusted in 1803" },
+        "agreements": ["walker-line-1780", "tennessee-v-virginia-1893"],
+        "established": "1803",
+        "summary": "The Virginia–Carolina line was extended west in 1779–80. The two states' commissioners disagreed, so for years there were two competing lines.",
+        "points": [
+          "Thomas Walker (Virginia) and Richard Henderson (North Carolina) were sent to extend 36°30′ west.",
+          "Their astronomical readings disagreed, and they ended up running two lines a couple of miles apart.",
+          "Virginia and Tennessee settled on a compromise line in 1803.",
+          "The city of Bristol is split down State Street, with one half in Tennessee and the other in Virginia.",
+          "In Tennessee v. Virginia (1893), the Supreme Court confirmed the 1803 line even though it isn't on the true parallel."
+        ],
+        "tags": ["graticule", "surveying", "survey-error", "boundary-dispute", "supreme-court"],
+        "verify": "The distance between the Walker and Henderson lines; the 1803 compromise; the holding of Tennessee v. Virginia (1893)."
+      }
+    ]
+  },
+  {
+    "border_id": "KY-TN",
+    "states": ["KY", "TN"],
+    "split_at": [[-87.85303, 36.63323], [-88.05331, 36.49715]],
+    "segments": [
+      {
+        "segment_id": "KY-TN-walker-line",
+        "anchor": [-86.0, 36.63],
+        "physical": { "type": "survey_line", "name": "Walker Line (intended 36°30′, drifting north)" },
+        "agreements": ["walker-line-1780", "ky-tn-compact-1820"],
+        "established": "1780",
+        "summary": "Thomas Walker's 1779–80 survey was supposed to follow 36°30′, but it drifted north. By the time it reached the Tennessee River it was miles off. Tennessee kept the extra land.",
+        "points": [
+          "Walker's line was meant to be the Virginia–North Carolina boundary, later Kentucky–Tennessee, at 36°30′.",
+          "Errors added up as the survey went west, and the line ended up north of the true parallel.",
+          "Kentucky protested, but Tennessee had already issued land grants under the Walker line.",
+          "In the 1820 settlement, Kentucky accepted the Walker line east of the Tennessee River."
+        ],
+        "tags": ["graticule", "survey-error", "surveying", "boundary-dispute"],
+        "verify": "How far north the Walker line is at the Tennessee River (about 10–12 mi?); the 1820 compact."
+      },
+      {
+        "segment_id": "KY-TN-tennessee-river",
+        "anchor": [-88.0, 36.62],
+        "physical": { "type": "mixed", "name": "Tennessee River and connecting lines (now under Kentucky Lake)" },
+        "agreements": ["ky-tn-compact-1820"],
+        "established": "1820",
+        "summary": "The small jog where the drifted Walker Line meets the true 36°30′ used west of the Tennessee River.",
+        "points": [
+          "The 1820 agreement used two different lines, the Walker Line to the east and 36°30′ to the west, so a connector was needed at the river.",
+          "The connector follows the Tennessee River for a short distance, then runs along surveyed lines.",
+          "Since the 1940s the area has been under Kentucky Lake, a TVA reservoir."
+        ],
+        "tags": ["surveying", "river"],
+        "verify": "Exactly how the connector runs (along the river, then a short line west, then south?)."
+      },
+      {
+        "segment_id": "KY-TN-mississippi-section",
+        "anchor": [-88.8, 36.5],
+        "physical": { "type": "parallel", "name": "36°30′ north (Alexander–Munsell survey) and the Kentucky Bend" },
+        "agreements": ["jackson-purchase-1818", "ky-tn-compact-1820"],
+        "established": "1820",
+        "summary": "West of the Tennessee River the line follows the true 36°30′, surveyed after the 1818 Jackson Purchase. Where it meets the looping Mississippi, it leaves the Kentucky Bend as an exclave.",
+        "points": [
+          "The Chickasaw gave up their land between the Tennessee and the Mississippi in the 1818 Jackson Purchase.",
+          "In 1819 Robert Alexander and Luke Munsell surveyed the true 36°30′ across it.",
+          "The parallel crosses the Mississippi twice around a sharp meander, the New Madrid Bend.",
+          "That leaves the 'Kentucky Bend', a piece of Kentucky reachable by land only through Tennessee."
+        ],
+        "tags": ["graticule", "surveying", "indian-removal", "river"],
+        "verify": "Who did the 1819 survey and when (Alexander and Munsell); the Jackson Purchase date (October 1818)."
+      }
+    ]
+  },
+  {
+    "border_id": "NC-TN",
+    "states": ["NC", "TN"],
+    "segments": [
+      {
+        "segment_id": "NC-TN",
+        "anchor": [-83.4, 35.62],
+        "physical": { "type": "ridge", "name": "Crest of the Appalachians (Stone, Iron, Bald, Great Smoky and Unicoi mountains)" },
+        "agreements": ["nc-cession-1789", "southwest-territory-1790"],
+        "established": "1790",
+        "summary": "North Carolina gave its western lands to the federal government in 1789, and the line followed the crest of the Appalachians. Tennessee was organized beyond it.",
+        "points": [
+          "Settlers west of the mountains formed the short-lived State of Franklin (1784–88) and asked to join the Union.",
+          "North Carolina ceded the land in 1789, and Congress organized it as the Southwest Territory in 1790. It became Tennessee in 1796.",
+          "The cession act described the line along the mountain crests.",
+          "It was surveyed in sections, around 1799 in the north and 1821 in the south. In places surveyors used straight lines instead of following the crest.",
+          "Great Smoky Mountains National Park straddles the line."
+        ],
+        "tags": ["mountains", "geography", "land-speculation"],
+        "verify": "The State of Franklin dates; the survey years (1799, 1821) and which sections are straight lines."
+      }
+    ]
+  },
+  {
+    "border_id": "NC-SC",
+    "states": ["NC", "SC"],
+    "split_at": [[-79.67526, 34.80477], [-80.79762, 34.81976], [-82.27496, 35.20006]],
+    "segments": [
+      {
+        "segment_id": "NC-SC-1737-line",
+        "anchor": [-79.1, 34.33],
+        "physical": { "type": "survey_line", "name": "Diagonal line northwest from the coast (1735–37)" },
+        "agreements": ["nc-sc-survey-1737"],
+        "established": "1737",
+        "summary": "When the Carolinas split, surveyors ran a line northwest from the coast. They meant to stop at 35° N, but they stopped well short.",
+        "points": [
+          "Carolina was split into North and South in the early 1700s, and the Crown took control of both in 1729.",
+          "Instructions in 1730 said to start 30 miles southwest of the Cape Fear River's mouth and run northwest to 35° N.",
+          "Surveyors started near the coast in 1735 and stopped in 1737, believing they had reached 35°.",
+          "They were actually about 11 miles short, at roughly 34°49′."
+        ],
+        "tags": ["original-colony", "survey-error", "surveying"],
+        "verify": "The 1730 instructions; the start point; how short of 35° the surveyors stopped (about 11 mi?)."
+      },
+      {
+        "segment_id": "NC-SC-1764-line",
+        "anchor": [-80.2, 34.81],
+        "physical": { "type": "survey_line", "name": "Line due west (1764)" },
+        "agreements": ["nc-sc-survey-1764"],
+        "established": "1764",
+        "summary": "In 1764 a line was run due west from where the 1737 survey stopped, short of 35° N, toward the Catawba Nation's lands.",
+        "points": [
+          "The colonies continued west from the 1737 endpoint instead of correcting the latitude error.",
+          "The line runs nearly along 34°49′, south of the intended 35th parallel.",
+          "Many of the original markers were lost. In 2017 the states finished a resurvey that moved about 19 homes from one state to the other."
+        ],
+        "tags": ["survey-error", "surveying", "boundary-dispute"],
+        "verify": "The 1764 date; the 2017 resurvey and the number of homes affected (about 19)."
+      },
+      {
+        "segment_id": "NC-SC-1772-line",
+        "anchor": [-81.6, 35.17],
+        "physical": { "type": "survey_line", "name": "Lines around the Catawba lands and west to the mountains (1772)" },
+        "agreements": ["nc-sc-survey-1772"],
+        "established": "1772",
+        "summary": "The 1772 survey bent the line north to keep the Catawba Nation's lands in South Carolina, then ran west toward the mountains. That's why the line jogs near Charlotte.",
+        "points": [
+          "South Carolina wanted the Catawba, its allies, inside its borders.",
+          "The line goes around the Catawba lands and then follows the Catawba River for a stretch.",
+          "From there a straight line runs west toward the Blue Ridge.",
+          "The jog puts Lancaster County, SC up against the area south of Charlotte."
+        ],
+        "tags": ["survey-error", "surveying", "indian-removal"],
+        "verify": "How the 1772 line relates to the Catawba lands; the river section."
+      },
+      {
+        "segment_id": "NC-SC-mountains",
+        "anchor": [-82.65, 35.12],
+        "physical": { "type": "ridge", "name": "Blue Ridge crest to Ellicott Rock (1813–15)" },
+        "agreements": ["nc-sc-survey-1815"],
+        "established": "1815",
+        "summary": "West of the 1772 line, the border follows the Blue Ridge crest and other ridges to the 35th parallel at Ellicott Rock, where North Carolina, South Carolina and Georgia meet.",
+        "points": [
+          "The states completed this section in 1813–15.",
+          "It mostly follows mountain ridges.",
+          "It ends at Ellicott Rock on the Chattooga River, the 35° N point marked by Andrew Ellicott in 1811."
+        ],
+        "tags": ["mountains", "surveying"],
+        "verify": "The 1813–15 dates; that the line ends at Ellicott Rock."
+      }
+    ]
+  },
+  {
+    "border_id": "GA-SC",
+    "states": ["GA", "SC"],
+    "segments": [
+      {
+        "segment_id": "GA-SC",
+        "anchor": [-82.0, 33.3],
+        "physical": { "type": "river", "name": "Savannah, Tugaloo and Chattooga rivers" },
+        "agreements": ["georgia-charter-1732", "treaty-of-beaufort-1787", "georgia-v-south-carolina-1990"],
+        "established": "1787-04-28",
+        "summary": "Georgia was created in 1732 on the land between the Savannah and Altamaha rivers. The 1787 Treaty of Beaufort fixed the Savannah and its headwaters as the line with South Carolina.",
+        "points": [
+          "Georgia's 1732 charter used the Savannah River as its northern edge, which separated it from South Carolina.",
+          "After the Revolution the two states disagreed over which headwater stream counted as the Savannah and over the land beyond.",
+          "The 1787 Treaty of Beaufort chose the Savannah, then the Tugaloo, then the Chattooga.",
+          "In Georgia v. South Carolina (1990), the Supreme Court divided the islands in the river."
+        ],
+        "tags": ["original-colony", "royal-charter", "river", "supreme-court"],
+        "verify": "The terms of the Treaty of Beaufort (April 1787); the 1990 case's holding on the islands."
+      }
+    ]
+  },
+  {
+    "border_id": "GA-NC",
+    "states": ["GA", "NC"],
+    "segments": [
+      {
+        "segment_id": "GA-NC",
+        "anchor": [-83.9, 34.987],
+        "physical": { "type": "parallel", "name": "35th parallel north" },
+        "agreements": ["georgia-cession-1802", "ellicott-survey-1811"],
+        "established": "1811",
+        "summary": "Georgia's northern edge was set at 35° N. After the 'Walton War' between Georgia and North Carolina, Andrew Ellicott located the parallel in 1811.",
+        "points": [
+          "Georgia's 1802 cession to the federal government confirmed the 35th parallel as its northern edge.",
+          "Georgia created Walton County in a strip it believed was south of 35°. North Carolina claimed the same land.",
+          "The 'Walton War' (around 1804–11) involved competing militias and at least one death.",
+          "In 1811 Andrew Ellicott found that the strip was in North Carolina, and he marked the point at Ellicott Rock.",
+          "The line was later surveyed farther west."
+        ],
+        "tags": ["graticule", "boundary-dispute", "surveying"],
+        "verify": "The Walton War's dates and casualties; Ellicott Rock (1811)."
+      }
+    ]
+  },
+  {
+    "border_id": "GA-TN",
+    "states": ["GA", "TN"],
+    "segments": [
+      {
+        "segment_id": "GA-TN",
+        "anchor": [-85.0, 34.986],
+        "physical": { "type": "parallel", "name": "35th parallel north (as surveyed in 1818)" },
+        "agreements": ["georgia-cession-1802", "ga-tn-survey-1818"],
+        "established": "1818",
+        "summary": "The 1818 survey placed the 35th parallel about a mile too far south. Georgia has tried several times to move the line north to reach the Tennessee River's water.",
+        "points": [
+          "Georgia's northern edge was meant to be 35° N.",
+          "The 1818 survey team, including James Camak, put the line south of the true parallel.",
+          "If the line were on the true parallel, a small piece of the Tennessee River at Nickajack Lake would be in Georgia.",
+          "During droughts, Georgia lawmakers have passed resolutions (for example in 2008 and 2013) asking Tennessee to move the line. Tennessee has refused."
+        ],
+        "tags": ["graticule", "survey-error", "water-access", "boundary-dispute"],
+        "verify": "Camak's role and the year (1818); the size of the error (about 1 mi); the years of Georgia's resolutions (2008, 2013)."
+      }
+    ]
+  }
+]

@@ -1,0 +1,857 @@
+[
+  {
+    "border_id": "ME-coast",
+    "states": ["ME"],
+    "segments": [
+      {
+        "segment_id": "ME-coast",
+        "anchor": [-69.5, 43.9],
+        "physical": { "type": "coast", "name": "Gulf of Maine (Atlantic Ocean)" },
+        "agreements": ["submerged-lands-act-1953", "us-v-maine-1975", "new-hampshire-v-maine-1976", "gulf-of-maine-case-1984"],
+        "established": "1953-05-22",
+        "summary": "Maine's state waters end 3 nautical miles off its ragged, island-studded coast. In 1975 the Supreme Court rejected the Atlantic states' bid to own the seabed far beyond that.",
+        "points": [
+          "Glaciers drowned the river valleys here, leaving thousands of islands and thousands of miles of tidal shoreline.",
+          "The Submerged Lands Act (1953) gave coastal states the seabed out to 3 nautical miles. Beyond that it is federal.",
+          "Maine led the Atlantic states in claiming the whole continental shelf, based on colonial charters. In United States v. Maine (1975), the Supreme Court said no.",
+          "The line at sea with New Hampshire was fixed in 1976, after the 'lobster war' of the early 1970s.",
+          "Out in the Gulf of Maine, the international line with Canada was set by the World Court in 1984. It splits the Georges Bank fishing grounds, and Machias Seal Island is still disputed."
+        ],
+        "tags": ["seaward-boundary", "supreme-court", "boundary-dispute", "industry"],
+        "verify": "The tidal shoreline length (about 3,500 mi); the 1984 ICJ chamber decision date (October 12, 1984)."
+      }
+    ]
+  },
+  {
+    "border_id": "NH-coast",
+    "states": ["NH"],
+    "segments": [
+      {
+        "segment_id": "NH-coast",
+        "anchor": [-70.8, 42.95],
+        "physical": { "type": "coast", "name": "Atlantic Ocean (Seabrook to Portsmouth)" },
+        "agreements": ["mason-gorges-division-1629", "submerged-lands-act-1953", "new-hampshire-v-maine-1976", "new-hampshire-v-maine-2001"],
+        "established": "1629-11-07",
+        "summary": "New Hampshire has the shortest ocean coast of any coastal state. Both of its lines out to sea, with Maine and Massachusetts, have been fought over.",
+        "points": [
+          "John Mason's 1629 grant gave New Hampshire a short stretch of coast between the Merrimack and the Piscataqua.",
+          "The Isles of Shoals, offshore, are split between New Hampshire and Maine.",
+          "Lobstermen from both states clashed in the 1970s 'lobster war'. New Hampshire v. Maine (1976) fixed the line through the harbor and out to sea.",
+          "In 2001 New Hampshire tried to claim the Portsmouth Naval Shipyard island. The Court held that it couldn't reverse the position it took in 1976."
+        ],
+        "tags": ["original-colony", "seaward-boundary", "supreme-court", "boundary-dispute"],
+        "verify": "The length of the ocean coast (about 13 or 18 mi); how the Isles of Shoals are split."
+      }
+    ]
+  },
+  {
+    "border_id": "MA-coast",
+    "states": ["MA"],
+    "segments": [
+      {
+        "segment_id": "MA-coast",
+        "anchor": [-70.3, 41.7],
+        "physical": { "type": "coast", "name": "Atlantic Ocean, Massachusetts Bay, Cape Cod and the Islands" },
+        "agreements": ["massachusetts-bay-charter-1629", "submerged-lands-act-1953", "us-v-maine-1975", "us-v-maine-1986"],
+        "established": "1953-05-22",
+        "summary": "The Massachusetts coast runs from Cape Ann around Cape Cod to Buzzards Bay. The Supreme Court ruled that Nantucket Sound isn't entirely state water, which left a federal pocket in the middle of it.",
+        "points": [
+          "The 1629 Bay Colony charter gave Massachusetts its coast, and fishing, shipbuilding and whaling built its economy.",
+          "State waters reach 3 nautical miles out from the coast and the islands.",
+          "Massachusetts argued Nantucket Sound was 'historic inland waters'. In United States v. Maine (1986) the Court disagreed.",
+          "That federal pocket shaped the fight over Cape Wind, a proposed offshore wind farm in the Sound (2001–2017)."
+        ],
+        "tags": ["original-colony", "royal-charter", "seaward-boundary", "supreme-court", "industry"],
+        "verify": "The 1986 holding on Nantucket Sound; the Cape Wind dates."
+      }
+    ]
+  },
+  {
+    "border_id": "RI-coast",
+    "states": ["RI"],
+    "segments": [
+      {
+        "segment_id": "RI-coast",
+        "anchor": [-71.4, 41.5],
+        "physical": { "type": "coast", "name": "Narragansett Bay, Rhode Island Sound and Block Island Sound" },
+        "agreements": ["rhode-island-charter-1663", "submerged-lands-act-1953", "us-v-maine-1985"],
+        "established": "1663-07-08",
+        "summary": "The smallest state is called the Ocean State. Narragansett Bay cuts deep into it, and a 1985 ruling made Block Island Sound state water.",
+        "points": [
+          "The 1663 royal charter gave Rhode Island Narragansett Bay and its islands.",
+          "Counting the bay and islands, the tiny state has hundreds of miles of shoreline.",
+          "In United States v. Maine (1985), the Supreme Court held that Long Island Sound and Block Island Sound form a bay, so the waters inside belong to Rhode Island and New York.",
+          "The Block Island Wind Farm (2016), the first offshore wind farm in the United States, is in Rhode Island's state waters."
+        ],
+        "tags": ["original-colony", "royal-charter", "seaward-boundary", "supreme-court", "industry"],
+        "verify": "The shoreline figure (about 400 mi); the scope of the 1985 holding."
+      }
+    ]
+  },
+  {
+    "border_id": "CT-coast",
+    "states": ["CT"],
+    "segments": [
+      {
+        "segment_id": "CT-coast",
+        "anchor": [-72.7, 41.27],
+        "physical": { "type": "coast", "name": "Long Island Sound" },
+        "agreements": ["ct-ny-sound-agreement-1879", "submerged-lands-act-1953", "us-v-maine-1985"],
+        "established": "1881",
+        "summary": "Connecticut's whole coast faces Long Island Sound, never the open ocean. The state line with New York runs down the middle of the Sound.",
+        "points": [
+          "Connecticut and New York agreed on a line through the Sound in 1879, and Congress approved it in 1881.",
+          "Fishers Island, just off Connecticut's shore, belongs to New York.",
+          "The 1985 ruling that the Sound is inland water means both states own the whole sea floor between them.",
+          "Oyster beds, shipyards and the submarine works at Groton (Electric Boat) line the shore."
+        ],
+        "tags": ["water-access", "boundary-dispute", "seaward-boundary", "industry"],
+        "verify": "The 1879 agreement and 1881 approval; Fishers Island."
+      }
+    ]
+  },
+  {
+    "border_id": "NY-coast",
+    "states": ["NY"],
+    "segments": [
+      {
+        "segment_id": "NY-coast-atlantic",
+        "anchors": [[-73.2, 40.65], [-72.6, 40.98], [-74.1, 40.57]],
+        "physical": { "type": "coast", "name": "Atlantic Ocean, Long Island and New York Harbor" },
+        "agreements": ["nj-ny-compact-1834", "submerged-lands-act-1953", "us-v-maine-1985"],
+        "established": "1834",
+        "summary": "New York's ocean coast is mostly Long Island, plus the harbor it shares with New Jersey. Long Island Sound and Block Island Sound count as inland water, so New York's state waters reach farther out there.",
+        "points": [
+          "Long Island came to New York with the Duke of York's 1664 grant.",
+          "The 1834 compact with New Jersey split New York Harbor. New York kept Bedloe's (Liberty) Island and the original part of Ellis Island.",
+          "The 1985 Supreme Court ruling put Long Island and Block Island sounds inside the 'coastline', not outside it.",
+          "On the ocean side, state waters end 3 nautical miles off the south shore."
+        ],
+        "tags": ["water-access", "seaward-boundary", "supreme-court", "industry"],
+        "verify": ""
+      },
+      {
+        "segment_id": "NY-coast-erie",
+        "anchors": [[-79.3, 42.5], [-78.95, 42.72]],
+        "physical": { "type": "lake_shore", "name": "Lake Erie (Buffalo to Pennsylvania)" },
+        "agreements": ["treaty-of-paris-1783", "boundary-commission-1822", "erie-triangle-purchase-1792", "submerged-lands-act-1953"],
+        "established": "1822",
+        "summary": "New York's Lake Erie shore is short, because Pennsylvania bought the Erie Triangle. But Buffalo, at the lake's eastern end, became the gateway to the Great Lakes.",
+        "points": [
+          "The 1783 treaty ran the line with Britain through the middle of the lake, and the 1822 commission marked it.",
+          "The Erie Canal (1825) ended at Buffalo, connecting the Great Lakes to the Hudson and New York City.",
+          "Under the Submerged Lands Act, Great Lakes states own the lake bed out to the international line."
+        ],
+        "tags": ["lake-access", "treaty-with-britain", "industry", "water-access"],
+        "verify": "That the Submerged Lands Act extends Great Lakes ownership to the international boundary."
+      },
+      {
+        "segment_id": "NY-coast-ontario",
+        "anchors": [[-77.6, 43.3], [-76.2, 43.75]],
+        "physical": { "type": "lake_shore", "name": "Lake Ontario" },
+        "agreements": ["treaty-of-paris-1783", "boundary-commission-1822", "rush-bagot-1817", "submerged-lands-act-1953"],
+        "established": "1822",
+        "summary": "Lake Ontario was a naval battleground in the War of 1812. Afterward, the Rush–Bagot Agreement disarmed the Great Lakes, and the line through the lake was settled peacefully.",
+        "points": [
+          "Sackets Harbor, at the eastern end, was the main American naval base on the lake in 1812–15.",
+          "The 1817 Rush–Bagot Agreement limited both navies on the lakes to a few small ships.",
+          "The 1822 commission ran the line through the middle of the lake to the St. Lawrence.",
+          "Rochester and Oswego grew as lake ports."
+        ],
+        "tags": ["treaty-with-britain", "lake-access"],
+        "verify": "The terms of Rush–Bagot."
+      }
+    ]
+  },
+  {
+    "border_id": "NJ-coast",
+    "states": ["NJ"],
+    "segments": [
+      {
+        "segment_id": "NJ-coast",
+        "anchor": [-74.1, 39.7],
+        "physical": { "type": "coast", "name": "Atlantic Ocean (the Jersey Shore) and Delaware Bay" },
+        "agreements": ["new-jersey-v-delaware-1934", "new-jersey-v-delaware-2008", "submerged-lands-act-1953"],
+        "established": "1934-02-05",
+        "summary": "The Jersey Shore faces the Atlantic, and the Delaware Bay shore faces Delaware. Up the river, inside the Twelve-Mile Circle, Delaware owns the water right up to New Jersey's shore.",
+        "points": [
+          "Barrier islands line the ocean coast from Sandy Hook to Cape May.",
+          "In 1934 the Supreme Court split Delaware Bay down its main channel, but gave Delaware the river inside the Twelve-Mile Circle.",
+          "In 2008 Delaware used that ownership to block a gas terminal pier from New Jersey's shore, and the Court agreed.",
+          "On the ocean side, state waters end 3 nautical miles out."
+        ],
+        "tags": ["supreme-court", "boundary-dispute", "seaward-boundary", "industry"],
+        "verify": "The 1934 rule for the bay (thalweg?)."
+      }
+    ]
+  },
+  {
+    "border_id": "DE-coast",
+    "states": ["DE"],
+    "segments": [
+      {
+        "segment_id": "DE-coast",
+        "anchor": [-75.2, 38.8],
+        "physical": { "type": "coast", "name": "Delaware Bay and the Atlantic Ocean" },
+        "agreements": ["duke-of-york-deeds-1682", "new-jersey-v-delaware-1934", "submerged-lands-act-1953"],
+        "established": "1682-08-24",
+        "summary": "Delaware sits on the west shore of Delaware Bay and turns the corner at Cape Henlopen onto a short Atlantic coast.",
+        "points": [
+          "The Duke of York's 1682 deeds gave William Penn the 'Three Lower Counties', which became Delaware.",
+          "The deeds also gave the river inside the Twelve-Mile Circle, which is why Delaware owns it to New Jersey's low-water line.",
+          "Below the circle, the 1934 ruling split the bay with New Jersey.",
+          "The Delaware Breakwater at Cape Henlopen (begun in 1828) was one of the first such harbors in the Western Hemisphere."
+        ],
+        "tags": ["original-colony", "supreme-court", "seaward-boundary", "boundary-dispute"],
+        "verify": "The Delaware Breakwater's date and its 'first' claim."
+      }
+    ]
+  },
+  {
+    "border_id": "MD-coast",
+    "states": ["MD"],
+    "split_at": [],
+    "segments": [
+      {
+        "segment_id": "MD-coast-atlantic",
+        "anchors": [[-75.15, 38.25]],
+        "physical": { "type": "coast", "name": "Atlantic Ocean (Ocean City and Assateague)" },
+        "agreements": ["maryland-charter-1632", "scarborough-calvert-line-1668", "submerged-lands-act-1953"],
+        "established": "1632-06-20",
+        "summary": "Maryland has only a short Atlantic coast, between the Transpeninsular Line and the Virginia line, made up of barrier islands.",
+        "points": [
+          "The 1632 charter gave Maryland the Delmarva Peninsula south of the Delaware line, but the Scarborough–Calvert line kept its southern end for Virginia.",
+          "A 1933 hurricane cut the Ocean City Inlet, separating Ocean City from Assateague Island.",
+          "Assateague Island National Seashore (1965), shared with Virginia, is known for its wild ponies."
+        ],
+        "tags": ["original-colony", "royal-charter", "seaward-boundary", "geography"],
+        "verify": "The length of Maryland's ocean coast (about 31 mi)."
+      },
+      {
+        "segment_id": "MD-coast-chesapeake",
+        "anchors": [[-76.4, 38.9], [-76.05, 38.1], [-76.3, 39.3]],
+        "physical": { "type": "coast", "name": "Chesapeake Bay" },
+        "agreements": ["maryland-charter-1632", "mount-vernon-compact-1785", "black-jenkins-award-1877", "chesapeake-bay-agreement-1983"],
+        "established": "1877-01-16",
+        "summary": "Maryland wraps around the upper Chesapeake. The line with Virginia across the bay was set by arbitration in 1877, after two centuries of disputes over fishing and oysters.",
+        "points": [
+          "The 1632 charter gave Maryland the upper bay and the whole Potomac.",
+          "The 1785 Mount Vernon Compact let both states fish and sail on shared waters.",
+          "The 1877 Black–Jenkins Award drew the line across the bay and through Pocomoke Sound.",
+          "Watermen from the two states fought 'oyster wars' over the beds for decades. Maryland ran an armed oyster police force.",
+          "Since 1983 the bay states have worked together to clean up the bay under the Chesapeake Bay Agreement."
+        ],
+        "tags": ["original-colony", "water-access", "boundary-dispute", "industry"],
+        "verify": "The dates of the oyster wars (1880s–1950s)."
+      }
+    ]
+  },
+  {
+    "border_id": "VA-coast",
+    "states": ["VA"],
+    "split_at": [[-75.95499, 37.11976], [-75.99627, 36.92206]],
+    "segments": [
+      {
+        "segment_id": "VA-coast-atlantic",
+        "anchors": [[-75.55, 37.75], [-75.95, 36.75]],
+        "physical": { "type": "coast", "name": "Atlantic Ocean (Eastern Shore and Virginia Beach)" },
+        "agreements": ["virginia-charter-1606", "scarborough-calvert-line-1668", "submerged-lands-act-1953"],
+        "established": "1606-04-10",
+        "summary": "Virginia's Atlantic coast is in two pieces, on either side of the mouth of the Chesapeake. The English colonists first landed at Cape Henry in 1607.",
+        "points": [
+          "The 1606 charter granted the Virginia Company land along the Atlantic coast.",
+          "The Jamestown colonists landed at Cape Henry in April 1607, before sailing up the James.",
+          "Cape Charles and Cape Henry mark the bay's mouth. The water inside the line between them is inland water.",
+          "The Eastern Shore's barrier islands, such as Chincoteague, are mostly undeveloped."
+        ],
+        "tags": ["original-colony", "royal-charter", "seaward-boundary"],
+        "verify": ""
+      },
+      {
+        "segment_id": "VA-coast-chesapeake",
+        "anchors": [[-75.97, 37.45], [-76.35, 37.6], [-76.3, 36.98]],
+        "physical": { "type": "coast", "name": "Chesapeake Bay and its tidal rivers" },
+        "agreements": ["virginia-charter-1606", "black-jenkins-award-1877", "virginia-v-maryland-2003", "chesapeake-bay-agreement-1983"],
+        "established": "1877-01-16",
+        "summary": "The bay's western shore is cut by the James, York, Rappahannock and Potomac rivers. At the mouth is Hampton Roads, one of the world's great natural harbors.",
+        "points": [
+          "Jamestown (1607), on the James, was the first permanent English settlement in America.",
+          "The first battle between ironclad warships, the Monitor and the Merrimack (CSS Virginia), was fought in Hampton Roads in March 1862.",
+          "Norfolk is home to the largest naval base in the world.",
+          "The 1877 award set the line across the bay. Virginia v. Maryland (2003) let Virginia draw water from the Potomac, even though Maryland owns the river."
+        ],
+        "tags": ["original-colony", "civil-war", "water-access", "industry"],
+        "verify": "The 'largest naval base' claim."
+      }
+    ]
+  },
+  {
+    "border_id": "NC-coast",
+    "states": ["NC"],
+    "segments": [
+      {
+        "segment_id": "NC-coast",
+        "anchor": [-75.6, 35.4],
+        "physical": { "type": "coast", "name": "Atlantic Ocean, Outer Banks and Pamlico Sound" },
+        "agreements": ["carolina-charter-1665", "submerged-lands-act-1953", "us-v-maine-1975"],
+        "established": "1665-06-30",
+        "summary": "A chain of barrier islands, the Outer Banks, encloses huge sounds behind it, so much of North Carolina's water is inland, not ocean.",
+        "points": [
+          "Roanoke Island, in the sounds, was the site of the 'Lost Colony' (1585–90).",
+          "Albemarle and Pamlico sounds lie behind the islands, and they're state waters.",
+          "The shoals off Cape Hatteras have sunk so many ships that they're called the 'Graveyard of the Atlantic'.",
+          "The Wright brothers made the first powered flight at Kill Devil Hills, near Kitty Hawk, in 1903."
+        ],
+        "tags": ["original-colony", "royal-charter", "geography", "seaward-boundary"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "SC-coast",
+    "states": ["SC"],
+    "segments": [
+      {
+        "segment_id": "SC-coast",
+        "anchor": [-79.9, 32.7],
+        "physical": { "type": "coast", "name": "Atlantic Ocean, Charleston and the Sea Islands" },
+        "agreements": ["carolina-charter-1665", "georgia-v-south-carolina-1990", "submerged-lands-act-1953"],
+        "established": "1665-06-30",
+        "summary": "South Carolina's coast runs from the Grand Strand down to the Sea Islands. Charleston was the colony's port and the place where the Civil War began.",
+        "points": [
+          "Charleston was the busiest port for the slave trade in North America.",
+          "Rice and Sea Island cotton were grown on the coastal plantations, and the Gullah Geechee culture grew up on the Sea Islands.",
+          "The first shots of the Civil War were fired at Fort Sumter, in Charleston Harbor, in April 1861.",
+          "Georgia v. South Carolina (1990) set the line between the states out to sea from the mouth of the Savannah."
+        ],
+        "tags": ["original-colony", "slavery", "civil-war", "seaward-boundary", "supreme-court"],
+        "verify": "The 'busiest port for the slave trade' claim."
+      }
+    ]
+  },
+  {
+    "border_id": "GA-coast",
+    "states": ["GA"],
+    "segments": [
+      {
+        "segment_id": "GA-coast",
+        "anchor": [-81.3, 31.4],
+        "physical": { "type": "coast", "name": "Atlantic Ocean and the Golden Isles" },
+        "agreements": ["georgia-charter-1732", "georgia-v-south-carolina-1990", "submerged-lands-act-1953"],
+        "established": "1732-06-20",
+        "summary": "Georgia's short coast, about 100 miles, is lined with barrier islands and salt marsh. It lies between the Savannah and the St. Marys rivers.",
+        "points": [
+          "Oglethorpe founded Savannah in 1733 on the river near the sea.",
+          "In January 1865, Sherman's Field Order No. 15 set aside the Sea Islands and coastal land for freed people ('forty acres'). The order was later reversed.",
+          "Cumberland Island and the other barrier islands are mostly protected.",
+          "The line with South Carolina out to sea was set in 1990."
+        ],
+        "tags": ["original-colony", "royal-charter", "slavery", "civil-war", "seaward-boundary"],
+        "verify": "The length of the coast; the scope of Field Order No. 15."
+      }
+    ]
+  },
+  {
+    "border_id": "FL-coast",
+    "states": ["FL"],
+    "split_at": [[-81.07974, 25.11878]],
+    "segments": [
+      {
+        "segment_id": "FL-coast-atlantic",
+        "anchors": [[-80.5, 28.2], [-80.1, 26.5], [-81.0, 24.72], [-81.5, 24.63], [-81.95, 24.54]],
+        "physical": { "type": "coast", "name": "Atlantic Ocean and the Florida Keys" },
+        "agreements": ["adams-onis-1819", "submerged-lands-act-1953", "us-v-maine-1975"],
+        "established": "1819-02-22",
+        "summary": "On the Atlantic side, Florida's state waters end at 3 nautical miles, the same as the other Atlantic states. That's only a third of what Florida has in the Gulf.",
+        "points": [
+          "St. Augustine (1565) is the oldest continuously inhabited European settlement in the United States.",
+          "Spain gave Florida to the United States in the Adams–Onís Treaty.",
+          "Florida was part of the Atlantic states' 1975 case and is limited to 3 miles on this side.",
+          "The Keys, curving southwest to Key West, sit between the Atlantic and the Gulf, along the only living coral barrier reef in the continental US."
+        ],
+        "tags": ["treaty-with-spain", "seaward-boundary", "supreme-court"],
+        "verify": "That Florida was a party to US v. Maine (1975); how the Keys are treated in the Atlantic/Gulf split."
+      },
+      {
+        "segment_id": "FL-coast-gulf",
+        "anchors": [[-82.7, 27.6], [-84.3, 30.0], [-86.5, 30.38], [-82.15, 26.55], [-84.62, 29.8]],
+        "physical": { "type": "coast", "name": "Gulf of Mexico" },
+        "agreements": ["adams-onis-1819", "florida-readmission-1868", "submerged-lands-act-1953", "us-v-louisiana-1960"],
+        "established": "1868-06-25",
+        "summary": "In the Gulf, Florida's waters reach three marine leagues (about 9 nautical miles), because Congress approved a Reconstruction-era constitution that claimed them.",
+        "points": [
+          "Florida's 1868 constitution described the state's Gulf boundary as 3 leagues from shore, and Congress approved it when it readmitted Florida.",
+          "The Submerged Lands Act honored claims like this that existed when a state joined the Union or was readmitted.",
+          "In United States v. Louisiana (1960), the Court upheld 3 leagues for Texas and Gulf Florida, and 3 miles for the states between them.",
+          "The Deepwater Horizon spill (2010) fouled panhandle beaches. Drilling has long been restricted off Florida's Gulf coast."
+        ],
+        "tags": ["seaward-boundary", "supreme-court", "offshore-oil", "civil-war"],
+        "verify": "The wording of the 1868 constitution; that Florida's 1960 case was decided with Louisiana's."
+      }
+    ]
+  },
+  {
+    "border_id": "AL-coast",
+    "states": ["AL"],
+    "segments": [
+      {
+        "segment_id": "AL-coast",
+        "anchor": [-88.0, 30.3],
+        "physical": { "type": "coast", "name": "Gulf of Mexico and Mobile Bay" },
+        "agreements": ["west-florida-annexation-1812", "mississippi-enabling-act-1817", "submerged-lands-act-1953", "us-v-louisiana-1960"],
+        "established": "1817-03-01",
+        "summary": "Alabama's narrow window on the Gulf exists because Congress split the Mississippi Territory north to south. Mobile Bay is at its heart.",
+        "points": [
+          "The north–south split in 1817 gave both Alabama and Mississippi a short Gulf coast.",
+          "At the Battle of Mobile Bay (1864), Admiral Farragut is said to have shouted 'Damn the torpedoes!'",
+          "Alabama claimed 3 leagues of Gulf waters, but in 1960 the Court held it to 3 miles.",
+          "Dauphin Island guards the mouth of the bay."
+        ],
+        "tags": ["seaward-boundary", "civil-war", "supreme-court", "water-access"],
+        "verify": "Whether Alabama's Gulf coast is about 50–60 mi."
+      }
+    ]
+  },
+  {
+    "border_id": "MS-coast",
+    "states": ["MS"],
+    "segments": [
+      {
+        "segment_id": "MS-coast",
+        "anchor": [-89.0, 30.4],
+        "physical": { "type": "coast", "name": "Mississippi Sound and the Gulf barrier islands" },
+        "agreements": ["mississippi-enabling-act-1817", "submerged-lands-act-1953", "us-v-louisiana-1960", "us-v-louisiana-1985"],
+        "established": "1985-02-26",
+        "summary": "Mississippi's state waters reach past a chain of barrier islands, because the Supreme Court ruled in 1985 that the Mississippi Sound behind them is historic inland water.",
+        "points": [
+          "Ship, Horn, Petit Bois and Cat islands enclose the Mississippi Sound.",
+          "In 1985 the Court ruled the Sound inland water, so Mississippi's 3-mile limit starts at the islands, not at the mainland shore.",
+          "Biloxi and Gulfport grew as resort and fishing towns. In the 1990s, casinos came to the waterfront.",
+          "Hurricane Katrina (2005) devastated the Mississippi coast."
+        ],
+        "tags": ["seaward-boundary", "supreme-court", "geography"],
+        "verify": "The 1985 holding (United States v. Louisiana, the Mississippi Sound case)."
+      }
+    ]
+  },
+  {
+    "border_id": "LA-coast",
+    "states": ["LA"],
+    "segments": [
+      {
+        "segment_id": "LA-coast",
+        "anchor": [-90.5, 29.1],
+        "physical": { "type": "coast", "name": "Gulf of Mexico and the Mississippi River Delta" },
+        "agreements": ["louisiana-statehood-1812", "submerged-lands-act-1953", "us-v-louisiana-1960", "texas-v-louisiana-1973"],
+        "established": "1960-05-31",
+        "summary": "In the marshy Mississippi Delta, it's hard even to say where the land ends. Louisiana's seaward boundary was argued over for decades because of offshore oil.",
+        "points": [
+          "The river has built the delta out into the Gulf over thousands of years, so the shoreline is marsh, bays and shifting islands.",
+          "Offshore drilling began here in the 1940s. The first well out of sight of land was drilled off Louisiana in 1947.",
+          "Louisiana claimed 3 leagues, but in 1960 the Court held it to 3 miles. Later decrees fixed the line along the delta.",
+          "Today Louisiana loses coastal land quickly, to sinking ground, rising seas and canals cut through the marsh."
+        ],
+        "tags": ["seaward-boundary", "offshore-oil", "supreme-court", "geography", "industry"],
+        "verify": "The 1947 well (Kerr-McGee, Ship Shoal Block 32); whether the seaward line is now fixed despite land loss."
+      }
+    ]
+  },
+  {
+    "border_id": "TX-coast",
+    "states": ["TX"],
+    "segments": [
+      {
+        "segment_id": "TX-coast",
+        "anchor": [-97.2, 27.5],
+        "physical": { "type": "coast", "name": "Gulf of Mexico" },
+        "agreements": ["texas-annexation-1845", "us-v-texas-1950", "submerged-lands-act-1953", "us-v-louisiana-1960"],
+        "established": "1845-12-29",
+        "summary": "Texas's waters reach three marine leagues into the Gulf, a claim inherited from the Republic of Texas. The fight to keep that claim, and the oil under it, became a national political issue.",
+        "points": [
+          "The Republic of Texas claimed 3 leagues of the Gulf in 1836, and Texas kept its public lands when it joined the Union.",
+          "In 1950 the Supreme Court said the seabed belonged to the federal government. The 'tidelands' became an issue in the 1952 presidential election.",
+          "Eisenhower signed the Submerged Lands Act, and in 1960 the Court confirmed Texas's 3 leagues (about 10.4 statute miles).",
+          "Royalties from oil leases in these waters fund Texas schools.",
+          "Padre Island is the longest barrier island in the world."
+        ],
+        "tags": ["seaward-boundary", "offshore-oil", "supreme-court", "industry"],
+        "verify": "The Republic's 1836 claim; that royalties go to the Permanent School Fund; Padre Island's 'longest' claim."
+      }
+    ]
+  },
+  {
+    "border_id": "CA-coast",
+    "states": ["CA"],
+    "segments": [
+      {
+        "segment_id": "CA-coast",
+        "anchor": [-120.6, 35.0],
+        "physical": { "type": "coast", "name": "Pacific Ocean" },
+        "agreements": ["california-statehood-1850", "us-v-california-1947", "submerged-lands-act-1953", "us-v-california-1965"],
+        "established": "1850-09-09",
+        "summary": "California's 1849 constitution claimed the sea 3 miles out. In 1947 the Supreme Court said the federal government owned the seabed, starting the 'tidelands' fight over offshore oil.",
+        "points": [
+          "California's boundary included 'three English miles' of sea and the islands along the coast.",
+          "Oil wells were drilled from piers at Summerland in the 1890s, the first offshore wells in the country.",
+          "United States v. California (1947) held that the federal government owned the seabed. The Submerged Lands Act (1953) gave the 3 miles back to the states.",
+          "A 1965 ruling settled which bays count as inland water. The 1969 Santa Barbara oil spill, in federal waters, helped start the modern environmental movement."
+        ],
+        "tags": ["seaward-boundary", "offshore-oil", "supreme-court"],
+        "verify": "The wording of the 1849 constitution; the Summerland date; the bays covered in 1965."
+      }
+    ]
+  },
+  {
+    "border_id": "OR-coast",
+    "states": ["OR"],
+    "segments": [
+      {
+        "segment_id": "OR-coast",
+        "anchor": [-124.0, 44.5],
+        "physical": { "type": "coast", "name": "Pacific Ocean" },
+        "agreements": ["oregon-statehood-1859", "submerged-lands-act-1953", "oregon-beach-bill-1967"],
+        "established": "1859-02-14",
+        "summary": "Oregon's coast is rugged and mostly undeveloped, and its beaches are public. A 1967 state law guaranteed access to the dry sand.",
+        "points": [
+          "Oregon's 1859 admission act described a boundary that included waters off the coast.",
+          "The Columbia River bar at the state's northwest corner is one of the most dangerous river mouths in the world.",
+          "The 1967 'Beach Bill', championed by Governor Tom McCall, made the dry sand beaches public.",
+          "Oregon plans uses of its 3 nautical miles of state waters through a Territorial Sea Plan."
+        ],
+        "tags": ["seaward-boundary", "water-access", "geography"],
+        "verify": "The 1859 act's offshore wording (one marine league?); the Beach Bill's date and McCall's role."
+      }
+    ]
+  },
+  {
+    "border_id": "WA-coast",
+    "states": ["WA"],
+    "split_at": [[-124.73198, 48.38114]],
+    "segments": [
+      {
+        "segment_id": "WA-coast-pacific",
+        "anchors": [[-124.1, 46.9], [-124.6, 47.9], [-123.95, 46.4]],
+        "physical": { "type": "coast", "name": "Pacific Ocean (Columbia River to Cape Flattery)" },
+        "agreements": ["oregon-treaty-1846", "washington-territory-1853", "submerged-lands-act-1953"],
+        "established": "1846-06-15",
+        "summary": "Washington's outer coast runs from the Columbia River to Cape Flattery. Much of it is tribal land or national park.",
+        "points": [
+          "Robert Gray sailed into the Columbia in 1792, the basis of the American claim to the region.",
+          "Lewis and Clark reached the Pacific at the river's mouth in November 1805.",
+          "The Makah, Quinault and other nations kept fishing and whaling rights under their 1850s treaties.",
+          "A strip of Olympic National Park runs along the coast."
+        ],
+        "tags": ["treaty-with-britain", "seaward-boundary", "geography"],
+        "verify": "The Makah treaty (Treaty of Neah Bay, 1855) and its whaling rights."
+      },
+      {
+        "segment_id": "WA-coast-salish-sea",
+        "anchors": [[-122.45, 47.6], [-123.3, 48.1], [-122.9, 48.55], [-122.65, 48.3]],
+        "physical": { "type": "coast", "name": "Strait of Juan de Fuca, Puget Sound and the San Juan Islands" },
+        "agreements": ["oregon-treaty-1846", "san-juan-arbitration-1872", "submerged-lands-act-1953"],
+        "established": "1872-10-21",
+        "summary": "The 1846 treaty ran the line through 'the middle of the channel' between Vancouver Island and the mainland, but there were two channels. The dispute over the San Juan Islands nearly started a war over a pig.",
+        "points": [
+          "The treaty followed the 49th parallel to the sea, then the channel south of Vancouver Island, without saying which one.",
+          "In 1859 an American settler shot a British-owned pig on San Juan Island, and both countries sent troops (the 'Pig War').",
+          "Kaiser Wilhelm I arbitrated in 1872 and chose Haro Strait, giving the islands to the United States.",
+          "Puget Sound became home to Seattle, the navy at Bremerton, and Boeing."
+        ],
+        "tags": ["treaty-with-britain", "boundary-dispute", "water-access", "industry"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "AK-coast",
+    "states": ["AK"],
+    "split_at": [[-163.05058, 54.96905]],
+    "segments": [
+      {
+        "segment_id": "AK-coast-pacific",
+        "anchors": [[-150.0, 59.6], [-135.0, 57.5], [-152.5, 57.5], [-175.0, 51.9], [178.0, 51.8], [-133.0, 55.5], [-146.5, 60.7], [-165.0, 54.3], [-166.5, 53.85], [-160.0, 55.2]],
+        "physical": { "type": "coast", "name": "Gulf of Alaska, the Inside Passage and the Aleutian Islands" },
+        "agreements": ["alaska-purchase-1867", "alaska-statehood-1958", "submerged-lands-act-1953", "alaska-v-us-2005"],
+        "established": "1959-01-03",
+        "summary": "Alaska has more coastline than all the other states combined. Its Pacific side runs from the Inside Passage along the Gulf of Alaska and out the Aleutians almost to Asia.",
+        "points": [
+          "The Russian-American Company governed from Sitka until the 1867 sale.",
+          "The Statehood Act gave Alaska the 3-mile seabed like other states. In Alaska v. United States (2005), the Court held that Glacier Bay's waters stayed federal.",
+          "Japan occupied the Aleutian islands of Attu and Kiska in 1942–43, the only US soil occupied in World War II.",
+          "The Exxon Valdez spilled oil into Prince William Sound in 1989."
+        ],
+        "tags": ["seaward-boundary", "supreme-court", "offshore-oil", "geography"],
+        "verify": "The 'more coastline than all other states combined' claim; the 2005 holding on Glacier Bay."
+      },
+      {
+        "segment_id": "AK-coast-bering",
+        "anchors": [[-166.0, 60.2], [-170.0, 63.3], [-170.3, 57.15], [-160.5, 58.6], [-164.5, 63.0], [-166.5, 65.3]],
+        "physical": { "type": "coast", "name": "Bering Sea and Bristol Bay" },
+        "agreements": ["alaska-purchase-1867", "us-ussr-maritime-boundary-1990", "alaska-statehood-1958", "submerged-lands-act-1953"],
+        "established": "1867-03-30",
+        "summary": "The 1867 treaty drew the line with Russia through the Bering Strait, between the two Diomede Islands, only about 2.5 miles apart. In 1990 the two countries agreed on the line across the Bering Sea, but Russia has never ratified it.",
+        "points": [
+          "Big Diomede is Russian and Little Diomede is American. The International Date Line runs between them.",
+          "The 1990 US–Soviet agreement drew the sea line. The US Senate approved it, Russia's parliament never did, and both sides apply it anyway.",
+          "Bristol Bay has the world's largest sockeye salmon run.",
+          "In 1899–1900, gold was found in the beach sand at Nome."
+        ],
+        "tags": ["seaward-boundary", "boundary-dispute", "gold-rush", "industry"],
+        "verify": "The distance between the Diomedes; the 1990 agreement's status."
+      },
+      {
+        "segment_id": "AK-coast-arctic",
+        "anchors": [[-156.8, 71.25], [-148.5, 70.3], [-163.5, 69.0], [-162.5, 66.8]],
+        "physical": { "type": "coast", "name": "Arctic Ocean (Chukchi and Beaufort seas)" },
+        "agreements": ["alaska-purchase-1867", "anglo-russian-convention-1825", "alaska-statehood-1958", "us-v-alaska-1997"],
+        "established": "1867-03-30",
+        "summary": "Alaska's Arctic coast includes the northernmost point in the United States and the Prudhoe Bay oil field. The offshore line with Canada is still disputed.",
+        "points": [
+          "Utqiaġvik (Barrow), near Point Barrow, is the northernmost town in the United States.",
+          "Oil was discovered at Prudhoe Bay, on state land, in 1968, and the pipeline opened in 1977.",
+          "In United States v. Alaska (1997), the Supreme Court settled which offshore lands were state and which federal, including in the National Petroleum Reserve and the Arctic Refuge.",
+          "In the Beaufort Sea, Canada says the boundary follows the 141st meridian out to sea. The United States says it should run perpendicular to the coast."
+        ],
+        "tags": ["offshore-oil", "boundary-dispute", "supreme-court", "seaward-boundary"],
+        "verify": "The scope of US v. Alaska (1997); each side's position in the Beaufort Sea dispute."
+      }
+    ]
+  },
+  {
+    "border_id": "HI-coast",
+    "states": ["HI"],
+    "segments": [
+      {
+        "segment_id": "HI-coast",
+        "anchor": [-157.8, 21.3],
+        "physical": { "type": "coast", "name": "Pacific Ocean (the Hawaiian Islands)" },
+        "agreements": ["newlands-resolution-1898", "hawaii-admission-act-1959", "submerged-lands-act-1953"],
+        "established": "1959-08-21",
+        "summary": "Hawaii is the only state made up entirely of islands, and its only borders are its coastlines. The Admission Act defined the state as the islands of the former Territory, minus a few remote ones.",
+        "points": [
+          "American businessmen overthrew the Kingdom of Hawaii in 1893, and the United States annexed the islands by joint resolution in 1898.",
+          "The 1959 Admission Act left Midway, Palmyra and Johnston Atoll out of the state.",
+          "Each island has its own 3-mile limit. The deep channels between the islands are not state water.",
+          "The Northwestern Hawaiian Islands are protected as Papahānaumokuākea, one of the largest marine protected areas in the world."
+        ],
+        "tags": ["seaward-boundary", "geography", "boundary-dispute"],
+        "verify": "Which islands were excluded in 1959; whether the inter-island channels are federal (archipelagic waters)."
+      }
+    ]
+  },
+  {
+    "border_id": "MN-coast",
+    "states": ["MN"],
+    "segments": [
+      {
+        "segment_id": "MN-coast",
+        "anchor": [-91.5, 47.1],
+        "physical": { "type": "lake_shore", "name": "Lake Superior (the North Shore)" },
+        "agreements": ["treaty-of-paris-1783", "webster-ashburton-1842", "minnesota-enabling-act-1857", "submerged-lands-act-1953"],
+        "established": "1858-05-11",
+        "summary": "Minnesota's Lake Superior shore runs from Duluth to the Pigeon River. It made the state a shipping point for iron ore from the Mesabi Range.",
+        "points": [
+          "The 1783 treaty ran the line with Britain through Lake Superior, and the 1842 treaty settled it to the Pigeon River.",
+          "Minnesota's lake bed reaches out to the Wisconsin, Michigan and Canadian lines in the lake.",
+          "Ore docks at Duluth, Two Harbors and Silver Bay loaded iron and taconite onto lake freighters.",
+          "Reserve Mining dumped taconite waste into the lake at Silver Bay until a court order ended it around 1980."
+        ],
+        "tags": ["lake-access", "treaty-with-britain", "industry"],
+        "verify": "The Reserve Mining dates."
+      }
+    ]
+  },
+  {
+    "border_id": "WI-coast",
+    "states": ["WI"],
+    "segments": [
+      {
+        "segment_id": "WI-coast-superior",
+        "anchors": [[-91.2, 46.85], [-90.7, 46.85]],
+        "physical": { "type": "lake_shore", "name": "Lake Superior (the Apostle Islands)" },
+        "agreements": ["wisconsin-statehood-1848", "wisconsin-v-michigan-1926", "submerged-lands-act-1953"],
+        "established": "1848-05-29",
+        "summary": "Wisconsin's short Lake Superior shore runs from Superior to the Montreal River, past the Apostle Islands.",
+        "points": [
+          "Madeline Island, at La Pointe, was an Ojibwe center and a fur-trade post.",
+          "The Apostle Islands became a National Lakeshore in 1970.",
+          "The lake line with Michigan was part of the 1920s–30s Supreme Court cases."
+        ],
+        "tags": ["lake-access", "geography"],
+        "verify": ""
+      },
+      {
+        "segment_id": "WI-coast-michigan",
+        "anchors": [[-87.8, 43.5], [-87.1, 45.1], [-87.9, 44.6], [-86.9, 45.38]],
+        "physical": { "type": "lake_shore", "name": "Lake Michigan and Green Bay" },
+        "agreements": ["wisconsin-territory-1836", "wisconsin-v-michigan-1926", "wisconsin-v-illinois-1929", "submerged-lands-act-1953"],
+        "established": "1836-04-20",
+        "summary": "Wisconsin's Lake Michigan shore includes Green Bay and the Door Peninsula. The line through the islands at the mouth of the bay went to the Supreme Court.",
+        "points": [
+          "Wisconsin and Michigan argued over the Green Bay islands. The Court settled the line in the 1926 and 1936 cases.",
+          "Milwaukee, Sheboygan and Green Bay grew as lake ports.",
+          "Wisconsin sued Illinois over Chicago's diversion of lake water, and the Court limited the diversion."
+        ],
+        "tags": ["lake-access", "supreme-court", "boundary-dispute", "water-access"],
+        "verify": "Which islands each case covered."
+      }
+    ]
+  },
+  {
+    "border_id": "MI-coast",
+    "states": ["MI"],
+    "split_at": [[-84.71602, 45.76619], [-84.7013, 45.85308]],
+    "segments": [
+      {
+        "segment_id": "MI-coast-superior",
+        "anchors": [[-87.5, 46.45], [-88.9, 47.95], [-85.5, 46.68], [-89.6, 46.82]],
+        "physical": { "type": "lake_shore", "name": "Lake Superior" },
+        "agreements": ["toledo-war-1836", "treaty-of-paris-1783", "webster-ashburton-1842", "submerged-lands-act-1953"],
+        "established": "1836-06-15",
+        "summary": "Michigan got its Lake Superior shore in 1836 as compensation for losing Toledo. The Upper Peninsula's copper and iron soon made it the better deal.",
+        "points": [
+          "Congress gave Michigan the western Upper Peninsula in exchange for the Toledo Strip.",
+          "Copper on the Keweenaw Peninsula and iron in the Marquette and Gogebic ranges made the region rich.",
+          "Isle Royale, closer to Ontario and Minnesota, belongs to Michigan.",
+          "The Edmund Fitzgerald sank in a November 1975 storm near Whitefish Point."
+        ],
+        "tags": ["lake-access", "industry", "treaty-with-britain", "boundary-dispute"],
+        "verify": "Whether the Fitzgerald sank in Canadian waters."
+      },
+      {
+        "segment_id": "MI-coast-michigan",
+        "anchors": [[-86.3, 43.5], [-86.6, 45.7], [-87.3, 45.4], [-85.55, 45.65], [-86.05, 45.1], [-85.4, 45.0]],
+        "physical": { "type": "lake_shore", "name": "Lake Michigan" },
+        "agreements": ["northwest-ordinance-1787", "toledo-war-1836", "wisconsin-v-michigan-1926", "submerged-lands-act-1953"],
+        "established": "1836-06-15",
+        "summary": "Lake Michigan is the only Great Lake entirely in the United States. Its bed is divided among four states, and Michigan has the longest shore.",
+        "points": [
+          "The lake bed is split among Michigan, Wisconsin, Illinois and Indiana by lines drawn across the water.",
+          "Michigan's lake line with Wisconsin was set by the Supreme Court in the 1920s–30s.",
+          "James Strang crowned himself king of a Mormon colony on Beaver Island (1850–56).",
+          "The western shore's sand dunes include Sleeping Bear Dunes."
+        ],
+        "tags": ["lake-access", "mormon", "boundary-dispute", "supreme-court"],
+        "verify": "The dates of Strang's kingdom."
+      },
+      {
+        "segment_id": "MI-coast-huron",
+        "anchors": [[-83.4, 44.5], [-84.4, 45.55], [-84.3, 45.98], [-83.9, 46.0], [-84.45, 45.76], [-82.55, 43.4]],
+        "physical": { "type": "lake_shore", "name": "Lake Huron and the Straits of Mackinac" },
+        "agreements": ["treaty-of-paris-1783", "boundary-commission-1822", "toledo-war-1836", "submerged-lands-act-1953"],
+        "established": "1822",
+        "summary": "Lake Huron's western shore runs from the Straits of Mackinac down to Port Huron. Fort Mackinac, at the straits, controlled the upper lakes.",
+        "points": [
+          "The British captured Fort Mackinac in July 1812, early in the war.",
+          "The 1822 commission ran the line with Canada through the lake.",
+          "Saginaw Bay was a center of the 1800s lumber boom.",
+          "The Mackinac Bridge (1957) finally joined the two peninsulas."
+        ],
+        "tags": ["treaty-with-britain", "lake-access", "industry"],
+        "verify": ""
+      },
+      {
+        "segment_id": "MI-coast-erie",
+        "anchors": [[-83.35, 41.9], [-82.75, 42.6]],
+        "physical": { "type": "lake_shore", "name": "Lake St. Clair and Lake Erie" },
+        "agreements": ["toledo-war-1836", "michigan-v-ohio-1973", "boundary-commission-1822", "submerged-lands-act-1953"],
+        "established": "1973-03-21",
+        "summary": "Michigan's short Lake Erie shore ends at the line it lost to Ohio. In 1973 the Supreme Court extended that line out into the lake.",
+        "points": [
+          "The Toledo War was fought over the mouth of the Maumee River, on Lake Erie.",
+          "Michigan v. Ohio (1973) drew the state line through the lake to the Canadian border.",
+          "Lake St. Clair, between the Detroit and St. Clair rivers, borders Detroit's suburbs."
+        ],
+        "tags": ["boundary-dispute", "supreme-court", "lake-access"],
+        "verify": "The 1973 holding."
+      }
+    ]
+  },
+  {
+    "border_id": "IL-coast",
+    "states": ["IL"],
+    "segments": [
+      {
+        "segment_id": "IL-coast",
+        "anchor": [-87.6, 41.9],
+        "physical": { "type": "lake_shore", "name": "Lake Michigan (the Chicago lakefront)" },
+        "agreements": ["illinois-enabling-act-1818", "illinois-central-v-illinois-1892", "wisconsin-v-illinois-1929", "submerged-lands-act-1953"],
+        "established": "1818-04-18",
+        "summary": "Illinois has a Lake Michigan shore only because its northern border was moved in 1818. Lawsuits over that shore produced two landmark legal doctrines.",
+        "points": [
+          "Nathaniel Pope's amendment moved the line north to 42°30′, which gave Illinois Chicago and its lakefront.",
+          "In Illinois Central Railroad v. Illinois (1892), the Court held that the state couldn't give the lake bed to a railroad. This is the 'public trust' doctrine.",
+          "Chicago reversed its river in 1900 to send sewage away from the lake. The other lake states sued, and the Court limited how much water Chicago could take.",
+          "Much of the lakefront is public parkland."
+        ],
+        "tags": ["lake-access", "supreme-court", "railroad", "water-access"],
+        "verify": "The 1892 holding; the dates of the diversion decrees."
+      }
+    ]
+  },
+  {
+    "border_id": "IN-coast",
+    "states": ["IN"],
+    "segments": [
+      {
+        "segment_id": "IN-coast",
+        "anchor": [-87.1, 41.65],
+        "physical": { "type": "lake_shore", "name": "Lake Michigan (the Indiana Dunes)" },
+        "agreements": ["indiana-enabling-act-1816", "submerged-lands-act-1953"],
+        "established": "1816-04-19",
+        "summary": "Indiana's short Lake Michigan shore exists because Congress moved its northern line 10 miles north. It's both steel country and dune country.",
+        "points": [
+          "The 1816 enabling act gave Indiana its lake shore.",
+          "US Steel founded Gary in 1906 and built a huge steel mill on the shore.",
+          "Henry Cowles's studies of the dunes around 1900 helped found the science of ecology.",
+          "Indiana Dunes became a National Lakeshore in 1966 and a national park in 2019."
+        ],
+        "tags": ["lake-access", "industry", "congressional-equality"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "OH-coast",
+    "states": ["OH"],
+    "segments": [
+      {
+        "segment_id": "OH-coast",
+        "anchor": [-82.0, 41.5],
+        "physical": { "type": "lake_shore", "name": "Lake Erie" },
+        "agreements": ["ohio-enabling-act-1802", "toledo-war-1836", "michigan-v-ohio-1973", "boundary-commission-1822", "submerged-lands-act-1953"],
+        "established": "1836-06-15",
+        "summary": "Ohio's Lake Erie shore, especially the Maumee harbor at Toledo, was what the Toledo War was fought over.",
+        "points": [
+          "Ohio wanted the mouth of the Maumee for a canal port. Congress gave it to Ohio in 1836.",
+          "Oliver Hazard Perry won the Battle of Lake Erie near Put-in-Bay in September 1813.",
+          "The Cuyahoga River fire in Cleveland (1969) helped lead to the Clean Water Act.",
+          "In 1973 the Supreme Court drew the line through the lake between Ohio and Michigan."
+        ],
+        "tags": ["lake-access", "industry", "boundary-dispute", "treaty-with-britain"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "PA-coast",
+    "states": ["PA"],
+    "segments": [
+      {
+        "segment_id": "PA-coast",
+        "anchor": [-80.1, 42.1],
+        "physical": { "type": "lake_shore", "name": "Lake Erie (the Erie Triangle)" },
+        "agreements": ["erie-triangle-purchase-1792", "boundary-commission-1822", "submerged-lands-act-1953"],
+        "established": "1792-03-03",
+        "summary": "Pennsylvania bought the Erie Triangle from the federal government in 1792 to get a port on the Great Lakes. Its shore is about 50 miles long.",
+        "points": [
+          "Without the triangle, Pennsylvania would have had no lake shore at all.",
+          "Perry's fleet for the Battle of Lake Erie was built at Erie, sheltered by Presque Isle.",
+          "Pennsylvania's lake waters reach the Canadian line in the middle of the lake."
+        ],
+        "tags": ["lake-access", "water-access", "treaty-with-britain"],
+        "verify": "The length of the shore."
+      }
+    ]
+  }
+]

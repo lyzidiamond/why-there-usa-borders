@@ -1,0 +1,702 @@
+[
+  {
+    "border_id": "OR-WA",
+    "states": ["OR", "WA"],
+    "split_at": [[-118.9874, 45.9998]],
+    "segments": [
+      {
+        "segment_id": "OR-WA-columbia",
+        "anchor": [-121.5, 45.7],
+        "physical": { "type": "river", "name": "Columbia River" },
+        "agreements": ["oregon-treaty-1846", "washington-territory-1853"],
+        "established": "1853-03-02",
+        "summary": "When Washington Territory was carved out of Oregon Territory in 1853, the Columbia River became the dividing line from the Pacific to the 46th parallel.",
+        "points": [
+          "Under the 1846 Oregon Treaty, Britain gave up its claim south of 49° N. Before that, the British had hoped the Columbia itself would be the international border.",
+          "Settlers north of the Columbia, far from the government at Oregon City, asked for a territory of their own and got it in 1853.",
+          "Shipping, salmon and later hydropower made the river the economic backbone of both states.",
+          "Washington's Bonneville Dam and the Columbia River Gorge sit right on the line."
+        ],
+        "tags": ["river", "treaty-with-britain"],
+        "verify": "Bonneville Dam is on the Oregon–Washington line itself."
+      },
+      {
+        "segment_id": "OR-WA-46th-parallel",
+        "anchor": [-117.8, 46.0],
+        "physical": { "type": "parallel", "name": "46th parallel north" },
+        "agreements": ["oregon-statehood-1859"],
+        "established": "1859-02-14",
+        "summary": "When the Columbia turns north at Wallula, the line leaves it and follows the 46th parallel east to the Snake River. That gave Walla Walla to Washington.",
+        "points": [
+          "Washington Territory's 1853 boundary followed the Columbia all the way upriver to 49°.",
+          "When Oregon became a state in 1859, it was cut back to the 46th parallel east of the river's bend.",
+          "Oregon tried to claim Walla Walla, but it stayed in Washington."
+        ],
+        "tags": ["graticule"],
+        "verify": "How the 1853 and 1859 descriptions differ; Walla Walla's ties to Oregon."
+      }
+    ]
+  },
+  {
+    "border_id": "ID-OR",
+    "states": ["ID", "OR"],
+    "split_at": [[-117.02655, 43.8081]],
+    "segments": [
+      {
+        "segment_id": "ID-OR-snake",
+        "anchor": [-116.7, 45.2],
+        "physical": { "type": "river", "name": "Snake River (Hells Canyon)" },
+        "agreements": ["oregon-statehood-1859"],
+        "established": "1859-02-14",
+        "summary": "Oregon's eastern edge follows the Snake River through Hells Canyon, the deepest gorge in North America.",
+        "points": [
+          "When Oregon became a state in 1859, it took the Snake River as its eastern line, from the mouth of the Owyhee north to 46°.",
+          "Hells Canyon reaches about 7,900 feet deep, deeper than the Grand Canyon.",
+          "The Oregon Trail followed the Snake through southern Idaho and crossed it near Farewell Bend.",
+          "Three Hells Canyon dams generate power on the line."
+        ],
+        "tags": ["river", "geography"],
+        "verify": "The depth of Hells Canyon."
+      },
+      {
+        "segment_id": "ID-OR-meridian",
+        "anchor": [-117.026, 42.9],
+        "physical": { "type": "meridian", "name": "Line due south from the mouth of the Owyhee River" },
+        "agreements": ["oregon-statehood-1859"],
+        "established": "1859-02-14",
+        "summary": "Where the Snake leaves the line, Oregon's border runs due south from the mouth of the Owyhee River to the 42nd parallel.",
+        "points": [
+          "The 1859 act ran the line due south from the meeting of the Owyhee and the Snake to 42° N.",
+          "The country on both sides is sagebrush desert."
+        ],
+        "tags": ["graticule"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "ID-WA",
+    "states": ["ID", "WA"],
+    "split_at": [[-117.03983, 46.42541]],
+    "segments": [
+      {
+        "segment_id": "ID-WA-snake",
+        "anchor": [-116.96, 46.2],
+        "physical": { "type": "river", "name": "Snake River (to Lewiston)" },
+        "agreements": ["idaho-territory-1863"],
+        "established": "1863-03-03",
+        "summary": "Idaho's short stretch of the Snake ends at Lewiston, where the Clearwater joins it. Lewiston was Idaho's first territorial capital.",
+        "points": [
+          "Idaho Territory was created in 1863 after gold strikes near the Clearwater River.",
+          "The line runs up the Snake to the mouth of the Clearwater.",
+          "Lewiston was the capital until 1864, when it moved to Boise, reportedly carrying away the seal and archives."
+        ],
+        "tags": ["river", "gold-rush"],
+        "verify": "The story of how the capital and seal were moved."
+      },
+      {
+        "segment_id": "ID-WA-meridian",
+        "anchor": [-117.039, 47.5],
+        "physical": { "type": "meridian", "name": "Meridian through the mouth of the Clearwater (about 117°02′ W)" },
+        "agreements": ["washington-territory-1853", "idaho-territory-1863"],
+        "established": "1863-03-03",
+        "summary": "From Lewiston, a straight line runs north to Canada. It left Washington the farmland of the Palouse and Idaho the narrow, mountainous Panhandle.",
+        "points": [
+          "Washington Territory had reached the Rockies after Oregon became a state in 1859.",
+          "Idaho Territory took the land east of the meridian through Lewiston.",
+          "This gave Washington the Spokane area. The Idaho Panhandle's mining towns were cut off from southern Idaho by mountains.",
+          "People in the Panhandle have argued for joining Washington, or a new state, ever since."
+        ],
+        "tags": ["graticule", "industry", "mountains"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "ID-MT",
+    "states": ["ID", "MT"],
+    "split_at": [[-116.0492, 47.9768]],
+    "segments": [
+      {
+        "segment_id": "ID-MT-meridian",
+        "anchor": [-116.049, 48.5],
+        "physical": { "type": "meridian", "name": "39th meridian west of Washington (about 116°03′ W)" },
+        "agreements": ["montana-territory-1864"],
+        "established": "1864-05-26",
+        "summary": "At its northern end, the Idaho–Montana border leaves the Bitterroot crest and follows a meridian straight north to Canada.",
+        "points": [
+          "The 1864 act ran the line along the mountains to 39° west of Washington, then north to 49° N.",
+          "The straight piece crosses the Clark Fork and the Kootenai valley."
+        ],
+        "tags": ["graticule"],
+        "verify": ""
+      },
+      {
+        "segment_id": "ID-MT-bitterroot",
+        "anchor": [-114.4, 46.2],
+        "physical": { "type": "ridge", "name": "Bitterroot Range and Continental Divide" },
+        "agreements": ["montana-territory-1864"],
+        "established": "1864-05-26",
+        "summary": "Congress meant to use the Continental Divide to separate Montana from Idaho, but the line follows the Bitterroot Range, west of the divide, for its northern half. That left Montana the Bitterroot Valley.",
+        "points": [
+          "Idaho Territory (1863) at first covered present-day Montana and Wyoming too.",
+          "Montana's mining camps, at Bannack and Virginia City, were far from the capital at Lewiston. Their delegate, Sidney Edgerton, lobbied Congress for a new territory.",
+          "According to a popular story, the line follows the Bitterroot because surveyors mistook it for the main divide. Historians say it was a deliberate choice that gave Montana more land.",
+          "Farther south, the line follows the Continental Divide through the Beaverhead Mountains."
+        ],
+        "tags": ["mountains", "gold-rush", "survey-error"],
+        "verify": "Whether the Bitterroot was mistaken for the divide or chosen on purpose; Edgerton's role."
+      }
+    ]
+  },
+  {
+    "border_id": "MT-WY",
+    "states": ["MT", "WY"],
+    "segments": [
+      {
+        "segment_id": "MT-WY",
+        "anchor": [-108.0, 45.0],
+        "physical": { "type": "parallel", "name": "45th parallel north" },
+        "agreements": ["wyoming-territory-1868"],
+        "established": "1868-07-25",
+        "summary": "Wyoming's rectangle ends in the north at 45° N. That parallel cut through what became Yellowstone National Park, which lies mostly in Wyoming but reaches into Montana.",
+        "points": [
+          "Montana Territory's southern line (1864) was 45° N east of the mountains.",
+          "Yellowstone (1872) was created before Wyoming was a state, so its boundaries ignore the territory lines.",
+          "Little Bighorn (1876) is just north of the line, in Montana."
+        ],
+        "tags": ["graticule"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "ID-WY",
+    "states": ["ID", "WY"],
+    "segments": [
+      {
+        "segment_id": "ID-WY",
+        "anchor": [-111.046, 43.3],
+        "physical": { "type": "meridian", "name": "34th meridian west of Washington (about 111°03′ W)" },
+        "agreements": ["wyoming-territory-1868"],
+        "established": "1868-07-25",
+        "summary": "The western edge of Wyoming's rectangle cut Idaho back to the shape it has today.",
+        "points": [
+          "Idaho Territory had already lost Montana in 1864.",
+          "Wyoming took the remaining land east of 34° west of Washington in 1868.",
+          "The Tetons are just east of the line, in Wyoming. The Idaho side looks across at their 'back side'."
+        ],
+        "tags": ["graticule", "mountains"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "UT-WY",
+    "states": ["UT", "WY"],
+    "split_at": [[-111.04684, 40.99797]],
+    "segments": [
+      {
+        "segment_id": "UT-WY-meridian",
+        "anchor": [-111.046, 41.5],
+        "physical": { "type": "meridian", "name": "34th meridian west of Washington" },
+        "agreements": ["wyoming-territory-1868"],
+        "established": "1868-07-25",
+        "summary": "Utah's northeast corner is a notch. Wyoming's rectangle took the land east of 111°03′ between 41° and 42°.",
+        "points": [
+          "Utah Territory (1850) at first reached east to the Continental Divide.",
+          "The 1861 creation of Colorado and the 1868 creation of Wyoming each took a corner, which gave Utah its notched shape.",
+          "The Union Pacific Railroad crossed here in 1868, the year before it met the Central Pacific at Promontory Summit."
+        ],
+        "tags": ["graticule", "railroad"],
+        "verify": ""
+      },
+      {
+        "segment_id": "UT-WY-41st-parallel",
+        "anchor": [-110.0, 41.0],
+        "physical": { "type": "parallel", "name": "41st parallel north" },
+        "agreements": ["wyoming-territory-1868"],
+        "established": "1868-07-25",
+        "summary": "The bottom edge of Wyoming's rectangle, the 41st parallel, closes off the notch in Utah's northeast corner.",
+        "points": [
+          "Wyoming's southern edge is 41° N, the same as Colorado's northern edge.",
+          "The Uinta Mountains are just south of the line, in Utah, one of the few ranges in North America that run east to west.",
+          "Flaming Gorge Reservoir crosses the line."
+        ],
+        "tags": ["graticule", "mountains"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "CO-WY",
+    "states": ["CO", "WY"],
+    "segments": [
+      {
+        "segment_id": "CO-WY",
+        "anchor": [-106.5, 41.0],
+        "physical": { "type": "parallel", "name": "41st parallel north" },
+        "agreements": ["colorado-territory-1861", "wyoming-territory-1868"],
+        "established": "1861-02-28",
+        "summary": "Colorado's northern edge, the 41st parallel, later became Wyoming's southern edge. Both states are rectangles.",
+        "points": [
+          "Colorado (1861) and Wyoming (1868) were both drawn entirely with lines of latitude and longitude.",
+          "Neither is a perfect rectangle on the ground, because surveyors' errors are built into the lines.",
+          "Cheyenne grew just north of the line as a Union Pacific railroad town."
+        ],
+        "tags": ["graticule", "railroad"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "CO-UT",
+    "states": ["CO", "UT"],
+    "segments": [
+      {
+        "segment_id": "CO-UT",
+        "anchor": [-109.05, 39.0],
+        "physical": { "type": "meridian", "name": "32nd meridian west of Washington (about 109°03′ W)" },
+        "agreements": ["colorado-territory-1861"],
+        "established": "1861-02-28",
+        "summary": "Colorado's western edge is a meridian measured from Washington. As surveyed, it has jogs that make Colorado a polygon with more than four sides.",
+        "points": [
+          "The 1861 act set Colorado's western line at 32° west of Washington.",
+          "The 1878–79 survey drifted in places. Those jogs are now the official line.",
+          "Counting the jogs, Colorado has hundreds of sides, not four."
+        ],
+        "tags": ["graticule", "survey-error"],
+        "verify": "Who did the survey and when (Rollin Reeves, 1878?)."
+      }
+    ]
+  },
+  {
+    "border_id": "CO-NM",
+    "states": ["CO", "NM"],
+    "segments": [
+      {
+        "segment_id": "CO-NM",
+        "anchor": [-105.5, 37.0],
+        "physical": { "type": "parallel", "name": "37th parallel north (with survey jogs)" },
+        "agreements": ["colorado-territory-1861", "new-mexico-v-colorado-1925"],
+        "established": "1861-02-28",
+        "summary": "When Colorado was created on the 37th parallel, it took the upper San Luis Valley from New Mexico Territory. Survey errors along the line went to the Supreme Court.",
+        "points": [
+          "New Mexico Territory (1850) had reached north to 38° N.",
+          "Colorado's rectangle took the land between 37° and 38°, including Hispanic villages in the San Luis Valley.",
+          "The Darling survey (1868) placed the line slightly off the parallel in places.",
+          "In New Mexico v. Colorado (1925), the Supreme Court upheld the surveyed line over the true parallel."
+        ],
+        "tags": ["graticule", "survey-error", "supreme-court"],
+        "verify": "The Darling survey (1868); the 1925 holding."
+      }
+    ]
+  },
+  {
+    "border_id": "AZ-NM",
+    "states": ["AZ", "NM"],
+    "segments": [
+      {
+        "segment_id": "AZ-NM",
+        "anchor": [-109.047, 34.0],
+        "physical": { "type": "meridian", "name": "32nd meridian west of Washington (about 109°03′ W)" },
+        "agreements": ["arizona-territory-1863"],
+        "established": "1863-02-24",
+        "summary": "During the Civil War, the Union split New Mexico Territory with a north–south line, not the east–west one Confederates and southern settlers had wanted.",
+        "points": [
+          "Before the war, settlers in the south wanted a territory of 'Arizona' below 34° N.",
+          "In 1861 the Confederacy claimed a Confederate Arizona Territory south of the 34th parallel.",
+          "In 1863 the Union created Arizona Territory west of 32° west of Washington, a north–south division that ran against the Confederate plan.",
+          "This made Arizona and New Mexico similar tall rectangles."
+        ],
+        "tags": ["graticule", "civil-war", "slavery"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "AZ-UT",
+    "states": ["AZ", "UT"],
+    "segments": [
+      {
+        "segment_id": "AZ-UT",
+        "anchor": [-112.0, 37.0],
+        "physical": { "type": "parallel", "name": "37th parallel north" },
+        "agreements": ["compromise-1850", "arizona-territory-1863"],
+        "established": "1850-09-09",
+        "summary": "The 37th parallel separated Utah Territory from New Mexico Territory in 1850. The Grand Canyon country north of the river, the 'Arizona Strip', ended up in Arizona even though it's cut off from the rest of the state.",
+        "points": [
+          "The Compromise of 1850 split the Mexican Cession at 37° between Utah and New Mexico territories.",
+          "The Arizona Strip, between the parallel and the Grand Canyon, was settled by Mormons from Utah, and Utah asked for it more than once.",
+          "Four Corners, where the four states meet at right angles, is on this line.",
+          "Monument Valley and Lake Powell straddle it."
+        ],
+        "tags": ["graticule", "mormon", "slavery"],
+        "verify": "Utah's requests for the Arizona Strip."
+      }
+    ]
+  },
+  {
+    "border_id": "NV-UT",
+    "states": ["NV", "UT"],
+    "segments": [
+      {
+        "segment_id": "NV-UT",
+        "anchor": [-114.05, 39.5],
+        "physical": { "type": "meridian", "name": "37th meridian west of Washington (about 114°03′ W)" },
+        "agreements": ["nevada-territory-1861", "nevada-expansion-1866"],
+        "established": "1866-05-05",
+        "summary": "Nevada was carved out of Utah Territory and then moved its eastern line east twice, one degree of longitude each time, as mining strikes spread east.",
+        "points": [
+          "Nevada Territory (1861) started at 39° west of Washington, after the Comstock silver strike.",
+          "In 1862 Congress moved the line one degree east, to 38° W of Washington.",
+          "In 1866 it moved another degree, to 37° W, taking more land from Utah.",
+          "Congress wasn't sympathetic to Utah because of its Mormon government."
+        ],
+        "tags": ["graticule", "mormon", "gold-rush"],
+        "verify": "The three steps (1861, 1862, 1866) and the degrees."
+      }
+    ]
+  },
+  {
+    "border_id": "ID-UT",
+    "states": ["ID", "UT"],
+    "segments": [
+      {
+        "segment_id": "ID-UT",
+        "anchor": [-112.5, 42.0],
+        "physical": { "type": "parallel", "name": "42nd parallel north" },
+        "agreements": ["adams-onis-1819"],
+        "established": "1819-02-22",
+        "summary": "The 42nd parallel was the old Spanish–American line from the Adams–Onís Treaty of 1819. It still divides the Great Basin from the Snake River country.",
+        "points": [
+          "In 1819 Spain agreed to 42° N as the northern edge of its claims to the Pacific.",
+          "The parallel later separated the Mexican Cession (1848) from the Oregon Country (1846).",
+          "Mormon settlers moved north across it and founded Franklin, Idaho, in 1860, believing they were still in Utah."
+        ],
+        "tags": ["graticule", "treaty-with-spain", "mormon"],
+        "verify": "That the Franklin settlers believed they were in Utah."
+      }
+    ]
+  },
+  {
+    "border_id": "NV-OR",
+    "states": ["NV", "OR"],
+    "segments": [
+      {
+        "segment_id": "NV-OR",
+        "anchor": [-118.0, 42.0],
+        "physical": { "type": "parallel", "name": "42nd parallel north" },
+        "agreements": ["adams-onis-1819", "oregon-statehood-1859"],
+        "established": "1819-02-22",
+        "summary": "The same 42nd parallel from the 1819 treaty with Spain divides Oregon from Nevada.",
+        "points": [
+          "The Adams–Onís line became the edge between American Oregon and Mexican territory.",
+          "After the Mexican Cession it divided Oregon from Utah Territory, and then from Nevada.",
+          "Settlers on the Applegate Trail, a southern route into Oregon, crossed the line."
+        ],
+        "tags": ["graticule", "treaty-with-spain"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "AZ-NV",
+    "states": ["AZ", "NV"],
+    "split_at": [[-114.04675, 36.19405]],
+    "segments": [
+      {
+        "segment_id": "AZ-NV-meridian",
+        "anchor": [-114.049, 36.6],
+        "physical": { "type": "meridian", "name": "37th meridian west of Washington" },
+        "agreements": ["nevada-expansion-1866"],
+        "established": "1866-05-05",
+        "summary": "Above the Colorado River, the Arizona–Nevada line is Nevada's eastern meridian.",
+        "points": [
+          "Nevada's 1866 expansion moved its line east to 37° west of Washington.",
+          "The meridian runs south from 37° N to the Colorado River."
+        ],
+        "tags": ["graticule"],
+        "verify": ""
+      },
+      {
+        "segment_id": "AZ-NV-colorado",
+        "anchor": [-114.65, 35.7],
+        "physical": { "type": "river", "name": "Colorado River (Lake Mead to the California line)" },
+        "agreements": ["nevada-expansion-1866"],
+        "established": "1867-01-18",
+        "summary": "Nevada's southern tip, between the Colorado River and California, was taken from Arizona Territory in 1866–67, over Arizona's protests.",
+        "points": [
+          "The land south of 37° and west of the Colorado had been Pah-Ute County, Arizona Territory.",
+          "Congress gave it to Nevada in 1866, and Nevada accepted it in 1867. Arizona protested for years.",
+          "Hoover Dam (1936) and Lake Mead sit on the line.",
+          "The tip gave Nevada the land where Las Vegas would grow."
+        ],
+        "tags": ["river", "boundary-dispute", "water-access"],
+        "verify": "Pah-Ute County; the date Nevada accepted the land (January 1867)."
+      }
+    ]
+  },
+  {
+    "border_id": "CA-NV",
+    "states": ["CA", "NV"],
+    "split_at": [[-120.00097, 38.99956]],
+    "segments": [
+      {
+        "segment_id": "CA-NV-120th-meridian",
+        "anchor": [-120.0, 40.5],
+        "physical": { "type": "meridian", "name": "120th meridian west (as surveyed)" },
+        "agreements": ["california-statehood-1850", "california-v-nevada-1980"],
+        "established": "1850-09-09",
+        "summary": "California's constitution drew its eastern line straight down the 120th meridian from Oregon to Lake Tahoe. Surveyors argued over where the meridian was for decades.",
+        "points": [
+          "The 1849 California constitutional convention chose a line east of the Sierra Nevada, not along the crest.",
+          "Several surveys between the 1850s and the 1890s placed the meridian differently.",
+          "In California v. Nevada (1980), the Supreme Court accepted the line as it had long been marked."
+        ],
+        "tags": ["graticule", "survey-error", "supreme-court"],
+        "verify": "The surveys involved; the 1980 holding."
+      },
+      {
+        "segment_id": "CA-NV-oblique",
+        "anchor": [-117.5, 37.2],
+        "physical": { "type": "survey_line", "name": "Oblique line from Lake Tahoe to the Colorado River at 35° N" },
+        "agreements": ["california-statehood-1850", "von-schmidt-survey-1873", "california-v-nevada-1980"],
+        "established": "1850-09-09",
+        "summary": "From Lake Tahoe, California's line angles southeast to the Colorado River. It's one of the longest straight-line borders in the country, and the surveys never quite agreed.",
+        "points": [
+          "California's 1849 constitution ran the line from 39° N, 120° W, to where the Colorado River crosses 35° N.",
+          "The California–Nevada line was surveyed several times, and the 1873 Von Schmidt line was found to be off.",
+          "A later survey (1893–99) became the line, and the Supreme Court confirmed it in 1980.",
+          "The line runs past Death Valley, the lowest point in North America."
+        ],
+        "tags": ["survey-error", "surveying", "supreme-court"],
+        "verify": "The Von Schmidt survey (1873) and the 1893–99 survey."
+      }
+    ]
+  },
+  {
+    "border_id": "AZ-CA",
+    "states": ["AZ", "CA"],
+    "segments": [
+      {
+        "segment_id": "AZ-CA",
+        "anchor": [-114.55, 33.7],
+        "physical": { "type": "river", "name": "Colorado River" },
+        "agreements": ["california-statehood-1850", "arizona-territory-1863", "arizona-v-california-1963"],
+        "established": "1850-09-09",
+        "summary": "California's southeastern edge follows the Colorado River. The two states fought over the river's water for decades, including with the National Guard.",
+        "points": [
+          "California's 1849 constitution followed the Colorado from 35° N down to Mexico.",
+          "In 1934 Arizona's governor sent the National Guard to stop work on Parker Dam.",
+          "In Arizona v. California (1963), the Supreme Court divided the lower Colorado's water among Arizona, California and Nevada.",
+          "Shifting channels have left small pieces of each state on the other side of the river."
+        ],
+        "tags": ["river", "water-access", "supreme-court"],
+        "verify": "The 1934 Parker Dam episode."
+      }
+    ]
+  },
+  {
+    "border_id": "MT-CAN",
+    "states": ["MT"],
+    "segments": [
+      {
+        "segment_id": "MT-CAN",
+        "anchor": [-110.0, 49.0],
+        "physical": { "type": "parallel", "name": "49th parallel north" },
+        "agreements": ["convention-1818", "oregon-treaty-1846"],
+        "established": "1818-10-20",
+        "summary": "The 1818 Convention set the 49th parallel as far as the Rockies. The 1846 Oregon Treaty carried it on to the Pacific.",
+        "points": [
+          "The 1818 line ended at the Continental Divide, in what is now Glacier National Park.",
+          "The 1846 treaty carried the parallel west from there.",
+          "The Boundary Survey marked the line in 1872–74.",
+          "Glacier and Canada's Waterton Lakes became the world's first international peace park in 1932."
+        ],
+        "tags": ["treaty-with-britain", "graticule"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "ID-CAN",
+    "states": ["ID"],
+    "segments": [
+      {
+        "segment_id": "ID-CAN",
+        "anchor": [-116.5, 49.0],
+        "physical": { "type": "parallel", "name": "49th parallel north" },
+        "agreements": ["oregon-treaty-1846"],
+        "established": "1846-06-15",
+        "summary": "The Idaho Panhandle meets Canada on the 49th parallel, which the 1846 Oregon Treaty extended west of the Rockies.",
+        "points": [
+          "The Oregon Country had been shared by the United States and Britain since 1818.",
+          "The 1846 treaty divided it at 49° N.",
+          "The Panhandle is about 45 miles wide where it meets Canada."
+        ],
+        "tags": ["treaty-with-britain", "graticule"],
+        "verify": "The Panhandle's width at the border (about 45 mi)."
+      }
+    ]
+  },
+  {
+    "border_id": "AK-CAN",
+    "states": ["AK"],
+    "split_at": [[-141.0021, 60.3063]],
+    "segments": [
+      {
+        "segment_id": "AK-CAN-141st-meridian",
+        "anchor": [-141.0, 65.0],
+        "physical": { "type": "meridian", "name": "141st meridian west" },
+        "agreements": ["anglo-russian-convention-1825", "alaska-purchase-1867"],
+        "established": "1825-02-28",
+        "summary": "Russia and Britain set the 141st meridian as the line between Russian America and British territory in 1825. The United States inherited it when it bought Alaska in 1867.",
+        "points": [
+          "The 1825 treaty ran the line from Mount St. Elias north to the Arctic Ocean along 141° W.",
+          "The 1867 purchase cost $7.2 million.",
+          "The Klondike gold rush (1896–99) happened in Canada, just east of the line, but most prospectors came through Alaska.",
+          "Surveyors marked and cleared the line in 1907–13."
+        ],
+        "tags": ["graticule", "gold-rush"],
+        "verify": "The survey dates (1907–13)."
+      },
+      {
+        "segment_id": "AK-CAN-panhandle",
+        "anchor": [-132.0, 57.0],
+        "physical": { "type": "mixed", "name": "Coast-range line around the Alaska panhandle (1903 tribunal)" },
+        "agreements": ["anglo-russian-convention-1825", "alaska-boundary-tribunal-1903"],
+        "established": "1903-10-20",
+        "summary": "The 1825 treaty described the panhandle's line by mountains that didn't line up as expected. The Klondike gold rush made the dispute urgent, and a 1903 tribunal sided mostly with the United States.",
+        "points": [
+          "The 1825 treaty put the line along the coastal mountains, no more than 10 marine leagues from the sea.",
+          "Canada argued for a line that would give it ports at the heads of the inlets, such as Skagway, the gateway to the Klondike.",
+          "A six-member tribunal decided in 1903. The deciding vote was cast by the British member, Lord Alverstone, which infuriated Canadians.",
+          "The panhandle stayed American, with no Canadian ports on the coast."
+        ],
+        "tags": ["treaty-with-britain", "gold-rush", "mountains", "boundary-dispute", "water-access"],
+        "verify": "The tribunal's makeup (3 US, 2 Canadian, 1 British) and Alverstone's vote."
+      }
+    ]
+  },
+  {
+    "border_id": "TX-MEX",
+    "states": ["TX"],
+    "segments": [
+      {
+        "segment_id": "TX-MEX",
+        "anchor": [-101.5, 29.6],
+        "physical": { "type": "river", "name": "Rio Grande / Río Bravo del Norte" },
+        "agreements": ["treaty-of-guadalupe-hidalgo-1848", "chamizal-convention-1963", "boundary-treaty-1970"],
+        "established": "1848-02-02",
+        "summary": "Texas claimed the Rio Grande as its border, but Mexico said Texas ended at the Nueces River. That dispute started the Mexican–American War. The 1848 treaty made the Rio Grande the line.",
+        "points": [
+          "Mexico never accepted that Texas reached the Rio Grande. The United States annexed Texas with that claim in 1845.",
+          "A clash in the disputed strip in 1846 started the Mexican–American War.",
+          "The Treaty of Guadalupe Hidalgo (1848) made the Rio Grande the line.",
+          "When the river moved at El Paso, a dispute over the Chamizal lasted until 1963, when the United States returned land to Mexico.",
+          "The 1970 Boundary Treaty set rules for how the line moves with the river."
+        ],
+        "tags": ["treaty-with-mexico", "river", "boundary-dispute", "slavery"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "NM-MEX",
+    "states": ["NM"],
+    "segments": [
+      {
+        "segment_id": "NM-MEX",
+        "anchor": [-107.5, 31.78],
+        "physical": { "type": "survey_line", "name": "Gadsden Purchase lines (31°47′ N, 108°08′ W, 31°20′ N)" },
+        "agreements": ["gadsden-purchase-1853"],
+        "established": "1853-12-30",
+        "summary": "The 1848 line was based on a map that put El Paso in the wrong place. The Gadsden Purchase (1853) replaced it with these straight lines and gave the United States a southern route for a railroad.",
+        "points": [
+          "The Guadalupe Hidalgo treaty used Disturnell's map, which put El Paso about 30 miles too far north and 2 degrees too far east.",
+          "The disagreement over the line, the 'Mesilla Valley' dispute, nearly led to another war.",
+          "In 1853 James Gadsden bought about 30,000 square miles from Mexico for $10 million.",
+          "The purchase put the best southern railroad route inside the United States. The Southern Pacific was built along it in 1880–83.",
+          "The New Mexico section steps south, from 31°47′ to 31°20′, at the 'Bootheel'."
+        ],
+        "tags": ["treaty-with-mexico", "railroad", "survey-error", "graticule"],
+        "verify": "The size of the Disturnell map errors; the size of the purchase (about 29,670 sq mi)."
+      }
+    ]
+  },
+  {
+    "border_id": "AZ-MEX",
+    "states": ["AZ"],
+    "split_at": [[-111.07484, 31.33223], [-114.81377, 32.49428]],
+    "segments": [
+      {
+        "segment_id": "AZ-MEX-31-20",
+        "anchor": [-110.2, 31.333],
+        "physical": { "type": "parallel", "name": "31°20′ north" },
+        "agreements": ["gadsden-purchase-1853"],
+        "established": "1853-12-30",
+        "summary": "The Gadsden Purchase ran its southern line along 31°20′ west to the 111th meridian. Nogales sits on it.",
+        "points": [
+          "The 1853 treaty's line follows 31°20′ from 109°03′ west to 111° W.",
+          "Nogales, Arizona and Nogales, Sonora face each other across the line.",
+          "The 1891–94 boundary survey set monuments along it."
+        ],
+        "tags": ["treaty-with-mexico", "graticule"],
+        "verify": ""
+      },
+      {
+        "segment_id": "AZ-MEX-diagonal",
+        "anchor": [-112.6, 31.82],
+        "physical": { "type": "survey_line", "name": "Straight line to the Colorado River 20 miles below the Gila" },
+        "agreements": ["gadsden-purchase-1853"],
+        "established": "1853-12-30",
+        "summary": "From 111° W, the line runs straight northwest to the Colorado River. Mexico kept the land at the head of the Gulf of California, so the United States has no port there.",
+        "points": [
+          "American negotiators had wanted a port on the Gulf of California.",
+          "Mexico refused, and the line meets the Colorado 20 miles below the mouth of the Gila.",
+          "The diagonal runs through the Sonoran Desert, including Organ Pipe Cactus National Monument."
+        ],
+        "tags": ["treaty-with-mexico", "water-access", "surveying"],
+        "verify": ""
+      },
+      {
+        "segment_id": "AZ-MEX-colorado",
+        "anchor": [-114.78, 32.6],
+        "physical": { "type": "river", "name": "Colorado River (Yuma)" },
+        "agreements": ["treaty-of-guadalupe-hidalgo-1848", "gadsden-purchase-1853"],
+        "established": "1853-12-30",
+        "summary": "A short stretch of the Colorado near Yuma separates Arizona from Mexico before the line turns west into California.",
+        "points": [
+          "The Yuma Crossing was a key crossing point on the route to California during the gold rush.",
+          "Under a 1944 treaty, the United States must deliver a set amount of Colorado River water to Mexico each year.",
+          "Much of the time the river barely reaches the Gulf, because so much water is taken upstream."
+        ],
+        "tags": ["treaty-with-mexico", "river", "water-access", "gold-rush"],
+        "verify": "The 1944 water treaty (1.5 million acre-feet)."
+      }
+    ]
+  },
+  {
+    "border_id": "CA-MEX",
+    "states": ["CA"],
+    "segments": [
+      {
+        "segment_id": "CA-MEX",
+        "anchor": [-116.0, 32.62],
+        "physical": { "type": "survey_line", "name": "Straight line from the Gila–Colorado confluence to the Pacific one marine league south of San Diego Bay" },
+        "agreements": ["treaty-of-guadalupe-hidalgo-1848"],
+        "established": "1848-02-02",
+        "summary": "The 1848 treaty drew a straight line from the meeting of the Gila and Colorado rivers to the Pacific, placed so that San Diego Bay was entirely in the United States.",
+        "points": [
+          "The United States wanted San Diego Bay, the best natural harbor in the region.",
+          "The treaty put the western end of the line one marine league (about 3 miles) south of the bay's southernmost point.",
+          "The line was surveyed in 1849–51, and Monument 258 was set on the Pacific.",
+          "Tijuana and San Diego are now one of the busiest border crossings in the world."
+        ],
+        "tags": ["treaty-with-mexico", "water-access", "surveying"],
+        "verify": "The monument numbers on the Pacific (Initial Point / Monument 258)."
+      }
+    ]
+  }
+]

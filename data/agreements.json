@@ -1,0 +1,1728 @@
+[
+  {
+    "id": "adams-onis-1819",
+    "name": "Adams–Onís Treaty",
+    "date": "1819-02-22",
+    "type": "treaty",
+    "summary": "Also called the Transcontinental Treaty. Spain gave Florida to the United States, and the two countries drew a staircase-shaped line from the Gulf of Mexico to the Pacific. The line went up the Sabine River, along the Red River, north on the 100th meridian, along the Arkansas River, and west on the 42nd parallel. Much of that line survives as state borders, even though the land south and west of it later became American as well.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "mason-dixon-1767",
+    "name": "Mason–Dixon survey",
+    "date": "1767-10-09",
+    "type": "survey",
+    "summary": "Charles Mason and Jeremiah Dixon surveyed the line that settled an 80-year dispute between the Penns of Pennsylvania and the Calverts of Maryland, whose royal charters overlapped. It later became the symbolic line between the free North and the slaveholding South.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "maryland-charter-1632",
+    "name": "Charter of Maryland",
+    "date": "1632-06-20",
+    "type": "charter",
+    "summary": "Charles I granted Maryland to Cecilius Calvert. Its northern limit was the 40th parallel and its southern limit the far bank of the Potomac, so the river itself belonged to Maryland.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "pennsylvania-charter-1681",
+    "name": "Charter of Pennsylvania",
+    "date": "1681-03-04",
+    "type": "charter",
+    "summary": "Charles II granted Pennsylvania to William Penn to settle a debt owed to Penn's father. Its southern edge was described in a way that could not be reconciled with Maryland's 40th-parallel charter.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "northwest-ordinance-1787",
+    "name": "Northwest Ordinance",
+    "date": "1787-07-13",
+    "type": "ordinance",
+    "summary": "Organized the territory north of the Ohio River and called for three to five states to be carved from it. It placed the dividing line through the southern tip of Lake Michigan, the source of the Toledo War, and it banned slavery north of the Ohio.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "toledo-war-1836",
+    "name": "Toledo War settlement (Michigan admission act)",
+    "date": "1836-06-15",
+    "type": "act",
+    "summary": "Congress gave the disputed Toledo Strip to Ohio. Michigan got the western Upper Peninsula in exchange, as a condition of becoming a state.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "west-virginia-statehood-1863",
+    "name": "West Virginia statehood",
+    "date": "1863-06-20",
+    "type": "act",
+    "summary": "Unionist counties in northwestern Virginia broke away from the Confederate state. A 'Restored Government' of Virginia approved the split, and Congress admitted West Virginia as a state.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "virginia-v-west-virginia-1871",
+    "name": "Virginia v. West Virginia",
+    "date": "1871-03-06",
+    "type": "court_case",
+    "summary": "The Supreme Court ruled that Berkeley and Jefferson counties, where the eastern panhandle lies, belonged to West Virginia, which secured the B&O Railroad's route for the new state.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "convention-1818",
+    "name": "Anglo-American Convention of 1818",
+    "date": "1818-10-20",
+    "type": "treaty",
+    "summary": "Set the 49th parallel as the boundary between the United States and British North America from Lake of the Woods west to the Rocky Mountains. The Oregon Country beyond the mountains would be occupied jointly.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "oregon-treaty-1846",
+    "name": "Oregon Treaty",
+    "date": "1846-06-15",
+    "type": "treaty",
+    "summary": "Ended the joint occupation of Oregon by extending the 49th parallel to the Pacific, but bent the line through the channel south of Vancouver Island so the whole island stayed British.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "san-juan-arbitration-1872",
+    "name": "San Juan Islands arbitration",
+    "date": "1872-10-21",
+    "type": "court_case",
+    "summary": "Kaiser Wilhelm I, acting as arbitrator, settled the 'Pig War' dispute by sending the water boundary through Haro Strait, which gave the San Juan Islands to the United States.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "louisiana-statehood-1812",
+    "name": "Louisiana Enabling Act and statehood",
+    "date": "1812-04-30",
+    "type": "act",
+    "summary": "Admitted Louisiana with its western limit on the Sabine River. Until the Adams–Onís Treaty, the land between the Sabine and the Arroyo Hondo had been a 'Neutral Ground' claimed by both the United States and Spain.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "texas-annexation-1845",
+    "name": "Texas annexation",
+    "date": "1845-12-29",
+    "type": "act",
+    "summary": "Texas joined the Union and took over the Republic of Texas's border with the United States, which ran along the Sabine and Red rivers as defined in Adams–Onís.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "compromise-1850",
+    "name": "Compromise of 1850",
+    "date": "1850-09-09",
+    "type": "act",
+    "summary": "A package of laws that admitted California as a free state, created the New Mexico and Utah territories, and paid Texas $10 million to give up its claims to the upper Rio Grande. The payment fixed Texas's western and northern borders.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "oklahoma-statehood-1907",
+    "name": "Oklahoma statehood",
+    "date": "1907-11-16",
+    "type": "act",
+    "summary": "Combined Oklahoma Territory and Indian Territory into one state, which took over the Red River boundary with Texas.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "oklahoma-v-texas-1926",
+    "name": "Oklahoma v. Texas",
+    "date": "1926-03-01",
+    "type": "court_case",
+    "summary": "The Supreme Court placed the boundary on the south bank of the Red River, its 1819 position, and ordered a survey along the riverbank. The fight was over oil found in the riverbed.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "oregon-statehood-1859",
+    "name": "Oregon statehood",
+    "date": "1859-02-14",
+    "type": "act",
+    "summary": "Admitted Oregon with the 42nd parallel as its southern border. That was the old Adams–Onís line, kept after the Mexican Cession made it an internal border.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nevada-statehood-1864",
+    "name": "Nevada statehood",
+    "date": "1864-10-31",
+    "type": "act",
+    "summary": "Nevada was rushed into statehood during the Civil War to add Union votes. Its northern line was the 42nd parallel, which Congress had already fixed for Oregon.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "idaho-territory-1863",
+    "name": "Idaho Territory organic act",
+    "date": "1863-03-04",
+    "type": "act",
+    "summary": "Created Idaho Territory out of the leftover lands east of Oregon and Washington, with the 42nd parallel as its southern limit.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "missouri-compromise-1820",
+    "name": "Missouri Compromise",
+    "date": "1820-03-06",
+    "type": "act",
+    "summary": "Admitted Missouri as a slave state and Maine as a free state, and banned slavery in the rest of the Louisiana Purchase north of 36°30′. The line came back in the Texas annexation terms of 1845, which is why the Texas panhandle stops there.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-texas-1896",
+    "name": "United States v. Texas (Greer County)",
+    "date": "1896-03-16",
+    "type": "court_case",
+    "summary": "Adams–Onís named the Red River, but the river splits into two forks. The Supreme Court ruled that the Prairie Dog Town Fork, not the North Fork, was the main channel, so Greer County, about 1.5 million acres, belonged to Oklahoma Territory and not to Texas.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "neutral-ground-1806",
+    "name": "Neutral Ground agreement",
+    "date": "1806-11-05",
+    "type": "compact",
+    "summary": "A local truce between General James Wilkinson and Lieutenant Colonel Simón de Herrera. Neither the United States nor Spain would station troops between the Arroyo Hondo and the Sabine River. The strip stayed lawless until the Adams–Onís Treaty took effect.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "texas-v-louisiana-1973",
+    "name": "Texas v. Louisiana",
+    "date": "1973-03-05",
+    "type": "court_case",
+    "summary": "The Supreme Court set the Texas–Louisiana boundary at the middle of the Sabine River, Sabine Lake and Sabine Pass, rejecting Louisiana's claim to the whole waterway.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "red-river-compact-2000",
+    "name": "Red River Boundary Compact",
+    "date": "2000-08-31",
+    "type": "compact",
+    "summary": "Texas and Oklahoma agreed that their boundary is the vegetation line along the south bank of the Red River. Congress approved the compact, ending a century of disputes over the moving bank.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "penn-v-baltimore-1750",
+    "name": "Penn v. Lord Baltimore",
+    "date": "1750-05-15",
+    "type": "court_case",
+    "summary": "Lord Chancellor Hardwicke enforced the 1732 agreement between the Penns and Lord Baltimore. The line would run along a parallel 15 miles south of Philadelphia, which led to the Mason–Dixon survey.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "mason-gorges-division-1629",
+    "name": "Mason–Gorges division",
+    "date": "1629-11-07",
+    "type": "charter",
+    "summary": "John Mason and Ferdinando Gorges split their joint grant at the Piscataqua River. Mason's half became New Hampshire, and Gorges's half became the Province of Maine.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nh-maine-line-1740",
+    "name": "Royal boundary decision for New Hampshire",
+    "date": "1740-04-09",
+    "type": "court_case",
+    "summary": "George II's Privy Council settled New Hampshire's boundaries with Massachusetts, which then governed Maine. In the south it set a line three miles north of the Merrimack, then due west. In the east it confirmed the Piscataqua and Salmon Falls rivers, then a line running north, two degrees westerly. New Hampshire got far more land than it had asked for.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "new-hampshire-v-maine-1976",
+    "name": "New Hampshire v. Maine",
+    "date": "1977-10-03",
+    "type": "court_case",
+    "summary": "Over the 1976–77 cases, the Supreme Court entered a consent decree, based on the 1740 royal order, that set the boundary in Portsmouth Harbor and offshore. In 2001, when New Hampshire tried to claim the Portsmouth Naval Shipyard, the court held that judicial estoppel barred the claim.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "maine-statehood-1820",
+    "name": "Maine statehood (Missouri Compromise)",
+    "date": "1820-03-15",
+    "type": "act",
+    "summary": "Maine split from Massachusetts and was admitted as a free state, paired with Missouri as a slave state, which kept the balance in the Senate.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "order-in-council-1764",
+    "name": "Order in Council of 1764",
+    "date": "1764-07-20",
+    "type": "court_case",
+    "summary": "The Privy Council declared the 'western banks' of the Connecticut River to be the boundary between New Hampshire and New York. That put the 'New Hampshire Grants' under New York and set off the conflict that created Vermont.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "vermont-statehood-1791",
+    "name": "Vermont statehood",
+    "date": "1791-03-04",
+    "type": "act",
+    "summary": "After 14 years as an independent republic, Vermont was admitted as the 14th state. New York had given up its claims the year before in return for $30,000.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "vermont-v-new-hampshire-1933",
+    "name": "Vermont v. New Hampshire",
+    "date": "1933-05-29",
+    "type": "court_case",
+    "summary": "The Supreme Court set the boundary at the low-water mark on the western (Vermont) bank of the Connecticut River, following the 1764 order. The river belongs to New Hampshire.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "massachusetts-bay-charter-1629",
+    "name": "Massachusetts Bay Charter",
+    "date": "1629-03-04",
+    "type": "charter",
+    "summary": "Granted land from three miles south of the Charles River to three miles north of the Merrimack, 'from sea to sea'. Its drafters thought the Merrimack ran east–west.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ny-vt-line-1790",
+    "name": "New York–Vermont settlement",
+    "date": "1790-10-07",
+    "type": "compact",
+    "summary": "New York's commissioners accepted Vermont's independence and boundaries (the western lines of the old Wentworth grants, the Poultney River and the deepest channel of Lake Champlain) in return for $30,000.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ct-ny-agreement-1683",
+    "name": "Connecticut–New York agreement",
+    "date": "1683-11-28",
+    "type": "compact",
+    "summary": "Set the line about 20 miles east of the Hudson. Connecticut kept the coastal towns of Greenwich and Stamford, and gave New York 'the Oblong', a strip of equal area, in return.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ma-ny-agreement-1773",
+    "name": "Massachusetts–New York boundary agreement",
+    "date": "1773-05",
+    "type": "compact",
+    "summary": "Commissioners agreed on a line about 20 miles east of the Hudson, signed by the governors at Hartford in May 1773. The line was never marked under that agreement. A final agreement was completed in July 1787.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "treaty-of-hartford-1786",
+    "name": "Treaty of Hartford (1786)",
+    "date": "1786-12-16",
+    "type": "compact",
+    "summary": "Massachusetts gave up its claim to govern western New York and in return got the right to sell about six million acres there. This led to the Phelps and Gorham Purchase.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "boston-corner-cession-1855",
+    "name": "Boston Corner cession",
+    "date": "1855-01-03",
+    "type": "act",
+    "summary": "Massachusetts agreed in May 1853 to give the isolated Boston Corner triangle west of the Taconics to New York, which accepted in July 1853. Before Congress acted, an illegal prizefight was held there in October 1853. Congress confirmed the transfer on January 3, 1855.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "woodward-saffery-survey-1642",
+    "name": "Woodward and Saffery survey",
+    "date": "1642",
+    "type": "survey",
+    "summary": "Nathaniel Woodward and Solomon Saffery marked Massachusetts' southern line. They placed it several miles too far south, which caused later disputes with Connecticut and Rhode Island.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ct-ma-settlement-1804",
+    "name": "Connecticut–Massachusetts settlement",
+    "date": "1804",
+    "type": "compact",
+    "summary": "Commissioners appointed in 1793 settled the boundary in 1804. Massachusetts recognized Connecticut's control of Enfield, Suffield, Somers and Woodstock, and the land around the Congamond Lakes was split, which left the Southwick Jog in Massachusetts.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "rhode-island-charter-1663",
+    "name": "Rhode Island Royal Charter",
+    "date": "1663-07-08",
+    "type": "charter",
+    "summary": "John Clarke obtained it from Charles II. It set Rhode Island's western line at the Pawcatuck River and its eastern line three miles east of Narragansett Bay, which conflicted with Connecticut's 1662 charter and with Plymouth and Massachusetts.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "rhode-island-v-massachusetts-1846",
+    "name": "Rhode Island v. Massachusetts",
+    "date": "1846",
+    "type": "court_case",
+    "summary": "One of the Supreme Court's first disputes between two states. In 1838 the court ruled it could hear the case. In 1846 it decided for Massachusetts and kept the old northern line.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "royal-decision-1746",
+    "name": "Royal decision on Rhode Island's eastern boundary",
+    "date": "1746-05-28",
+    "type": "court_case",
+    "summary": "The king in council moved Bristol, Tiverton, Little Compton, Warren and Cumberland from Massachusetts to Rhode Island.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ma-ri-exchange-1862",
+    "name": "Massachusetts–Rhode Island land exchange",
+    "date": "1862-03-01",
+    "type": "compact",
+    "summary": "After both states filed suit in 1852, the Supreme Court had engineers mark a new eastern line. Its decree took effect in March 1862. Rhode Island received western Seekonk (now East Providence) and Pawtucket east of the Blackstone, and Massachusetts received about 11 square miles extending Fall River south.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ct-ri-agreement-1703",
+    "name": "Connecticut–Rhode Island agreement",
+    "date": "1703-05-12",
+    "type": "compact",
+    "summary": "The two colonies agreed that the boundary would run up the Pawcatuck to the Ashaway River, then to the corner of an old land purchase, then due north to Massachusetts. The line was marked with stone heaps in 1728, re-surveyed in 1839–40, and its monuments were confirmed by a commission report in 1941.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "treaty-of-hartford-1650",
+    "name": "Treaty of Hartford (1650)",
+    "date": "1650-09-19",
+    "type": "treaty",
+    "summary": "Peter Stuyvesant of New Netherland and the New England colonies agreed on a provisional line between Dutch and English claims near Greenwich.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "oblong-survey-1731",
+    "name": "Survey of the Oblong",
+    "date": "1731-05-14",
+    "type": "survey",
+    "summary": "Marked the final Connecticut–New York line, including the Oblong, the strip of about 61,000 acres Connecticut gave New York in exchange for keeping its coastal panhandle.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nj-ny-compact-1834",
+    "name": "New Jersey–New York compact",
+    "date": "1834-06-28",
+    "type": "compact",
+    "summary": "Set the boundary in the middle of the Hudson, the bay and the kills. New York has authority over the water and its islands, and New Jersey owns the land under the water on its side.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "new-jersey-v-new-york-1998",
+    "name": "New Jersey v. New York (Ellis Island)",
+    "date": "1998-05-26",
+    "type": "court_case",
+    "summary": "The Supreme Court ruled that the land added to Ellis Island by fill after 1834 belongs to New Jersey. About 22.8 of the island's roughly 27.5 acres went to New Jersey, and New York kept about 4.7 acres, including the original island.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nj-ny-boundary-commission-1769",
+    "name": "New Jersey–New York boundary commission",
+    "date": "1769-10-07",
+    "type": "court_case",
+    "summary": "A royal commission created on October 7, 1769 ended decades of conflict with a straight line from the Hudson at 41° N to the Delaware at about 41°21′ N, at the mouth of the Neversink. The legislatures ratified it in 1772, the king approved it in 1773, and 48 mile stones were set in 1774.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ny-pa-survey-1787",
+    "name": "New York–Pennsylvania boundary survey",
+    "date": "1787",
+    "type": "survey",
+    "summary": "Survey crews including Andrew Ellicott ran the 42nd parallel from the Delaware River west to Lake Erie, with a stone marker every mile.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "erie-triangle-purchase-1792",
+    "name": "Erie Triangle purchase",
+    "date": "1792-03-03",
+    "type": "act",
+    "summary": "After New York and Massachusetts gave up their claims, Pennsylvania bought the triangle of about 202,000 acres from the federal government for $151,640.25 (75 cents an acre). The deed is dated March 3, 1792. It gave the state its only Great Lakes harbor, at Erie.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nj-pa-compact-1783",
+    "name": "New Jersey–Pennsylvania compact",
+    "date": "1783-04-26",
+    "type": "compact",
+    "summary": "Gave each state jurisdiction over the Delaware River up to the middle of the channel, divided the river's islands between the two states, and kept the river open to both.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "treaty-of-paris-1783",
+    "name": "Treaty of Paris",
+    "date": "1783-09-03",
+    "type": "treaty",
+    "summary": "Ended the Revolutionary War. It described the boundary with British North America in words (the St. Croix River, the 'highlands', the 45th parallel and the middle of the Great Lakes) based on inaccurate maps, which led to 60 years of disputes.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "webster-ashburton-1842",
+    "name": "Webster–Ashburton Treaty",
+    "date": "1842-08-09",
+    "type": "treaty",
+    "summary": "Settled the Maine–New Brunswick dispute that had led to the Aroostook War. It kept the old, inaccurate survey of the 45th parallel and fixed the boundary from Lake Superior to Lake of the Woods.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "netherlands-arbitration-1831",
+    "name": "King of the Netherlands' award",
+    "date": "1831-01-10",
+    "type": "court_case",
+    "summary": "King William I, acting as arbitrator, said the 1783 'highlands' couldn't be found on the ground and proposed splitting the land. The United States rejected the award.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "jay-treaty-1794",
+    "name": "Jay Treaty",
+    "date": "1794-11-19",
+    "type": "treaty",
+    "summary": "Set up joint commissions to settle disputes left by the 1783 treaty. In 1798 the St. Croix commission identified the Schoodic as the true St. Croix by finding the remains of Champlain's 1604 settlement.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "royal-proclamation-1763",
+    "name": "Royal Proclamation of 1763",
+    "date": "1763-10-07",
+    "type": "act",
+    "summary": "Created the Province of Quebec, with its southern boundary at the 45th parallel, and reserved lands west of the Appalachians for Native nations.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "valentine-collins-survey-1774",
+    "name": "Valentine–Collins survey",
+    "date": "1774",
+    "type": "survey",
+    "summary": "Thomas Valentine and John Collins marked the 45th parallel from the St. Lawrence to the Connecticut River between 1771 and 1774. Their line lies up to about a mile north of the true parallel, and it still serves as the boundary.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "treaty-of-ghent-1814",
+    "name": "Treaty of Ghent",
+    "date": "1814-12-24",
+    "type": "treaty",
+    "summary": "Ended the War of 1812, restored the borders from before the war, and set up commissions to settle the boundary through the St. Lawrence, the Great Lakes and Maine.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "boundary-commission-1822",
+    "name": "Ghent Article VI boundary commission",
+    "date": "1822-06-18",
+    "type": "survey",
+    "summary": "The commissioners divided the islands of the St. Lawrence, the Niagara and the lower Great Lakes between the United States and British North America.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "duke-of-york-deeds-1682",
+    "name": "Duke of York's deeds to William Penn",
+    "date": "1682-08-24",
+    "type": "charter",
+    "summary": "The Duke of York gave Penn the 'Three Lower Counties' on the Delaware, which became Delaware. The grant included the land within a 12-mile circle around New Castle.",
+    "verify": "Date of the deeds (August 24, 1682).",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "new-jersey-v-delaware-1934",
+    "name": "New Jersey v. Delaware (1934)",
+    "date": "1934-02-05",
+    "type": "court_case",
+    "summary": "Held that within the Twelve-Mile Circle, Delaware's boundary runs to the low-water mark on the New Jersey shore. Below the circle, the boundary follows the middle of the main shipping channel.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "new-jersey-v-delaware-2008",
+    "name": "New Jersey v. Delaware (2008)",
+    "date": "2008-03-31",
+    "type": "court_case",
+    "summary": "Held that Delaware could use its coastal zoning laws to block a natural gas terminal pier that New Jersey had approved, because the pier would reach into Delaware's part of the river.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "residence-act-1790",
+    "name": "Residence Act",
+    "date": "1790-07-16",
+    "type": "act",
+    "summary": "Placed the permanent capital on the Potomac in a district of up to ten miles square, chosen by the President, on land ceded by Maryland and Virginia.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "alexandria-retrocession-1846",
+    "name": "Retrocession of Alexandria",
+    "date": "1846-07-09",
+    "type": "act",
+    "summary": "Congress returned the part of the District of Columbia south of the Potomac (Alexandria and today's Arlington) to Virginia.",
+    "verify": "The role of the slave trade in the decision.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "mount-vernon-compact-1785",
+    "name": "Mount Vernon Compact",
+    "date": "1785-03-28",
+    "type": "compact",
+    "summary": "An agreement between Maryland and Virginia, negotiated at Washington's home, on navigation, fishing and trade on the Potomac and the Chesapeake.",
+    "verify": "That it led to the Annapolis Convention.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "black-jenkins-award-1877",
+    "name": "Black–Jenkins award",
+    "date": "1877-01-16",
+    "type": "court_case",
+    "summary": "An arbitration that set the Maryland–Virginia line in Chesapeake Bay, in Pocomoke Sound and on the Potomac, where it runs along the low-water mark on the Virginia shore.",
+    "verify": "The date and the scope of the award.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "virginia-v-maryland-2003",
+    "name": "Virginia v. Maryland",
+    "date": "2003-12-09",
+    "type": "court_case",
+    "summary": "Held that Virginia can withdraw water from the Potomac and build structures out from its shore without Maryland's permission.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "scarborough-calvert-line-1668",
+    "name": "Scarborough–Calvert line",
+    "date": "1668",
+    "type": "survey",
+    "summary": "Edmund Scarborough of Virginia and Philip Calvert of Maryland marked the line across the Delmarva Peninsula from Watkins Point to the Atlantic.",
+    "verify": "The date and the people involved.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "fairfax-stone-1746",
+    "name": "Fairfax Stone",
+    "date": "1746-10",
+    "type": "survey",
+    "summary": "Surveyors for Lord Fairfax marked the source of the Potomac's North Branch, the western limit of his Northern Neck grant. It became the anchor point for the Maryland–West Virginia line.",
+    "verify": "The date and the surveyors' names.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "maryland-v-west-virginia-1910",
+    "name": "Maryland v. West Virginia",
+    "date": "1910-02-21",
+    "type": "court_case",
+    "summary": "Confirmed the Deakins line north from the Fairfax Stone as the boundary, and the south bank of the North Branch of the Potomac.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "baltimore-agreement-1779",
+    "name": "Baltimore agreement (Pennsylvania–Virginia)",
+    "date": "1779-08-31",
+    "type": "compact",
+    "summary": "Virginia and Pennsylvania agreed to extend the Mason–Dixon line five degrees of longitude west of the Delaware, then run a meridian north. That ended Virginia's claim to the Pittsburgh area.",
+    "verify": "The date.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "virginia-cession-1784",
+    "name": "Virginia cession of the Northwest",
+    "date": "1784-03-01",
+    "type": "act",
+    "summary": "Virginia gave the United States its claims northwest of the Ohio River, keeping the river itself. The land became the Northwest Territory.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "kentucky-statehood-1792",
+    "name": "Kentucky statehood",
+    "date": "1792-06-01",
+    "type": "act",
+    "summary": "Kentucky, separated from Virginia under Virginia's 1789 act, became the 15th state, with the old Kentucky County boundaries.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "carolina-charter-1665",
+    "name": "Second Carolina Charter",
+    "date": "1665-06-30",
+    "type": "charter",
+    "summary": "Expanded the 1663 grant to the Lords Proprietors, moving Carolina's northern edge from 36° to 36°30′ N.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "dividing-line-1728",
+    "name": "Virginia–North Carolina dividing line survey",
+    "date": "1728",
+    "type": "survey",
+    "summary": "A joint commission led by William Byrd II ran 36°30′ west from the coast through the Great Dismal Swamp. It was extended in 1749 by Joshua Fry and Peter Jefferson.",
+    "verify": "How far the 1728 survey reached; the 1749 extension.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "walker-line-1780",
+    "name": "Walker Line",
+    "date": "1780",
+    "type": "survey",
+    "summary": "Thomas Walker's 1779–80 extension of 36°30′ to the west. It drifted north and became the Kentucky–Tennessee line east of the Tennessee River.",
+    "verify": "The amount of drift.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "tennessee-v-virginia-1893",
+    "name": "Virginia v. Tennessee",
+    "date": "1893-04-03",
+    "type": "court_case",
+    "summary": "Upheld the boundary line agreed to in 1803, even though it doesn't follow 36°30′.",
+    "verify": "The case caption (Virginia v. Tennessee, 148 U.S. 503) and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ky-tn-compact-1820",
+    "name": "Kentucky–Tennessee boundary settlement",
+    "date": "1820-02-02",
+    "type": "compact",
+    "summary": "Kentucky accepted the Walker Line east of the Tennessee River, and the two states used the true 36°30′ west of the river.",
+    "verify": "The date and terms.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "jackson-purchase-1818",
+    "name": "Jackson Purchase (Treaty of Old Town)",
+    "date": "1818-10-19",
+    "type": "treaty",
+    "summary": "Andrew Jackson and Isaac Shelby negotiated the Chickasaw cession of land between the Tennessee and Mississippi rivers, now western Kentucky and western Tennessee.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nc-cession-1789",
+    "name": "North Carolina cession",
+    "date": "1789-12",
+    "type": "act",
+    "summary": "North Carolina ceded its land west of the Appalachian crest to the United States. The cession described the boundary along the mountain ridges.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "southwest-territory-1790",
+    "name": "Southwest Territory",
+    "date": "1790-05-26",
+    "type": "act",
+    "summary": "Organized the North Carolina cession as the Territory South of the River Ohio, which became Tennessee in 1796.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nc-sc-survey-1737",
+    "name": "North Carolina–South Carolina survey (1735–37)",
+    "date": "1737",
+    "type": "survey",
+    "summary": "Ran the line northwest from the coast. It stopped short of the intended 35th parallel.",
+    "verify": "Where it started and ended.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nc-sc-survey-1764",
+    "name": "North Carolina–South Carolina survey (1764)",
+    "date": "1764",
+    "type": "survey",
+    "summary": "Extended the line due west from the 1737 endpoint toward the Catawba lands.",
+    "verify": "The date.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nc-sc-survey-1772",
+    "name": "North Carolina–South Carolina survey (1772)",
+    "date": "1772",
+    "type": "survey",
+    "summary": "Ran the line around the Catawba lands and then west toward the mountains.",
+    "verify": "The date and route.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nc-sc-survey-1815",
+    "name": "North Carolina–South Carolina mountain survey",
+    "date": "1815",
+    "type": "survey",
+    "summary": "Completed the western section along the ridges to the 35th parallel at Ellicott Rock.",
+    "verify": "The dates (1813–15).",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "georgia-charter-1732",
+    "name": "Georgia Charter",
+    "date": "1732-06-09",
+    "type": "charter",
+    "summary": "Granted James Oglethorpe's trustees the land between the Savannah and Altamaha rivers, west to the 'South Seas'.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "treaty-of-beaufort-1787",
+    "name": "Treaty of Beaufort",
+    "date": "1787-04-28",
+    "type": "compact",
+    "summary": "Georgia and South Carolina agreed that the Savannah, Tugaloo and Chattooga rivers would be their boundary.",
+    "verify": "The date and terms.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "georgia-v-south-carolina-1990",
+    "name": "Georgia v. South Carolina",
+    "date": "1990-06-25",
+    "type": "court_case",
+    "summary": "The Supreme Court settled the boundary through the Savannah River's islands and out to sea, applying the Treaty of Beaufort.",
+    "verify": "The holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "georgia-cession-1802",
+    "name": "Georgia cession",
+    "date": "1802-04-24",
+    "type": "compact",
+    "summary": "Georgia gave the United States its land west of the Chattahoochee (today's Alabama and Mississippi) in return for $1.25 million and a promise to remove the Creek and Cherokee from Georgia. The deal confirmed 35° N as Georgia's northern edge.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ellicott-survey-1811",
+    "name": "Ellicott's 35th-parallel survey",
+    "date": "1811",
+    "type": "survey",
+    "summary": "Andrew Ellicott located 35° N on the Chattooga River for Georgia, ending the Walton War with a finding for North Carolina.",
+    "verify": "The date and outcome.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ga-tn-survey-1818",
+    "name": "Georgia–Tennessee survey",
+    "date": "1818",
+    "type": "survey",
+    "summary": "James Camak and others marked the 35th parallel. Their line runs about a mile south of the true parallel.",
+    "verify": "The people, the date and the size of the error.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ohio-v-kentucky-1980",
+    "name": "Ohio v. Kentucky",
+    "date": "1980-03-03",
+    "type": "court_case",
+    "summary": "Held that the Ohio–Kentucky boundary is the low-water mark on the Ohio River's north shore as it was in 1792, not the modern one.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "indiana-v-kentucky-1890",
+    "name": "Indiana v. Kentucky",
+    "date": "1890-05-19",
+    "type": "court_case",
+    "summary": "Held that Green River Island stayed part of Kentucky after the river channel north of it filled in and joined it to Indiana's shore.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "illinois-v-kentucky-1991",
+    "name": "Illinois v. Kentucky",
+    "date": "1991-06-27",
+    "type": "court_case",
+    "summary": "Confirmed the 1792 low-water mark on the north shore of the Ohio as the Illinois–Kentucky boundary.",
+    "verify": "The holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ohio-enabling-act-1802",
+    "name": "Ohio Enabling Act",
+    "date": "1802-04-30",
+    "type": "act",
+    "summary": "Set Ohio's boundaries, including the western line due north from the mouth of the Great Miami River.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "indiana-enabling-act-1816",
+    "name": "Indiana Enabling Act",
+    "date": "1816-04-19",
+    "type": "act",
+    "summary": "Set Indiana's boundaries, including moving the northern line 10 miles north of Lake Michigan's southern tip and running the western line up the Wabash, then due north.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "illinois-enabling-act-1818",
+    "name": "Illinois Enabling Act",
+    "date": "1818-04-18",
+    "type": "act",
+    "summary": "Set Illinois' boundaries. Nathaniel Pope's amendment moved the northern line to 42°30′, which took in Chicago and the Lake Michigan shore.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "wisconsin-territory-1836",
+    "name": "Wisconsin Territory Organic Act",
+    "date": "1836-04-20",
+    "type": "act",
+    "summary": "Created Wisconsin Territory from the land west of Michigan. The territory reached across the Mississippi, and its line with Michigan ran along the Montreal and Menominee rivers.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "wisconsin-v-michigan-1926",
+    "name": "Wisconsin v. Michigan",
+    "date": "1926-03-01",
+    "type": "court_case",
+    "summary": "The first of several Supreme Court decisions (1926–36) on the Wisconsin–Michigan line, covering the Montreal River branches, the Lac Vieux Desert section and the water line through Green Bay.",
+    "verify": "The dates and scope of each decision.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "cram-survey-1841",
+    "name": "Cram's Michigan–Wisconsin survey",
+    "date": "1841",
+    "type": "survey",
+    "summary": "Captain Thomas Cram of the Army Topographical Engineers surveyed the line between the Montreal and Menominee rivers and found that the land didn't match the 1836 description.",
+    "verify": "The dates (1840–41) and what he found.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "louisiana-purchase-1803",
+    "name": "Louisiana Purchase",
+    "date": "1803-04-30",
+    "type": "treaty",
+    "summary": "The United States bought France's claim to the Mississippi basin west of the river, doubling the country's size. Its western and southern limits were left undefined.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "missouri-statehood-1821",
+    "name": "Missouri statehood",
+    "date": "1821-08-10",
+    "type": "act",
+    "summary": "Under the Missouri Compromise, Missouri was admitted as a slave state. Its 1820 constitution described the state's boundaries, including the disputed northern line.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "iowa-statehood-1846",
+    "name": "Iowa statehood",
+    "date": "1846-12-28",
+    "type": "act",
+    "summary": "Admitted Iowa with the Mississippi and Missouri rivers as its eastern and western edges and 43°30′ on the north, after its voters had twice rejected a smaller state.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "iowa-v-illinois-1893",
+    "name": "Iowa v. Illinois",
+    "date": "1893-01-03",
+    "type": "court_case",
+    "summary": "Held that the boundary on a navigable river is the middle of its main navigable channel, not the geographic middle of the river.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "iowa-territory-1838",
+    "name": "Iowa Territory Organic Act",
+    "date": "1838-06-12",
+    "type": "act",
+    "summary": "Split the part of Wisconsin Territory west of the Mississippi off as Iowa Territory, effective July 4, 1838.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "wisconsin-enabling-act-1846",
+    "name": "Wisconsin Enabling Act",
+    "date": "1846-08-06",
+    "type": "act",
+    "summary": "Set Wisconsin's western boundary along the St. Louis River, a line south to the St. Croix, the St. Croix and the Mississippi.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "wisconsin-statehood-1848",
+    "name": "Wisconsin statehood",
+    "date": "1848-05-29",
+    "type": "act",
+    "summary": "Admitted Wisconsin with the St. Croix boundary. Settlers west of it, around Stillwater, were left outside any state.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "minnesota-territory-1849",
+    "name": "Minnesota Territory Organic Act",
+    "date": "1849-03-03",
+    "type": "act",
+    "summary": "Organized the land between Wisconsin and the Missouri River, north of Iowa, as Minnesota Territory.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "sullivan-survey-1816",
+    "name": "Sullivan survey",
+    "date": "1816",
+    "type": "survey",
+    "summary": "John C. Sullivan surveyed the northern edge of the 1808 Osage cession. The Supreme Court adopted his line in 1849 as the Missouri–Iowa boundary.",
+    "verify": "The date and purpose.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "missouri-v-iowa-1849",
+    "name": "Missouri v. Iowa",
+    "date": "1849-02-13",
+    "type": "court_case",
+    "summary": "Ended the 'Honey War' by adopting the Sullivan line as the Missouri–Iowa boundary.",
+    "verify": "The date.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "missouri-v-kentucky-1871",
+    "name": "Missouri v. Kentucky",
+    "date": "1871",
+    "type": "court_case",
+    "summary": "Held that Wolf Island in the Mississippi belongs to Kentucky.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "alabama-v-georgia-1860",
+    "name": "Alabama v. Georgia",
+    "date": "1860",
+    "type": "court_case",
+    "summary": "Held that the Alabama–Georgia boundary along the Chattahoochee runs along the river's western bank, so the river belongs to Georgia.",
+    "verify": "The year (decided in the December 1859 term) and exact holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "pinckneys-treaty-1795",
+    "name": "Pinckney's Treaty (Treaty of San Lorenzo)",
+    "date": "1795-10-27",
+    "type": "treaty",
+    "summary": "Spain accepted 31° N as the boundary of West Florida and a line east from the Chattahoochee–Flint confluence to the St. Marys as East Florida's border. It also opened the Mississippi to American shipping.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ellicott-survey-1800",
+    "name": "Ellicott's southern boundary survey",
+    "date": "1800",
+    "type": "survey",
+    "summary": "Andrew Ellicott and Spanish commissioners surveyed the 31st parallel east from the Mississippi from 1798 to 1800. Ellicott's work east of the Chattahoochee was cut short.",
+    "verify": "The dates, and how far the survey got.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "west-florida-annexation-1812",
+    "name": "Annexation of West Florida",
+    "date": "1812-05-14",
+    "type": "act",
+    "summary": "After the 1810 West Florida revolt, the United States annexed the land between the Mississippi and the Perdido in stages. The Pearl River area went to Louisiana in 1812, and the Mobile district to Mississippi Territory in 1812–13.",
+    "verify": "The sequence and dates of the annexation.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "florida-v-georgia-1855",
+    "name": "Florida v. Georgia",
+    "date": "1855",
+    "type": "court_case",
+    "summary": "Florida's Supreme Court suit over which survey line, and which source of the St. Marys, fixed its border with Georgia.",
+    "verify": "The year, the holding, and whether the case ever reached a final judgment.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "fl-ga-survey-1859",
+    "name": "Orr–Whitner survey",
+    "date": "1859",
+    "type": "survey",
+    "summary": "A joint survey by Gustavus Orr and B. F. Whitner of the line from the Chattahoochee–Flint confluence to the St. Marys source. It was later accepted as the boundary.",
+    "verify": "The names, the date, and when both states accepted it.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "mississippi-enabling-act-1817",
+    "name": "Mississippi Enabling Act",
+    "date": "1817-03-01",
+    "type": "act",
+    "summary": "Divided the Mississippi Territory and set the new state's eastern line from the mouth of Bear Creek to Washington County, then due south to the Gulf. Mississippi became a state on December 10, 1817.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "orleans-territory-1804",
+    "name": "Act dividing the Louisiana Purchase",
+    "date": "1804-03-26",
+    "type": "act",
+    "summary": "Split the Purchase into the Territory of Orleans, south of 33° N, and the District of Louisiana to the north.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "choctaw-treaty-1825",
+    "name": "Treaty of Washington with the Choctaw",
+    "date": "1825-01-20",
+    "type": "treaty",
+    "summary": "Moved Arkansas Territory's western line back east to a line running due south from Fort Smith to the Red River.",
+    "verify": "The terms.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "arkansas-territory-1819",
+    "name": "Arkansas Territory Organic Act",
+    "date": "1819-03-02",
+    "type": "act",
+    "summary": "Created Arkansas Territory from the part of Missouri Territory south of 36°30′.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "cherokee-treaty-1828",
+    "name": "Treaty with the Western Cherokee",
+    "date": "1828-05-06",
+    "type": "treaty",
+    "summary": "The Arkansas Cherokee agreed to move west of a line from Fort Smith to the southwest corner of Missouri, which set Arkansas' northwestern line.",
+    "verify": "The terms.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "arkansas-statehood-1836",
+    "name": "Arkansas statehood",
+    "date": "1836-06-15",
+    "type": "act",
+    "summary": "Admitted Arkansas as a slave state, paired with Michigan (admitted in 1837).",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "arkansas-v-tennessee-1918",
+    "name": "Arkansas v. Tennessee",
+    "date": "1918-03-04",
+    "type": "court_case",
+    "summary": "Held that when the Mississippi changes course suddenly (avulsion), the boundary stays in the old channel.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "platte-purchase-1837",
+    "name": "Platte Purchase",
+    "date": "1837-03-28",
+    "type": "act",
+    "summary": "After treaties with the Ioway, Sac and Fox and others in 1836, Missouri's northwest corner was extended west to the Missouri River. A presidential proclamation completed the addition in 1837.",
+    "verify": "The dates of the treaties and the proclamation.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nebraska-statehood-1867",
+    "name": "Nebraska statehood",
+    "date": "1867-03-01",
+    "type": "act",
+    "summary": "Admitted Nebraska, after a veto override, with the Missouri River on the east and its territory lines elsewhere.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "kansas-nebraska-act-1854",
+    "name": "Kansas–Nebraska Act",
+    "date": "1854-05-30",
+    "type": "act",
+    "summary": "Organized Kansas and Nebraska territories, divided at 40° N, and repealed the Missouri Compromise's ban on slavery, leaving it to settlers to decide.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "kansas-statehood-1861",
+    "name": "Kansas statehood",
+    "date": "1861-01-29",
+    "type": "act",
+    "summary": "Admitted Kansas as a free state, with its western line cut back from the Rockies to 25° west of Washington.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nebraska-v-iowa-1892",
+    "name": "Nebraska v. Iowa",
+    "date": "1892-02-29",
+    "type": "court_case",
+    "summary": "Held that a boundary river's gradual shifts (accretion) move the line, but a sudden change of course (avulsion) doesn't. Carter Lake stayed in Iowa as a result.",
+    "verify": "The date.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "iowa-nebraska-compact-1943",
+    "name": "Iowa–Nebraska Boundary Compact",
+    "date": "1943",
+    "type": "compact",
+    "summary": "Fixed the Iowa–Nebraska line along the Missouri River's channel as stabilized by the Corps of Engineers.",
+    "verify": "The year and terms.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "minnesota-enabling-act-1857",
+    "name": "Minnesota Enabling Act",
+    "date": "1857-02-26",
+    "type": "act",
+    "summary": "Set Minnesota's western line along the Red River, the Bois de Sioux, Lake Traverse and Big Stone Lake, then a line due south to Iowa. Minnesota became a state on May 11, 1858.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "enabling-act-1889",
+    "name": "Enabling Act of 1889 (Omnibus Bill)",
+    "date": "1889-02-22",
+    "type": "act",
+    "summary": "Provided for statehood for North and South Dakota, Montana and Washington, and divided Dakota Territory in two. The Dakotas were admitted on November 2, 1889.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "dakota-territory-1861",
+    "name": "Dakota Territory Organic Act",
+    "date": "1861-03-02",
+    "type": "act",
+    "summary": "Organized Dakota Territory from the remains of Minnesota and Nebraska territories, with 43° N and the Keya Paha and Niobrara rivers as its line with Nebraska.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nebraska-boundary-1882",
+    "name": "Act extending Nebraska's northern boundary",
+    "date": "1882-03-28",
+    "type": "act",
+    "summary": "Moved the land between the Keya Paha/Niobrara rivers and 43° N from Dakota Territory to Nebraska.",
+    "verify": "The date and the area covered.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "montana-territory-1864",
+    "name": "Montana Territory Organic Act",
+    "date": "1864-05-26",
+    "type": "act",
+    "summary": "Split Montana from Idaho Territory along the Bitterroot Range and the Continental Divide, then 39° west of Washington, with 27° west of Washington as its eastern line.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "wyoming-territory-1868",
+    "name": "Wyoming Territory Organic Act",
+    "date": "1868-07-25",
+    "type": "act",
+    "summary": "Created Wyoming as a rectangle: 41°–45° N, and 27°–34° west of Washington.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "fort-laramie-treaty-1868",
+    "name": "Treaty of Fort Laramie (1868)",
+    "date": "1868-04-29",
+    "type": "treaty",
+    "summary": "Set aside the Great Sioux Reservation, including the Black Hills. The United States took the Black Hills in 1877, and the Supreme Court found that taking illegal in 1980.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "colorado-territory-1861",
+    "name": "Colorado Territory Organic Act",
+    "date": "1861-02-28",
+    "type": "act",
+    "summary": "Created Colorado as a rectangle: 37°–41° N, and 25°–32° west of Washington.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "clark-survey-1859",
+    "name": "Clark's Texas–New Mexico survey",
+    "date": "1859",
+    "type": "survey",
+    "summary": "John H. Clark surveyed the 103rd meridian and the 32nd parallel. His meridian ended up west of the true line, and the surveyed line is the legal boundary.",
+    "verify": "The dates (1859–60) and the size of the error.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "new-mexico-v-texas-1927",
+    "name": "New Mexico v. Texas",
+    "date": "1927-04-11",
+    "type": "court_case",
+    "summary": "Fixed the New Mexico–Texas line near El Paso at the Rio Grande's 1850 channel.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "washington-territory-1853",
+    "name": "Washington Territory Organic Act",
+    "date": "1853-03-02",
+    "type": "act",
+    "summary": "Split the part of Oregon Territory north of the Columbia River, and north of 46° east of the river's bend, off as Washington Territory.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "arizona-territory-1863",
+    "name": "Arizona Organic Act",
+    "date": "1863-02-24",
+    "type": "act",
+    "summary": "Split New Mexico Territory along 32° west of Washington, creating Arizona Territory as a tall rectangle rather than a southern strip.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nevada-territory-1861",
+    "name": "Nevada Territory Organic Act",
+    "date": "1861-03-02",
+    "type": "act",
+    "summary": "Created Nevada Territory from western Utah Territory, with its eastern line at 39° west of Washington.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "nevada-expansion-1866",
+    "name": "Act enlarging Nevada",
+    "date": "1866-05-05",
+    "type": "act",
+    "summary": "Moved Nevada's eastern line from 38° to 37° west of Washington and added the land south of 37° and west of the Colorado. Nevada accepted the land in January 1867.",
+    "verify": "The earlier 1862 one-degree move; the acceptance date.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "california-statehood-1850",
+    "name": "California statehood",
+    "date": "1850-09-09",
+    "type": "act",
+    "summary": "Admitted California as a free state under the Compromise of 1850, with the boundaries in its 1849 constitution: 42° N, the 120th meridian, an oblique line to the Colorado, the Colorado, and the Mexican line.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "california-v-nevada-1980",
+    "name": "California v. Nevada",
+    "date": "1980-06-10",
+    "type": "court_case",
+    "summary": "Accepted the long-standing surveyed California–Nevada line as the boundary, not a recalculated one.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "von-schmidt-survey-1873",
+    "name": "Von Schmidt survey",
+    "date": "1873",
+    "type": "survey",
+    "summary": "A. W. von Schmidt surveyed the oblique California–Nevada line. It was later found to be off and replaced by the 1893–99 federal survey.",
+    "verify": "The dates and the size of the error.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "arizona-v-california-1963",
+    "name": "Arizona v. California",
+    "date": "1963-06-03",
+    "type": "court_case",
+    "summary": "Divided the lower Colorado River's water among Arizona, California and Nevada.",
+    "verify": "The date.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "anglo-russian-convention-1825",
+    "name": "Anglo-Russian Convention",
+    "date": "1825-02-28",
+    "type": "treaty",
+    "summary": "Set the boundary between Russian America and British North America along the panhandle's coastal mountains, then 141° W to the Arctic Ocean.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "alaska-purchase-1867",
+    "name": "Alaska Purchase",
+    "date": "1867-03-30",
+    "type": "treaty",
+    "summary": "Russia sold Alaska to the United States for $7.2 million, with the 1825 boundaries.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "alaska-boundary-tribunal-1903",
+    "name": "Alaska Boundary Tribunal",
+    "date": "1903-10-20",
+    "type": "court_case",
+    "summary": "An international tribunal settled the panhandle line, mostly in the United States' favor. Canada got no outlet to the sea at the heads of the inlets.",
+    "verify": "The makeup of the tribunal and the vote.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "treaty-of-guadalupe-hidalgo-1848",
+    "name": "Treaty of Guadalupe Hidalgo",
+    "date": "1848-02-02",
+    "type": "treaty",
+    "summary": "Ended the Mexican–American War. Mexico ceded California and the Southwest, and the boundary was set along the Rio Grande, the Gila and a line to the Pacific south of San Diego.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "gadsden-purchase-1853",
+    "name": "Gadsden Purchase",
+    "date": "1853-12-30",
+    "type": "treaty",
+    "summary": "The United States bought about 30,000 square miles south of the Gila for $10 million. The deal replaced the disputed 1848 line with straight lines and secured a southern railroad route.",
+    "verify": "The area and the ratification date (1854).",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "chamizal-convention-1963",
+    "name": "Chamizal Convention",
+    "date": "1963-08-29",
+    "type": "treaty",
+    "summary": "Settled the El Paso–Ciudad Juárez dispute over the Chamizal, created by the Rio Grande's shifting channel. The United States returned land to Mexico.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "boundary-treaty-1970",
+    "name": "Boundary Treaty of 1970",
+    "date": "1970-11-23",
+    "type": "treaty",
+    "summary": "Settled the remaining US–Mexico river disputes and set rules for how the boundary moves with the Rio Grande and the Colorado.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "new-mexico-v-colorado-1925",
+    "name": "New Mexico v. Colorado",
+    "date": "1925-11-16",
+    "type": "court_case",
+    "summary": "Upheld the surveyed 1868 Darling line as the Colorado–New Mexico boundary, even where it departs from the true 37th parallel.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "submerged-lands-act-1953",
+    "name": "Submerged Lands Act",
+    "date": "1953-05-22",
+    "type": "act",
+    "summary": "Gave coastal states the seabed out to 3 geographical (nautical) miles from the coast, or up to 3 marine leagues in the Gulf where a state's boundary already reached that far when it joined the Union. Great Lakes states got the lake bed out to the international boundary. It reversed the 1947 tidelands ruling.",
+    "verify": "The Great Lakes provision, and the standard for the 3-league claims.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-california-1947",
+    "name": "United States v. California",
+    "date": "1947-06-23",
+    "type": "court_case",
+    "summary": "Held that the federal government, not the states, controlled the seabed off the coast. This began the 'tidelands' fight over offshore oil.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-texas-1950",
+    "name": "United States v. Texas",
+    "date": "1950-06-05",
+    "type": "court_case",
+    "summary": "Applied the 1947 rule to Texas despite its history as an independent republic, making the tidelands a national political issue.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-louisiana-1960",
+    "name": "United States v. Louisiana (Gulf states)",
+    "date": "1960-05-31",
+    "type": "court_case",
+    "summary": "Under the Submerged Lands Act, gave Texas and Florida's Gulf coast 3 marine leagues, and Louisiana, Mississippi and Alabama 3 nautical miles.",
+    "verify": "The date, and whether Florida's case was decided separately the same day.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-maine-1975",
+    "name": "United States v. Maine",
+    "date": "1975-03-17",
+    "type": "court_case",
+    "summary": "Rejected the Atlantic states' claims, based on colonial charters, to the seabed beyond 3 miles.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-maine-1985",
+    "name": "United States v. Maine (Rhode Island and New York)",
+    "date": "1985-02-19",
+    "type": "court_case",
+    "summary": "Held that Long Island Sound and Block Island Sound form a juridical bay, so they are inland waters owned by the states.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-maine-1986",
+    "name": "United States v. Maine (Massachusetts)",
+    "date": "1986-02-25",
+    "type": "court_case",
+    "summary": "Held that Nantucket Sound is not historic inland water, so its middle is federal.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-louisiana-1985",
+    "name": "United States v. Louisiana (Mississippi Sound)",
+    "date": "1985-02-26",
+    "type": "court_case",
+    "summary": "Held that Mississippi Sound is historic inland water, so Mississippi's and Alabama's 3-mile limit is measured from the barrier islands.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-california-1965",
+    "name": "United States v. California (1965)",
+    "date": "1965-05-17",
+    "type": "court_case",
+    "summary": "Adopted the international definitions of bays and coastlines to fix California's seaward line, deciding which bays count as inland waters.",
+    "verify": "The date and which bays were included.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-alaska-1997",
+    "name": "United States v. Alaska",
+    "date": "1997-06-19",
+    "type": "court_case",
+    "summary": "Settled whether Alaska or the federal government owns submerged lands off the Arctic coast, including in the National Petroleum Reserve and the Arctic National Wildlife Refuge.",
+    "verify": "The date and the scope of the holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "alaska-v-us-2005",
+    "name": "Alaska v. United States",
+    "date": "2005-06-06",
+    "type": "court_case",
+    "summary": "Held that the submerged lands of Glacier Bay stayed federal, and settled how the Alexander Archipelago's waters are treated.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "new-hampshire-v-maine-2001",
+    "name": "New Hampshire v. Maine (2001)",
+    "date": "2001-05-29",
+    "type": "court_case",
+    "summary": "Under judicial estoppel, New Hampshire couldn't claim the Portsmouth Naval Shipyard island after taking the opposite position in 1976.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "gulf-of-maine-case-1984",
+    "name": "Gulf of Maine Case (ICJ)",
+    "date": "1984-10-12",
+    "type": "court_case",
+    "summary": "A chamber of the International Court of Justice drew the US–Canada maritime boundary in the Gulf of Maine, splitting Georges Bank.",
+    "verify": "The date.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "ct-ny-sound-agreement-1879",
+    "name": "Connecticut–New York boundary agreement (Long Island Sound)",
+    "date": "1879",
+    "type": "compact",
+    "summary": "Set the line between the two states through Long Island Sound. Congress approved it in 1881.",
+    "verify": "The dates and terms.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "rush-bagot-1817",
+    "name": "Rush–Bagot Agreement",
+    "date": "1817-04-28",
+    "type": "treaty",
+    "summary": "The United States and Britain limited their naval forces on the Great Lakes and Lake Champlain to a few small vessels, which demilitarized the lakes.",
+    "verify": "The date (exchange of notes, April 28–29, 1817).",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "chesapeake-bay-agreement-1983",
+    "name": "Chesapeake Bay Agreement",
+    "date": "1983-12-09",
+    "type": "compact",
+    "summary": "Maryland, Virginia, Pennsylvania, DC and the EPA agreed to cooperate on restoring the Chesapeake Bay.",
+    "verify": "The date and the parties.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "virginia-charter-1606",
+    "name": "First Charter of Virginia",
+    "date": "1606-04-10",
+    "type": "charter",
+    "summary": "James I chartered the Virginia Company to settle the Atlantic coast of North America, which led to Jamestown in 1607.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "florida-readmission-1868",
+    "name": "Florida's 1868 constitution and readmission",
+    "date": "1868-06-25",
+    "type": "act",
+    "summary": "Congress readmitted Florida under its 1868 constitution, whose boundary ran 3 marine leagues into the Gulf. That later gave Florida its wider Gulf waters.",
+    "verify": "The constitution's wording, and readmission under the Omnibus Act of June 25, 1868.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "oregon-beach-bill-1967",
+    "name": "Oregon Beach Bill",
+    "date": "1967-07-06",
+    "type": "act",
+    "summary": "An Oregon law that recognized public use of the dry sand beaches along the whole coast.",
+    "verify": "The date.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "alaska-statehood-1958",
+    "name": "Alaska Statehood Act",
+    "date": "1958-07-07",
+    "type": "act",
+    "summary": "Admitted Alaska as a state (January 3, 1959) and extended the Submerged Lands Act to it.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-ussr-maritime-boundary-1990",
+    "name": "US–USSR Maritime Boundary Agreement",
+    "date": "1990-06-01",
+    "type": "treaty",
+    "summary": "Drew the maritime boundary through the Bering Sea and Chukchi Sea along the 1867 line. The US Senate approved it in 1991; Russia has never ratified it, but both apply it.",
+    "verify": "Ratification status.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "newlands-resolution-1898",
+    "name": "Newlands Resolution",
+    "date": "1898-07-07",
+    "type": "act",
+    "summary": "Annexed the Republic of Hawaii to the United States by joint resolution of Congress, five years after the overthrow of the Hawaiian Kingdom.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "hawaii-admission-act-1959",
+    "name": "Hawaii Admission Act",
+    "date": "1959-03-18",
+    "type": "act",
+    "summary": "Admitted Hawaii as a state (August 21, 1959), made up of the islands of the territory except Midway, Palmyra and Johnston Atoll.",
+    "verify": "The list of excluded islands.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "wisconsin-v-illinois-1929",
+    "name": "Wisconsin v. Illinois",
+    "date": "1929-01-14",
+    "type": "court_case",
+    "summary": "The first of several decisions limiting how much Lake Michigan water Chicago could divert through its Sanitary and Ship Canal.",
+    "verify": "The date and the series of decrees (1930, 1967, 1980).",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "michigan-v-ohio-1973",
+    "name": "Michigan v. Ohio",
+    "date": "1973-03-21",
+    "type": "court_case",
+    "summary": "Fixed the Michigan–Ohio boundary through Lake Erie, extending the land line out to the international boundary.",
+    "verify": "The date and holding.",
+    "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "illinois-central-v-illinois-1892",
+    "name": "Illinois Central Railroad v. Illinois",
+    "date": "1892-12-05",
+    "type": "court_case",
+    "summary": "Held that Illinois couldn't hand over the lake bed of Chicago's harbor to a railroad, because the state holds such lands in trust for the public. This is the founding 'public trust doctrine' case.",
+    "sources": [],
+    "reviewed": null
+  }
+]

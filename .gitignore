@@ -1,0 +1,5 @@
+node_modules/
+.squidmaps-draft.json
+data/raw/
+dist/
+web/public/data/

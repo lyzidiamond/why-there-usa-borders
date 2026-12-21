@@ -1,0 +1,29 @@
+{
+  "name": "how-the-states-got-their-shapes",
+  "version": "1.0.0",
+  "description": "Every US state border, and why it is where it is.",
+  "scripts": {
+    "data": "node scripts/build-web-data.mjs",
+    "dev": "npm run data && vite",
+    "build": "npm run data && tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc",
+    "check": "node scripts/check-data.mjs",
+    "squidmaps": "node scripts/build-map.mjs && bash scripts/publish-draft.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@turf/turf": "^7.5.1",
+    "maplibre-gl": "^6.22.0",
+    "topojson-client": "^3.1.0",
+    "topojson-server": "^3.0.1",
+    "topojson-simplify": "^3.0.3"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

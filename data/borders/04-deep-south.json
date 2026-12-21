@@ -1,0 +1,484 @@
+[
+  {
+    "border_id": "AL-GA",
+    "states": ["AL", "GA"],
+    "split_at": [[-85.18442, 32.86131]],
+    "segments": [
+      {
+        "segment_id": "AL-GA-chattahoochee",
+        "anchor": [-85.05, 32.0],
+        "physical": { "type": "river", "name": "Chattahoochee River (west bank)" },
+        "agreements": ["georgia-cession-1802", "alabama-v-georgia-1860"],
+        "established": "1802-04-24",
+        "summary": "When Georgia sold its western lands to the United States in 1802, it kept the Chattahoochee River up to West Point. The river belongs to Georgia, and Alabama's line is on the west bank.",
+        "points": [
+          "Under the 1802 cession, Georgia gave up its claims west of the Chattahoochee, the land that became Alabama and Mississippi.",
+          "The cession ran the line up the river's western bank.",
+          "In Alabama v. Georgia (1860), the Supreme Court confirmed that the line is on the west bank.",
+          "In recent decades the 'tri-state water wars' among Georgia, Alabama and Florida have been fought over how much Chattahoochee water Atlanta can take."
+        ],
+        "tags": ["river", "supreme-court", "water-access", "indian-removal"],
+        "verify": "The date and holding of Alabama v. Georgia (1859 or 1860?)."
+      },
+      {
+        "segment_id": "AL-GA-line",
+        "anchor": [-85.4, 34.0],
+        "physical": { "type": "survey_line", "name": "Straight line from West Point to Nickajack on the Tennessee River" },
+        "agreements": ["georgia-cession-1802"],
+        "established": "1802-04-24",
+        "summary": "Above West Point, the 1802 cession left the river and drew a straight line north-northwest to Nickajack, on the Tennessee River near the Tennessee line.",
+        "points": [
+          "The cession described a line from a bend in the Chattahoochee near West Point to Nickajack.",
+          "The land on both sides was then Creek and Cherokee country. The 1802 deal included a federal promise to remove them from Georgia, which led to the Trail of Tears.",
+          "The line was surveyed in the 1820s after Alabama became a state.",
+          "Because the line ends at the Tennessee border, Georgia gets no Tennessee River frontage, which matters in the Georgia–Tennessee border dispute."
+        ],
+        "tags": ["survey-error", "surveying", "indian-removal"],
+        "verify": "The year the line was surveyed (1826?) and any errors in it."
+      }
+    ]
+  },
+  {
+    "border_id": "AL-FL",
+    "states": ["AL", "FL"],
+    "split_at": [[-87.59891, 30.9974]],
+    "segments": [
+      {
+        "segment_id": "AL-FL-31st-parallel",
+        "anchor": [-86.3, 30.995],
+        "physical": { "type": "parallel", "name": "31st parallel north (Ellicott's line)" },
+        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800"],
+        "established": "1795-10-27",
+        "summary": "The 31st parallel was the US–Spanish boundary set by Pinckney's Treaty in 1795. When Spain left Florida, the old international line became the border between Alabama and the Florida panhandle.",
+        "points": [
+          "After 1783, Spain claimed West Florida as far north as about 32°28′. Pinckney's Treaty (1795) moved the line south to 31°.",
+          "Andrew Ellicott surveyed the line in 1798–1800 and set stone markers. Some still survive.",
+          "The United States took West Florida in pieces between 1810 and 1813 and got the rest of Florida in 1819.",
+          "Alabama repeatedly asked to annex the Florida panhandle, which is closer to Mobile than to Tallahassee, but Florida refused."
+        ],
+        "tags": ["treaty-with-spain", "graticule", "surveying"],
+        "verify": "Spain's 32°28′ claim; which Ellicott markers survive; Alabama's attempts to annex the panhandle."
+      },
+      {
+        "segment_id": "AL-FL-perdido",
+        "anchor": [-87.45, 30.6],
+        "physical": { "type": "river", "name": "Perdido River" },
+        "agreements": ["west-florida-annexation-1812", "adams-onis-1819"],
+        "established": "1819-02-22",
+        "summary": "The Perdido River was the old French–Spanish line between Louisiana and West Florida. It became the western edge of the Florida the United States got in 1819.",
+        "points": [
+          "In the 1700s the Perdido separated French Louisiana (Mobile) from Spanish Florida (Pensacola).",
+          "The United States claimed the land up to the Perdido as part of the Louisiana Purchase and seized Mobile in 1813.",
+          "When Spain gave up Florida in 1819, the Perdido became the line between Alabama and Florida Territory.",
+          "'Perdido' means 'lost' in Spanish."
+        ],
+        "tags": ["treaty-with-spain", "river"],
+        "verify": "That the Perdido was the French–Spanish line; the 1813 seizure of Mobile."
+      }
+    ]
+  },
+  {
+    "border_id": "FL-GA",
+    "states": ["FL", "GA"],
+    "split_at": [[-82.21502, 30.5686], [-84.86461, 30.71155]],
+    "segments": [
+      {
+        "segment_id": "FL-GA-st-marys",
+        "anchor": [-81.95, 30.7],
+        "physical": { "type": "river", "name": "St. Marys River" },
+        "agreements": ["royal-proclamation-1763", "pinckneys-treaty-1795", "adams-onis-1819"],
+        "established": "1763-10-07",
+        "summary": "The St. Marys River became Georgia's southern edge in 1763, and it stayed the line through British, Spanish and American rule of Florida.",
+        "points": [
+          "The Royal Proclamation of 1763 extended Georgia south to the St. Marys when Britain took Florida from Spain.",
+          "Spain got Florida back in 1783, and the river became an international border.",
+          "Fugitive slaves and Seminoles crossed into Spanish Florida, which led to American raids and eventually to the First Seminole War.",
+          "The river's source is in the Okefenokee Swamp."
+        ],
+        "tags": ["treaty-with-spain", "river", "slavery", "royal-charter"],
+        "verify": "That the 1763 Proclamation set the St. Marys as Georgia's border."
+      },
+      {
+        "segment_id": "FL-GA-line",
+        "anchor": [-83.5, 30.645],
+        "physical": { "type": "survey_line", "name": "Line from the Flint–Chattahoochee confluence to the source of the St. Marys" },
+        "agreements": ["pinckneys-treaty-1795", "florida-v-georgia-1855", "fl-ga-survey-1859"],
+        "established": "1859",
+        "summary": "Pinckney's Treaty ran a straight line from the meeting of the Flint and Chattahoochee rivers to the head of the St. Marys. Finding that head in the Okefenokee Swamp took decades of disputed surveys.",
+        "points": [
+          "The 1795 treaty ran the line east from the meeting of the Chattahoochee and Flint rivers to the source of the St. Marys.",
+          "Andrew Ellicott began the survey in 1799 but couldn't finish it because of conflict in the area.",
+          "Later surveys disagreed about the St. Marys source in the swamp. Florida sued Georgia in the Supreme Court in the 1850s.",
+          "The Orr–Whitner line (1859) was eventually accepted as the boundary."
+        ],
+        "tags": ["treaty-with-spain", "surveying", "boundary-dispute", "supreme-court"],
+        "verify": "Why Ellicott stopped; the Florida v. Georgia case (1855?); the Orr–Whitner survey (1859) and when it was accepted."
+      },
+      {
+        "segment_id": "FL-GA-chattahoochee",
+        "anchor": [-84.93, 30.86],
+        "physical": { "type": "river", "name": "Chattahoochee River (Lake Seminole to 31° N)" },
+        "agreements": ["pinckneys-treaty-1795", "adams-onis-1819"],
+        "established": "1819-02-22",
+        "summary": "A short stretch of the Chattahoochee, from where it meets the Flint up to 31° N, separates the Florida panhandle from Georgia.",
+        "points": [
+          "Below the meeting of the Chattahoochee and Flint, the river becomes the Apalachicola and flows through Florida.",
+          "The meeting point, now under Lake Seminole, is where the Florida–Georgia line starts.",
+          "Downstream, Florida's Apalachicola Bay oyster industry depends on how much water Georgia lets through. That's at the center of the water wars."
+        ],
+        "tags": ["river", "water-access", "industry"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "AL-MS",
+    "states": ["AL", "MS"],
+    "split_at": [[-88.47326, 31.89385]],
+    "segments": [
+      {
+        "segment_id": "AL-MS-diagonal",
+        "anchor": [-88.3, 33.3],
+        "physical": { "type": "survey_line", "name": "Line from the mouth of Bear Creek to the northwest corner of Washington County" },
+        "agreements": ["mississippi-enabling-act-1817"],
+        "established": "1817-03-01",
+        "summary": "When the Mississippi Territory was split in 1817, Congress drew a north–south line instead of an east–west one, so both new states got a share of the Gulf coast and the Tennessee River.",
+        "points": [
+          "The Mississippi Territory (1798, later enlarged) covered present-day Mississippi and Alabama.",
+          "Splitting it north–south gave each state Gulf frontage. Mississippi got its short coast, and Alabama got Mobile.",
+          "The 1817 enabling act ran the line from the mouth of Bear Creek on the Tennessee River to the northwest corner of Washington County.",
+          "The line slants slightly to the southeast, which is why the border isn't a true north–south line."
+        ],
+        "tags": ["surveying", "water-access", "congressional-equality"],
+        "verify": "Whether Congress seriously debated an east–west division; the act's wording."
+      },
+      {
+        "segment_id": "AL-MS-due-south",
+        "anchor": [-88.44, 31.1],
+        "physical": { "type": "meridian", "name": "Line due south from Washington County to the Gulf" },
+        "agreements": ["mississippi-enabling-act-1817"],
+        "established": "1817-03-01",
+        "summary": "From the corner of the old Washington County, the line runs due south to the Gulf of Mexico.",
+        "points": [
+          "Washington County was one of the oldest counties in the Mississippi Territory.",
+          "The jog where the slanted line meets the straight one sits at that county's corner.",
+          "The line reaches the Gulf just east of Pascagoula, Mississippi."
+        ],
+        "tags": ["graticule", "surveying"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "AL-TN",
+    "states": ["AL", "TN"],
+    "segments": [
+      {
+        "segment_id": "AL-TN",
+        "anchor": [-86.9, 34.995],
+        "physical": { "type": "parallel", "name": "35th parallel north (as surveyed)" },
+        "agreements": ["georgia-cession-1802", "southwest-territory-1790"],
+        "established": "1807",
+        "summary": "Tennessee's southern border is the 35th parallel, the old line between the Carolinas' and Georgia's western claims.",
+        "points": [
+          "North Carolina's land west of the mountains (Tennessee) ran south to 35° N, and Georgia's claims began below it.",
+          "After both states ceded their western land, the parallel separated Tennessee from the Mississippi Territory.",
+          "The Alabama section was surveyed in the early 1800s. Like most hand surveys, it isn't exactly on the parallel.",
+          "Huntsville, just south of the line, was Alabama's first capital."
+        ],
+        "tags": ["graticule", "surveying"],
+        "verify": "The survey date (1807?) and who did it; the size of any error."
+      }
+    ]
+  },
+  {
+    "border_id": "MS-TN",
+    "states": ["MS", "TN"],
+    "segments": [
+      {
+        "segment_id": "MS-TN",
+        "anchor": [-89.4, 34.995],
+        "physical": { "type": "parallel", "name": "35th parallel north (as surveyed)" },
+        "agreements": ["georgia-cession-1802", "jackson-purchase-1818"],
+        "established": "1819",
+        "summary": "The same 35th parallel, extended west to the Mississippi after the Chickasaw land cession opened the area to settlement.",
+        "points": [
+          "This land was Chickasaw country until the treaties of 1818 and 1832.",
+          "The line was surveyed after 1818. Later disputes over where the parallel actually runs were settled in favor of the old survey line.",
+          "Memphis sits just north of the line.",
+          "Mississippi v. Tennessee (2021) wasn't about the line. It was about the groundwater beneath it, which the Supreme Court said both states share."
+        ],
+        "tags": ["graticule", "surveying", "indian-removal", "supreme-court", "water-access"],
+        "verify": "The survey date; Mississippi v. Tennessee (2021) on the groundwater beneath Memphis."
+      }
+    ]
+  },
+  {
+    "border_id": "LA-MS",
+    "states": ["LA", "MS"],
+    "split_at": [[-89.73237, 31.00485], [-91.56433, 31.03898]],
+    "segments": [
+      {
+        "segment_id": "LA-MS-pearl",
+        "anchor": [-89.7, 30.6],
+        "physical": { "type": "river", "name": "Pearl River" },
+        "agreements": ["west-florida-annexation-1812", "louisiana-statehood-1812"],
+        "established": "1812-04-30",
+        "summary": "Louisiana's 'Florida Parishes', the land between the Mississippi and the Pearl River, came from Spanish West Florida after a short-lived revolt in 1810.",
+        "points": [
+          "The land east of the Mississippi and south of 31° was part of Spanish West Florida after 1783.",
+          "In 1810, American settlers near Baton Rouge rebelled and declared the Republic of West Florida, which lasted about 74 days.",
+          "The United States annexed the area, and in 1812 Congress added the land up to the Pearl River to the new state of Louisiana.",
+          "The Pearl, from 31° to the Gulf, became the line with Mississippi."
+        ],
+        "tags": ["treaty-with-spain", "river", "boundary-dispute"],
+        "verify": "How long the Republic of West Florida lasted (74 days?); how the Pearl River area was added in 1812."
+      },
+      {
+        "segment_id": "LA-MS-31st-parallel",
+        "anchor": [-90.6, 31.0],
+        "physical": { "type": "parallel", "name": "31st parallel north" },
+        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800"],
+        "established": "1795-10-27",
+        "summary": "From the Mississippi to the Pearl, the border is the 31st parallel, the 1795 US–Spanish line.",
+        "points": [
+          "Pinckney's Treaty set 31° as the line between American territory and Spanish West Florida.",
+          "Andrew Ellicott began his survey on the Mississippi in 1798.",
+          "The land north of the line was the Natchez District, the heart of the early Mississippi Territory."
+        ],
+        "tags": ["treaty-with-spain", "graticule", "surveying"],
+        "verify": ""
+      },
+      {
+        "segment_id": "LA-MS-mississippi",
+        "anchor": [-91.2, 32.2],
+        "physical": { "type": "river", "name": "Mississippi River" },
+        "agreements": ["louisiana-statehood-1812", "mississippi-enabling-act-1817"],
+        "established": "1817-12-10",
+        "summary": "North of 31°, the Mississippi River separates Louisiana from Mississippi. The river's channel changes have created disputes over land and islands.",
+        "points": [
+          "Louisiana's eastern edge north of 31° was the river.",
+          "Mississippi became a state in 1817 with the same river line.",
+          "Natchez and Vicksburg sit on the Mississippi side. Vicksburg's surrender in 1863 gave the Union control of the river.",
+          "Shifting meanders and cutoffs have left pieces of each state on the wrong side of the river."
+        ],
+        "tags": ["river", "civil-war", "boundary-dispute"],
+        "verify": "Which Louisiana v. Mississippi cases dealt with river islands (1906? 1995?)."
+      }
+    ]
+  },
+  {
+    "border_id": "AR-LA",
+    "states": ["AR", "LA"],
+    "segments": [
+      {
+        "segment_id": "AR-LA",
+        "anchor": [-92.5, 33.01],
+        "physical": { "type": "parallel", "name": "33rd parallel north" },
+        "agreements": ["orleans-territory-1804", "louisiana-statehood-1812"],
+        "established": "1804-03-26",
+        "summary": "When Congress divided the Louisiana Purchase in 1804, it drew the Territory of Orleans' northern edge at 33° N. That became Louisiana's border with Arkansas.",
+        "points": [
+          "The 1804 act split the Purchase into the Territory of Orleans (south of 33°) and the District of Louisiana (north of it).",
+          "The Territory of Orleans became the state of Louisiana in 1812.",
+          "The land north of 33° became part of Missouri Territory, then Arkansas Territory (1819)."
+        ],
+        "tags": ["graticule"],
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "border_id": "AR-TX",
+    "states": ["AR", "TX"],
+    "split_at": [[-94.04343, 33.55225]],
+    "segments": [
+      {
+        "segment_id": "AR-TX-red-river",
+        "anchor": [-94.3, 33.57],
+        "physical": { "type": "river", "name": "Red River" },
+        "agreements": ["adams-onis-1819", "texas-annexation-1845"],
+        "established": "1819-02-22",
+        "summary": "The Adams–Onís line followed the Red River here. Arkansas Territory tried to govern land south of it as 'Miller County', claiming it was in the Louisiana Purchase.",
+        "points": [
+          "The 1819 treaty used the Red River as the US–Spain line.",
+          "Arkansas Territory organized Miller County in the 1820s, partly on land south of the river that Mexico claimed.",
+          "The dispute faded when Texas became independent in 1836, then joined the Union in 1845."
+        ],
+        "tags": ["treaty-with-spain", "river", "boundary-dispute"],
+        "verify": "The dates of Miller County and its extent south of the river."
+      },
+      {
+        "segment_id": "AR-TX-meridian",
+        "anchor": [-94.043, 33.3],
+        "physical": { "type": "meridian", "name": "Line due north from the Sabine at 32° N (about 94°03′ W)" },
+        "agreements": ["adams-onis-1819", "texas-annexation-1845"],
+        "established": "1841",
+        "summary": "The straight Louisiana–Texas meridian continues north past 33° to the Red River, between Arkansas and Texas. Texarkana is built on it.",
+        "points": [
+          "The Adams–Onís line ran due north from the Sabine to the Red River.",
+          "The 1840–41 joint US–Texas survey marked it.",
+          "Texarkana straddles the line, with State Line Avenue running along it, and its federal building sits on the line itself."
+        ],
+        "tags": ["treaty-with-spain", "graticule", "surveying"],
+        "verify": "That the Texarkana federal building sits on the line."
+      }
+    ]
+  },
+  {
+    "border_id": "AR-OK",
+    "states": ["AR", "OK"],
+    "split_at": [[-94.43107, 35.39429]],
+    "segments": [
+      {
+        "segment_id": "AR-OK-choctaw-line",
+        "anchor": [-94.45, 34.5],
+        "physical": { "type": "survey_line", "name": "Line due south from Fort Smith to the Red River (Choctaw line)" },
+        "agreements": ["choctaw-treaty-1825", "arkansas-territory-1819"],
+        "established": "1825-01-20",
+        "summary": "Arkansas Territory's western edge was pulled back east to make room for nations removed from the Southeast. This southern half was set by an 1825 treaty with the Choctaw Nation.",
+        "points": [
+          "Arkansas Territory (1819) at first reached farther west, into present-day Oklahoma.",
+          "The federal government set aside the land to the west for nations being moved out of the Southeast.",
+          "An 1825 treaty with the Choctaw Nation set the line due south from Fort Smith to the Red River.",
+          "After the Trail of Tears in the 1830s, the land west of this line became the Choctaw Nation."
+        ],
+        "tags": ["indian-removal", "surveying"],
+        "verify": "The 1825 treaty terms and what the line was originally."
+      },
+      {
+        "segment_id": "AR-OK-cherokee-line",
+        "anchor": [-94.5, 35.8],
+        "physical": { "type": "survey_line", "name": "Line from Fort Smith to the southwest corner of Missouri (Cherokee line)" },
+        "agreements": ["cherokee-treaty-1828", "arkansas-territory-1819"],
+        "established": "1828-05-06",
+        "summary": "North of Fort Smith, an 1828 treaty with the Cherokee set the line, which angles slightly northwest to Missouri's corner.",
+        "points": [
+          "Cherokees living in Arkansas, the 'Old Settlers', agreed in 1828 to move west of this line.",
+          "The line runs from Fort Smith to the southwest corner of Missouri.",
+          "Later, Fort Smith's federal court, under Judge Isaac Parker (the 'Hanging Judge'), had jurisdiction over Indian Territory across the line."
+        ],
+        "tags": ["indian-removal", "surveying"],
+        "verify": "The 1828 treaty terms; Parker's court and its jurisdiction."
+      }
+    ]
+  },
+  {
+    "border_id": "AR-MO",
+    "states": ["AR", "MO"],
+    "split_at": [[-90.15231, 36.49793], [-90.37772, 35.99572]],
+    "segments": [
+      {
+        "segment_id": "AR-MO-36-30",
+        "anchor": [-92.5, 36.498],
+        "physical": { "type": "parallel", "name": "36°30′ north" },
+        "agreements": ["missouri-statehood-1821", "arkansas-territory-1819"],
+        "established": "1821-08-10",
+        "summary": "Missouri's southern line at 36°30′ came before the Missouri Compromise. Congress then used it as the dividing line between slave and free territory.",
+        "points": [
+          "Arkansas Territory was created in 1819 with its northern edge at 36°30′.",
+          "Missouri's 1820 boundaries used the same parallel.",
+          "The Missouri Compromise then extended this line west as the divide between slave and free territory.",
+          "The line was used again in the Texas annexation and in the debates before the Civil War."
+        ],
+        "tags": ["slavery", "graticule", "congressional-equality"],
+        "verify": ""
+      },
+      {
+        "segment_id": "AR-MO-st-francis",
+        "anchor": [-90.2, 36.25],
+        "physical": { "type": "river", "name": "St. Francis River" },
+        "agreements": ["missouri-statehood-1821"],
+        "established": "1821-08-10",
+        "summary": "Missouri's 'Bootheel' drops below 36°30′. According to local tradition, that's because of one planter, John Hardeman Walker, who wanted his land in Missouri.",
+        "points": [
+          "The 1820 boundaries took Missouri down the St. Francis River to 36° N, then east to the Mississippi.",
+          "Tradition gives the credit to Walker, a landowner who lobbied to stay in Missouri.",
+          "Others point out that the area's settlers had ties to the New Madrid district in Missouri, not to Arkansas."
+        ],
+        "tags": ["river", "land-speculation"],
+        "verify": "How much the Walker story is legend; other reasons for the Bootheel."
+      },
+      {
+        "segment_id": "AR-MO-36th-parallel",
+        "anchor": [-90.0, 36.0],
+        "physical": { "type": "parallel", "name": "36th parallel north (bottom of the Bootheel)" },
+        "agreements": ["missouri-statehood-1821"],
+        "established": "1821-08-10",
+        "summary": "The bottom of the Bootheel is the 36th parallel, from the St. Francis River east to the Mississippi.",
+        "points": [
+          "The 1820 boundary turned east at 36° N.",
+          "That added about 1,000 square miles of rich Delta land to Missouri.",
+          "The Bootheel is now cotton and rice country, culturally closer to the Delta than to the rest of Missouri."
+        ],
+        "tags": ["graticule"],
+        "verify": "The size of the Bootheel."
+      }
+    ]
+  },
+  {
+    "border_id": "AR-MS",
+    "states": ["AR", "MS"],
+    "segments": [
+      {
+        "segment_id": "AR-MS",
+        "anchor": [-90.9, 33.9],
+        "physical": { "type": "river", "name": "Mississippi River (with cut-off land on both sides)" },
+        "agreements": ["mississippi-enabling-act-1817", "arkansas-statehood-1836"],
+        "established": "1836-06-15",
+        "summary": "The Mississippi divides the Arkansas and Mississippi deltas. As the river meanders and cuts off loops, pieces of each state end up on the 'wrong' side.",
+        "points": [
+          "Both states took the river's main channel as their boundary.",
+          "When the river suddenly cuts a new channel (avulsion), the boundary stays in the old one, leaving land stranded across the river.",
+          "The two states have gone to the Supreme Court several times over such land.",
+          "The Great Mississippi Flood of 1927 devastated both deltas."
+        ],
+        "tags": ["river", "supreme-court", "boundary-dispute"],
+        "verify": "Which Arkansas v. Mississippi cases (1919? 1985?) and what they decided."
+      }
+    ]
+  },
+  {
+    "border_id": "AR-TN",
+    "states": ["AR", "TN"],
+    "segments": [
+      {
+        "segment_id": "AR-TN",
+        "anchor": [-90.1, 35.4],
+        "physical": { "type": "river", "name": "Mississippi River" },
+        "agreements": ["arkansas-statehood-1836", "arkansas-v-tennessee-1918"],
+        "established": "1836-06-15",
+        "summary": "The Mississippi separates Memphis from Arkansas. Here too, the river's shifts have left islands and cut-off land disputed between the states.",
+        "points": [
+          "Tennessee's western edge since its founding has been the Mississippi.",
+          "When Arkansas became a state in 1836, it took the river as its eastern edge.",
+          "In Arkansas v. Tennessee (1918), the Supreme Court held that after a sudden channel change, the boundary stays in the old channel.",
+          "Memphis grew as a cotton market and river port."
+        ],
+        "tags": ["river", "supreme-court"],
+        "verify": "The 1918 holding."
+      }
+    ]
+  },
+  {
+    "border_id": "MO-TN",
+    "states": ["MO", "TN"],
+    "segments": [
+      {
+        "segment_id": "MO-TN",
+        "anchor": [-89.55, 36.25],
+        "physical": { "type": "river", "name": "Mississippi River" },
+        "agreements": ["missouri-statehood-1821"],
+        "established": "1821-08-10",
+        "summary": "A short stretch of the Mississippi between the Bootheel and Tennessee, in the area shaken by the 1811–12 New Madrid earthquakes.",
+        "points": [
+          "The river is Tennessee's western edge and Missouri's eastern edge.",
+          "The New Madrid earthquakes made the river run backward for a short time and created Reelfoot Lake in Tennessee.",
+          "Island No. 10, at a bend here, was captured by Union forces in 1862, which opened the river to Memphis."
+        ],
+        "tags": ["river", "geography", "civil-war"],
+        "verify": ""
+      }
+    ]
+  }
+]
