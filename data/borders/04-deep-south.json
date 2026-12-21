@@ -138,8 +138,22 @@
   {
     "border_id": "AL-MS",
     "states": ["AL", "MS"],
-    "split_at": [[-88.47326, 31.89385]],
+    "split_at": [[-88.09782, 34.89218], [-88.47326, 31.89385]],
     "segments": [
+      {
+        "segment_id": "AL-MS-tennessee-river",
+        "anchor": [-88.172, 34.955],
+        "physical": { "type": "river", "name": "Tennessee River (from Tennessee's border to the mouth of Bear Creek)" },
+        "agreements": ["mississippi-enabling-act-1817", "alabama-territory-1817", "alabama-enabling-act-1819"],
+        "established": "1817-03-01",
+        "summary": "In Alabama's northwest corner, the border follows the Tennessee River for a few miles, which leaves the river's east side in Alabama.",
+        "points": [
+          "The 1817 acts ran the line along Tennessee's border to the Tennessee River, then up the river to the mouth of Bear Creek.",
+          "From there it leaves the river and runs straight to the northwest corner of Washington County."
+        ],
+        "tags": ["river"],
+        "verify": ""
+      },
       {
         "segment_id": "AL-MS-diagonal",
         "anchor": [-88.3, 33.3],
@@ -151,7 +165,6 @@
           "The Mississippi Territory (1798, later enlarged) covered present-day Mississippi and Alabama.",
           "Splitting it north–south gave each state Gulf frontage. Mississippi got its short coast, and Alabama got Mobile.",
           "The 1817 enabling act ran the line from the mouth of Bear Creek on the Tennessee River to the northwest corner of Washington County.",
-          "The northernmost few miles follow the Tennessee River, from the mouth of Bear Creek down to Tennessee's border, so the river's east side is in Alabama.",
           "The line slants slightly to the southwest, which is why the border isn't a true north–south line."
         ],
         "tags": ["surveying", "water-access", "congressional-equality"],

@@ -8934,6 +8934,43 @@
     },
     {
       "type": "Feature",
+      "id": "AL-MS-tennessee-river",
+      "properties": {
+        "border_id": "AL-MS",
+        "kind": "interstate",
+        "states": [
+          "AL",
+          "MS"
+        ],
+        "state_names": [
+          "Alabama",
+          "Mississippi"
+        ],
+        "length_km": 520,
+        "segment_id": "AL-MS-tennessee-river"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -88.09782,
+              34.89218
+            ],
+            [
+              -88.15453,
+              34.92239
+            ],
+            [
+              -88.20011,
+              34.99565
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "AL-MS-diagonal",
       "properties": {
         "border_id": "AL-MS",
@@ -8972,14 +9009,6 @@
             [
               -88.09782,
               34.89218
-            ],
-            [
-              -88.15453,
-              34.92239
-            ],
-            [
-              -88.20011,
-              34.99565
             ]
           ]
         ]
