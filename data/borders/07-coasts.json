@@ -492,7 +492,7 @@
         "segment_id": "CA-coast",
         "anchor": [-120.6, 35.0],
         "physical": { "type": "coast", "name": "Pacific Ocean" },
-        "agreements": ["california-statehood-1850", "us-v-california-1947", "submerged-lands-act-1953", "us-v-california-1965"],
+        "agreements": ["california-statehood-1850", "us-v-california-1947", "submerged-lands-act-1953", "us-v-california-1965", "california-constitution-1849"],
         "established": "1850-09-09",
         "summary": "California's 1849 constitution claimed the sea 3 miles out. In 1947 the Supreme Court said the federal government owned the seabed, starting the 'tidelands' fight over offshore oil.",
         "points": [

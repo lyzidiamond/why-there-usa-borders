@@ -11,6 +11,17 @@
     "reviewed": null
   },
   {
+    "id": "treaty-of-limits-1828",
+    "name": "Treaty of Limits with Mexico",
+    "date": "1828-01-12",
+    "type": "treaty",
+    "summary": "After Mexico became independent from Spain, it and the United States confirmed that the 1819 Adams–Onís line was still the border between them. It took effect in 1832.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/8/STATUTE-8-Pg372.pdf"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "nootka-convention-1790",
     "name": "Nootka Sound Convention",
     "date": "1790-10-28",
@@ -184,7 +195,9 @@
     "date": "1864-10-31",
     "type": "act",
     "summary": "Nevada was rushed into statehood during the Civil War to add Union votes. Its northern line was the 42nd parallel, which Congress had already fixed for Oregon.",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/13/STATUTE-13-Pg30.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1586,12 +1599,27 @@
     "reviewed": null
   },
   {
+    "id": "california-constitution-1849",
+    "name": "California Constitution of 1849",
+    "date": "1849-10-13",
+    "type": "act",
+    "summary": "Written by a convention in Monterey before Congress had made California a territory or state. Article XII set the state's borders: 42° N, the 120th meridian to 39° N, a straight line to the Colorado River at 35° N, the river, the Mexican line, and three English miles of sea.",
+    "sources": [
+      "https://archive.org/details/reportofdebates00cali"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "california-statehood-1850",
     "name": "California statehood",
     "date": "1850-09-09",
     "type": "act",
-    "summary": "Admitted California as a free state under the Compromise of 1850, with the boundaries in its 1849 constitution: 42° N, the 120th meridian, an oblique line to the Colorado, the Colorado, and the Mexican line.",
-    "sources": [],
+    "summary": "Admitted California as a free state under the Compromise of 1850, with the boundaries in its 1849 constitution: 42° N, the 120th meridian, an oblique line to the Colorado, the Colorado, and the Mexican line. California had written its constitution without ever being a US territory. In the Senate, William Seward warned that it could become independent if it was refused.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/9/STATUTE-9-Pg452.pdf",
+      "https://www.law.cornell.edu/supremecourt/text/447/125",
+      "https://www.senate.gov/artandhistory/history/resources/pdf/SewardNewTerritories.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1599,9 +1627,10 @@
     "name": "California v. Nevada",
     "date": "1980-06-10",
     "type": "court_case",
-    "summary": "Accepted the long-standing surveyed California–Nevada line as the boundary, not a recalculated one.",
-    "verify": "The date and holding.",
-    "sources": [],
+    "summary": "Held that the California–Nevada border is where two old surveys put it: Von Schmidt's 1872–73 line for the north–south part, and the federal survey funded in 1892 for the slanted part. Both states had accepted them for decades.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/447/125"
+    ],
     "reviewed": null
   },
   {
@@ -1609,9 +1638,11 @@
     "name": "Von Schmidt survey",
     "date": "1873",
     "type": "survey",
-    "summary": "A. W. von Schmidt surveyed the oblique California–Nevada line. It was later found to be off and replaced by the 1893–99 federal survey.",
-    "verify": "The dates and the size of the error.",
-    "sources": [],
+    "summary": "Allexey Von Schmidt surveyed California's whole eastern border. His north–south line is still the border. His slanted line turned out to be neither straight nor accurate, and a federal survey funded in 1892 replaced it.",
+    "verify": "The dates of his fieldwork.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/447/125"
+    ],
     "reviewed": null
   },
   {

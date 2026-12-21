@@ -204,3 +204,5 @@ body.page-open { overflow: hidden; }
   .index-state { scroll-margin-top: 0; }
   .index-head { position: static; }
 }
+
+.quote blockquote { white-space: pre-line; }

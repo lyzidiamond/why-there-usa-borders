@@ -24,7 +24,7 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
 - [ ] **How did the Ohio River become a boundary?** Stein (p. 1) credits the French and Indian War, but the 1763 Treaty of Paris never mentions the Ohio.
   - Borders: OH-WV, KY-OH, IN-KY, IL-KY
   - Look at: the Quebec Act (1774), the Treaty of Fort Stanwix (1768), Virginia's 1784 cession; the Hansens
-- [ ] **Did anything set the 42nd parallel before 1819?** Stein (p. 5) says it was already a boundary and cites the Nootka Convention (1790), but its text names no latitude.
+- [ ] **Did anything set the 42nd parallel before 1819?** Stein (p. 5, and again in the California chapter) says it was already a boundary and cites the Nootka Convention (1790), but its text names no latitude.
   - Borders: CA-OR, NV-OR, ID-NV, ID-UT
   - Look at: the Hansens; Spanish and British claims on the Northwest Coast in the 1790s. [Convention text](https://en.wikisource.org/wiki/Nootka_Sound_Convention)
 
@@ -128,6 +128,19 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
 - [ ] **What happened to the Choctaw leader Stein mentions?** The [1825 treaty](https://treaties.okstate.edu/treaties/treaty-with-the-choctaw-1825-0211) (Article 10) says Chief Puck-she-nubbee "died on his journey to see the President" and gives no cause. This is context, not a reason for the border.
   - Borders: AR-OK-choctaw-line
 
+- [ ] **Why did California's bend move from 38° to 39°, and why aim at the Colorado River at 35°?** W. E. Shannon explained 38° in the [1849 convention debates](https://archive.org/details/reportofdebates00cali), pp. 191–193: the line would take in the whole Sierra Nevada, down to where it turns southeast. We haven't found why the final version used 39°, or why 35°.
+  - Borders: CA-NV-120th-meridian, CA-NV-oblique
+  - Look at: the later boundary debates, around pp. 430–460 of the printed record
+
+- [ ] **Where does "about 215 miles" from the coast come from?** Stein (p. 36) calls it the official reasoning for California's eastern border. In the [1849 debates](https://archive.org/details/reportofdebates00cali), W. E. Shannon says the line roughly parallels the coast, but we didn't find a distance.
+  - Borders: CA-NV-120th-meridian, CA-NV-oblique
+  - Measured on our map: the border is 139 miles from the coast at the bend near Lake Tahoe and up to about 215 miles elsewhere.
+  - Look at: Senate reports and debates on California's admission, 1850
+
+- [ ] **Did the United States want extra land to protect San Diego?** Stein (p. 38) says it held out for the port "along with sufficient land to protect it". [Buchanan's 1847 letters to Trist](https://archive.org/details/worksofjamesbuch06buch) (pp. 271–273, 368–369, 443) stress the port, but the parts we read don't mention land to protect it.
+  - Borders: CA-MEX
+  - Look at: Trist's reports from the treaty talks, in the [Senate's record of the treaty](https://archive.org/details/treatybetweenun00mexigoog)
+
 ### Confirms a fact
 - [ ] **When did Iowa's voters reject the smaller state?** We say twice, in 1845.
   - Borders: IA-MN
@@ -167,3 +180,4 @@ A running list, for deciding later whether and how to show these.
 - **French settlements north of 33°.** Stein, p. 28, says the 33rd parallel was the extent of French settlement in the lower Louisiana Purchase. Arkansas Post, which the [National Park Service](https://www.nps.gov/arpo/learn/historyculture/index.htm) calls the first semi-permanent French settlement in the lower Mississippi River Valley (1686), is at about 34° N.
 - **Where the Choctaw line starts.** Stein, pp. 31–32, says 100 paces west of Fort Smith. The [1825 treaty](https://treaties.okstate.edu/treaties/treaty-with-the-choctaw-1825-0211) says "one hundred paces east of Fort Smith".
 - **What set the upper half of Arkansas's western border.** Stein, pp. 31–32, puts both halves under the Choctaw treaty. That treaty covers only the lower half. The upper half comes from the [1828 Cherokee treaty](https://treaties.okstate.edu/treaties/treaty-with-the-western-cherokee-1828-0288).
+- **Who decided against the Sierra Nevada crest.** Stein (around p. 36, from the user's summary, not a quote) says Congress would probably have followed the crest if not for the gold. The [1849 debates](https://archive.org/details/reportofdebates00cali) show that California's own convention considered the crest and turned it down. Congress accepted the convention's line in 1850.

@@ -412,5 +412,40 @@
     "text": "Under this later treaty, the eastern boundary of the Choctaw lands began 100 paces west of the southwest corner of the main garrison at Fort Smith. After 100 paces, the lower half of the boundary extended due south to its intersection with the Red River. The upper half angled slightly on a straight line to the southwest corner of Missouri. To this day, this line serves as the western border of Arkansas.",
     "segments": [],
     "agreements": []
+  },
+  {
+    "id": "stein-ca-east-215-miles",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "36",
+    "text": "The official reasoning for this line was that it paralleled, in a general way, the western border of the state at a distance of about 215 miles. True enough, but why 215? The answer is it encloses California's treasure.",
+    "segments": [
+      "CA-NV-120th-meridian",
+      "CA-NV-oblique"
+    ],
+    "agreements": []
+  },
+  {
+    "id": "stein-ca-south-angle",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "38",
+    "text": "… California's southern border is a slightly angled line that cuts off Baja California from the rest of the state.\n\nBut why the angle? If the line went due west from the juncture of the Gila and Colorado Rivers, San Diego would be a Mexican city located just below the border. The Americans were willing to relent on Baja California, provided they got the important port at San Diego, along with sufficient land to protect it. As a result, the slightly angled southern border was drawn.",
+    "segments": [
+      "CA-MEX"
+    ],
+    "agreements": [
+      "treaty-of-guadalupe-hidalgo-1848"
+    ]
+  },
+  {
+    "id": "stein-ca-south-mexico-feared",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "38",
+    "text": "The Mexicans feared an American presence on their west, in addition to their north.",
+    "segments": [
+      "CA-MEX"
+    ],
+    "agreements": [
+      "treaty-of-guadalupe-hidalgo-1848"
+    ]
   }
 ]

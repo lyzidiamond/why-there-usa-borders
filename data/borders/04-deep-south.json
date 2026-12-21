@@ -320,7 +320,7 @@
         "segment_id": "AR-TX-red-river",
         "anchor": [-94.3, 33.57],
         "physical": { "type": "river", "name": "Red River" },
-        "agreements": ["adams-onis-1819", "texas-annexation-1845", "arkansas-statehood-1836"],
+        "agreements": ["adams-onis-1819", "texas-annexation-1845", "arkansas-statehood-1836", "treaty-of-limits-1828"],
         "established": "1819-02-22",
         "summary": "The Adams–Onís line followed the Red River here. Arkansas Territory tried to govern land south of it as 'Miller County', claiming it was in the Louisiana Purchase.",
         "points": [
@@ -335,7 +335,7 @@
         "segment_id": "AR-TX-meridian",
         "anchor": [-94.043, 33.3],
         "physical": { "type": "meridian", "name": "Line due north from the Sabine at 32° N (about 94°03′ W)" },
-        "agreements": ["adams-onis-1819", "texas-annexation-1845"],
+        "agreements": ["adams-onis-1819", "texas-annexation-1845", "treaty-of-limits-1828"],
         "established": "1841",
         "summary": "The straight Louisiana–Texas meridian continues north past 33° to the Red River, between Arkansas and Texas. Texarkana is built on it.",
         "points": [

@@ -66,7 +66,7 @@
         "agreements": [
           "adams-onis-1819",
           "texas-annexation-1845",
-          "us-v-texas-1896"
+          "us-v-texas-1896", "treaty-of-limits-1828"
         ],
         "established": "1819-02-22",
         "summary": "One step in the Adams–Onís Treaty's staircase line, drawn in 1819 from a map that put the 100th meridian about 90 miles out of place.",
@@ -106,7 +106,7 @@
           "adams-onis-1819",
           "us-v-texas-1896",
           "oklahoma-v-texas-1926",
-          "red-river-compact-2000"
+          "red-river-compact-2000", "treaty-of-limits-1828"
         ],
         "established": "1819-02-22",
         "summary": "The Adams–Onís Treaty put the US–Spain line on the Red River's south bank, so the river belongs to Oklahoma. That small detail caused a century of disputes over land and oil.",
@@ -160,7 +160,7 @@
           "neutral-ground-1806",
           "louisiana-statehood-1812",
           "adams-onis-1819",
-          "texas-v-louisiana-1973"
+          "texas-v-louisiana-1973", "treaty-of-limits-1828"
         ],
         "established": "1819-02-22",
         "summary": "The Sabine River became the western edge of the Louisiana Purchase in the 1819 Adams–Onís Treaty, after years when the land beside it was a lawless 'Neutral Ground'.",
@@ -194,7 +194,7 @@
         },
         "agreements": [
           "adams-onis-1819",
-          "texas-annexation-1845"
+          "texas-annexation-1845", "treaty-of-limits-1828"
         ],
         "established": "1841",
         "summary": "Where the Sabine River bends west at 32° N, the Adams–Onís Treaty switched to a straight line due north to the Red River.",
@@ -238,12 +238,12 @@
         },
         "agreements": [
           "adams-onis-1819",
-          "oregon-statehood-1859"
-        ],
+          "oregon-statehood-1859", "california-constitution-1849", "california-statehood-1850", "treaty-of-limits-1828"],
         "established": "1819-02-22",
         "summary": "The 42nd parallel was the western end of the Adams–Onís line between Spanish California and the Oregon Country. Both states kept it after the land on both sides became American.",
         "points": [
           "John Quincy Adams insisted on a line that reached the Pacific, and Spain agreed to the 42nd parallel in 1819.",
+          "Mexico, which included California after independence, confirmed the same line with the United States in 1828.",
           "After the Mexican Cession of 1848, both California's 1849 constitution and Oregon's 1859 statehood act reused the treaty line.",
           "Gold-rush miners near Yreka and Jacksonville in the 1850s weren't always sure which side of the line they were on.",
           "Surveys in the late 1860s left small kinks where the markers don't follow the true parallel.",
@@ -280,7 +280,7 @@
         "agreements": [
           "adams-onis-1819",
           "idaho-territory-1863",
-          "nevada-statehood-1864"
+          "nevada-statehood-1864", "treaty-of-limits-1828"
         ],
         "established": "1819-02-22",
         "summary": "Another piece of the Adams–Onís 42nd parallel, reused when Congress created Idaho Territory (1863) and admitted Nevada (1864).",

@@ -364,7 +364,7 @@
         "segment_id": "ID-UT",
         "anchor": [-112.5, 42.0],
         "physical": { "type": "parallel", "name": "42nd parallel north" },
-        "agreements": ["adams-onis-1819"],
+        "agreements": ["adams-onis-1819", "treaty-of-limits-1828"],
         "established": "1819-02-22",
         "summary": "The 42nd parallel was the old Spanish–American line from the Adams–Onís Treaty of 1819. It still divides the Great Basin from the Snake River country.",
         "points": [
@@ -385,7 +385,7 @@
         "segment_id": "NV-OR",
         "anchor": [-118.0, 42.0],
         "physical": { "type": "parallel", "name": "42nd parallel north" },
-        "agreements": ["adams-onis-1819", "oregon-statehood-1859"],
+        "agreements": ["adams-onis-1819", "oregon-statehood-1859", "treaty-of-limits-1828"],
         "established": "1819-02-22",
         "summary": "The same 42nd parallel from the 1819 treaty with Spain divides Oregon from Nevada.",
         "points": [
@@ -445,32 +445,39 @@
         "segment_id": "CA-NV-120th-meridian",
         "anchor": [-120.0, 40.5],
         "physical": { "type": "meridian", "name": "120th meridian west (as surveyed)" },
-        "agreements": ["california-statehood-1850", "california-v-nevada-1980"],
+        "agreements": ["california-statehood-1850", "california-v-nevada-1980", "california-constitution-1849", "von-schmidt-survey-1873", "nevada-territory-1861", "nevada-statehood-1864"],
         "established": "1850-09-09",
         "summary": "California's constitution drew its eastern line straight down the 120th meridian from Oregon to Lake Tahoe. Surveyors argued over where the meridian was for decades.",
         "points": [
-          "The 1849 California constitutional convention chose a line east of the Sierra Nevada, not along the crest.",
+          "At the 1849 convention, some delegates wanted the crest of the Sierra Nevada. W. E. Shannon argued that the crest would be 'indistinct and difficult to determine' and would leave out valuable valleys on the eastern side.",
+          "He said a straight line would also give the state a more even width, since it roughly follows the coast.",
+          "Gold was another reason to go past the crest. One delegate wanted to 'take in that great region of mines which I believe exists there', on the eastern slope.",
+          "Other delegates wanted a much larger state that reached past the Great Salt Lake.",
           "Several surveys between the 1850s and the 1890s placed the meridian differently.",
-          "In California v. Nevada (1980), the Supreme Court accepted the line as it had long been marked."
+          "In California v. Nevada (1980), the Supreme Court settled on the line Allexey Von Schmidt surveyed in 1872–73."
         ],
         "tags": ["graticule", "survey-error", "supreme-court"],
-        "verify": "The surveys involved; the 1980 holding."
+        "sources": ["https://archive.org/details/reportofdebates00cali", "https://www.law.cornell.edu/supremecourt/text/447/125"],
+        "verify": ""
       },
       {
         "segment_id": "CA-NV-oblique",
         "anchor": [-117.5, 37.2],
         "physical": { "type": "survey_line", "name": "Oblique line from Lake Tahoe to the Colorado River at 35° N" },
-        "agreements": ["california-statehood-1850", "von-schmidt-survey-1873", "california-v-nevada-1980"],
+        "agreements": ["california-statehood-1850", "von-schmidt-survey-1873", "california-v-nevada-1980", "california-constitution-1849", "nevada-territory-1861", "nevada-statehood-1864"],
         "established": "1850-09-09",
         "summary": "From Lake Tahoe, California's line angles southeast to the Colorado River. It's one of the longest straight-line borders in the country, and the surveys never quite agreed.",
         "points": [
           "California's 1849 constitution ran the line from 39° N, 120° W, to where the Colorado River crosses 35° N.",
+          "At the 1849 convention, W. E. Shannon proposed a line that stayed just east of the Sierra Nevada. It would run south to about 38° N, where the mountains turn southeast, then straight to the Colorado River. The final version moved the bend to 39°.",
+          "Shannon also said these limits would leave Congress to settle slavery in the land farther east, so it couldn't object to California's borders.",
           "The California–Nevada line was surveyed several times, and the 1873 Von Schmidt line was found to be off.",
           "A later survey (1893–99) became the line, and the Supreme Court confirmed it in 1980.",
           "The line runs past Death Valley, the lowest point in North America."
         ],
         "tags": ["survey-error", "surveying", "supreme-court"],
-        "verify": "The Von Schmidt survey (1873) and the 1893–99 survey."
+        "sources": ["https://archive.org/details/reportofdebates00cali", "https://www.law.cornell.edu/supremecourt/text/447/125"],
+        "verify": "The end date of the later survey (1899)."
       }
     ]
   },
@@ -482,16 +489,19 @@
         "segment_id": "AZ-CA",
         "anchor": [-114.55, 33.7],
         "physical": { "type": "river", "name": "Colorado River" },
-        "agreements": ["california-statehood-1850", "arizona-territory-1863", "arizona-v-california-1963", "arizona-statehood-1912"],
+        "agreements": ["california-statehood-1850", "arizona-territory-1863", "arizona-v-california-1963", "arizona-statehood-1912", "california-constitution-1849"],
         "established": "1850-09-09",
         "summary": "California's southeastern edge follows the Colorado River. The two states fought over the river's water for decades, including with the National Guard.",
         "points": [
+          "At the 1849 convention, a committee proposed borders that stopped short of the Colorado, because it thought the land there was worthless and the river couldn't be navigated.",
+          "W. E. Shannon and others wanted the river included. They argued it would help San Diego's trade with the interior of Mexico, and Shannon also wanted whatever navigation the river allowed.",
           "California's 1849 constitution followed the Colorado from 35° N down to Mexico.",
           "In 1934 Arizona's governor sent the National Guard to stop work on Parker Dam.",
           "In Arizona v. California (1963), the Supreme Court divided the lower Colorado's water among Arizona, California and Nevada.",
           "Shifting channels have left small pieces of each state on the other side of the river."
         ],
         "tags": ["river", "water-access", "supreme-court"],
+        "sources": ["https://archive.org/details/reportofdebates00cali"],
         "verify": "The 1934 Parker Dam episode."
       }
     ]
@@ -690,16 +700,21 @@
         "segment_id": "CA-MEX",
         "anchor": [-116.0, 32.62],
         "physical": { "type": "survey_line", "name": "Straight line from the Gila–Colorado confluence to the Pacific one marine league south of San Diego Bay" },
-        "agreements": ["treaty-of-guadalupe-hidalgo-1848"],
+        "agreements": ["treaty-of-guadalupe-hidalgo-1848", "california-constitution-1849", "california-statehood-1850"],
         "established": "1848-02-02",
         "summary": "The 1848 treaty drew a straight line from the meeting of the Gila and Colorado rivers to the Pacific, placed so that San Diego Bay was entirely in the United States.",
         "points": [
-          "The United States wanted San Diego Bay, the best natural harbor in the region.",
+          "President Polk's government wanted Baja California too, but told its negotiator, Nicholas Trist, in April 1847 not to break off talks over it.",
+          "San Diego was different. In October 1847, Secretary of State James Buchanan told Trist that the president regretted he had even considered giving it up. He called the port nearly as important for trade as San Francisco.",
+          "In September 1847, Mexico offered to give up only the part of California north of 37° N, which would have kept both San Diego and Los Angeles.",
+          "Mexico wanted to keep Baja California because it lies across a narrow gulf from Sonora. It also wanted a land route between the two.",
+          "A line due west from the meeting of the Gila and Colorado would have left San Diego's harbor in Mexico, so the border slants south to reach the coast below it.",
           "The treaty put the western end of the line one marine league (about 3 miles) south of the bay's southernmost point.",
           "The line was surveyed in 1849–51, and Monument 258 was set on the Pacific.",
           "Tijuana and San Diego are now one of the busiest border crossings in the world."
         ],
         "tags": ["treaty-with-mexico", "water-access", "surveying"],
+        "sources": ["https://archive.org/details/worksofjamesbuch06buch", "https://archive.org/details/treatybetweenun00mexigoog"],
         "verify": "The monument numbers on the Pacific (Initial Point / Monument 258)."
       }
     ]
