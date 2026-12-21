@@ -273,7 +273,7 @@
         "segment_id": "LA-MS-mississippi",
         "anchor": [-91.2, 32.2],
         "physical": { "type": "river", "name": "Mississippi River" },
-        "agreements": ["louisiana-statehood-1812", "mississippi-enabling-act-1817"],
+        "agreements": ["louisiana-statehood-1812", "mississippi-enabling-act-1817", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803"],
         "established": "1817-12-10",
         "summary": "North of 31°, the Mississippi River separates Louisiana from Mississippi. The river's channel changes have created disputes over land and islands.",
         "points": [
@@ -295,16 +295,19 @@
         "segment_id": "AR-LA",
         "anchor": [-92.5, 33.01],
         "physical": { "type": "parallel", "name": "33rd parallel north" },
-        "agreements": ["orleans-territory-1804", "louisiana-statehood-1812"],
+        "agreements": ["orleans-territory-1804", "louisiana-statehood-1812", "arkansas-statehood-1836"],
         "established": "1804-03-26",
         "summary": "When Congress divided the Louisiana Purchase in 1804, it drew the Territory of Orleans' northern edge at 33° N. That became Louisiana's border with Arkansas.",
         "points": [
+          "In 1803 Jefferson drafted a constitutional amendment dividing the Purchase along an east–west line, though not at 33°. One draft used 31° N, and another used the mouth of the Arkansas River.",
+          "His draft reserved the land north of the line for Native nations, in exchange for their land elsewhere. No new states could be formed there without another amendment. It was never adopted.",
           "The 1804 act split the Purchase into the Territory of Orleans (south of 33°) and the District of Louisiana (north of it).",
           "The Territory of Orleans became the state of Louisiana in 1812.",
           "The land north of 33° became part of Missouri Territory, then Arkansas Territory (1819)."
         ],
         "tags": ["graticule"],
-        "verify": ""
+        "sources": ["https://avalon.law.yale.edu/19th_century/jeffdraf.asp", "https://press-pubs.uchicago.edu/founders/print_documents/a2_2_2-3s25.html"],
+        "verify": "That the amendment was never adopted."
       }
     ]
   },
@@ -317,7 +320,7 @@
         "segment_id": "AR-TX-red-river",
         "anchor": [-94.3, 33.57],
         "physical": { "type": "river", "name": "Red River" },
-        "agreements": ["adams-onis-1819", "texas-annexation-1845"],
+        "agreements": ["adams-onis-1819", "texas-annexation-1845", "arkansas-statehood-1836"],
         "established": "1819-02-22",
         "summary": "The Adams–Onís line followed the Red River here. Arkansas Territory tried to govern land south of it as 'Miller County', claiming it was in the Louisiana Purchase.",
         "points": [
@@ -354,32 +357,36 @@
         "segment_id": "AR-OK-choctaw-line",
         "anchor": [-94.45, 34.5],
         "physical": { "type": "survey_line", "name": "Line due south from Fort Smith to the Red River (Choctaw line)" },
-        "agreements": ["choctaw-treaty-1825", "arkansas-territory-1819"],
+        "agreements": ["choctaw-treaty-1825", "arkansas-territory-1819", "arkansas-western-boundary-1824", "cherokee-treaty-1828", "arkansas-fort-smith-extension-1905", "arkansas-statehood-1836", "choctaw-treaty-1820"],
         "established": "1825-01-20",
         "summary": "Arkansas Territory's western edge was pulled back east to make room for nations removed from the Southeast. This southern half was set by an 1825 treaty with the Choctaw Nation.",
         "points": [
-          "Arkansas Territory (1819) at first reached farther west, into present-day Oklahoma.",
+          "Arkansas Territory (1819) at first reached farther west, into present-day Oklahoma. In 1824 Congress set its edge 40 miles west of Missouri's southwest corner.",
           "The federal government set aside the land to the west for nations being moved out of the Southeast.",
-          "An 1825 treaty with the Choctaw Nation set the line due south from Fort Smith to the Red River.",
+          "In 1820 the United States gave the Choctaw Nation land that reached into what is now southwestern Arkansas, in exchange for land in Mississippi.",
+          "The 1825 treaty says a large number of US settlers turned out to be living on that land, so the Choctaw gave the eastern part back.",
+          "An 1825 treaty with the Choctaw Nation set the line due south to the Red River, starting 100 paces east of Fort Smith. It called the line permanent.",
+          "In 1905 Congress let Arkansas add a small strip next to Fort Smith.",
           "After the Trail of Tears in the 1830s, the land west of this line became the Choctaw Nation."
         ],
         "tags": ["indian-removal", "surveying"],
-        "verify": "The 1825 treaty terms and what the line was originally."
+        "verify": ""
       },
       {
         "segment_id": "AR-OK-cherokee-line",
         "anchor": [-94.5, 35.8],
         "physical": { "type": "survey_line", "name": "Line from Fort Smith to the southwest corner of Missouri (Cherokee line)" },
-        "agreements": ["cherokee-treaty-1828", "arkansas-territory-1819"],
+        "agreements": ["cherokee-treaty-1828", "arkansas-territory-1819", "arkansas-western-boundary-1824", "arkansas-statehood-1836"],
         "established": "1828-05-06",
         "summary": "North of Fort Smith, an 1828 treaty with the Cherokee set the line, which angles slightly northwest to Missouri's corner.",
         "points": [
+          "The 1828 treaty says its aim was to give the Cherokee a permanent home that would never have 'the lines' or 'the jurisdiction of a Territory or State' extended over it.",
           "Cherokees living in Arkansas, the 'Old Settlers', agreed in 1828 to move west of this line.",
           "The line runs from Fort Smith to the southwest corner of Missouri.",
           "Later, Fort Smith's federal court, under Judge Isaac Parker (the 'Hanging Judge'), had jurisdiction over Indian Territory across the line."
         ],
         "tags": ["indian-removal", "surveying"],
-        "verify": "The 1828 treaty terms; Parker's court and its jurisdiction."
+        "verify": "Parker's court and its jurisdiction."
       }
     ]
   },
@@ -392,42 +399,45 @@
         "segment_id": "AR-MO-36-30",
         "anchor": [-92.5, 36.498],
         "physical": { "type": "parallel", "name": "36°30′ north" },
-        "agreements": ["missouri-statehood-1821", "arkansas-territory-1819", "missouri-compromise-1820"],
+        "agreements": ["missouri-statehood-1821", "arkansas-territory-1819", "missouri-compromise-1820", "arkansas-statehood-1836"],
         "established": "1821-08-10",
         "summary": "Congress used 36°30′ for the northern edge of Arkansas Territory in 1819. The 1820 Missouri Compromise made it Missouri's southern border and, farther west, the line between slave and free territory.",
         "points": [
+          "Citizens of Missouri Territory asked for this line in a petition presented to Congress in January 1818. They said their proposed borders took in most of the population and put the Missouri River through the middle of the state.",
           "Arkansas Territory was created in 1819 with its northern edge at 36°30′.",
           "Section 2 of the 1820 act that let Missouri form a state used the same parallel for its southern border.",
           "Section 8 of the same act banned slavery north of 36°30′ in the rest of the Louisiana Purchase.",
           "The line was used again in the Texas annexation and in the debates before the Civil War."
         ],
         "tags": ["slavery", "graticule", "congressional-equality"],
+        "sources": ["https://archive.org/details/historyofsouthea01doug"],
         "verify": ""
       },
       {
         "segment_id": "AR-MO-st-francis",
         "anchor": [-90.2, 36.25],
         "physical": { "type": "river", "name": "St. Francis River" },
-        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820", "arkansas-territory-1819"],
+        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820", "arkansas-territory-1819", "arkansas-statehood-1836"],
         "established": "1821-08-10",
-        "summary": "Missouri's 'Bootheel' drops below 36°30′. According to local tradition, that's because of one planter, John Hardeman Walker, who wanted his land in Missouri.",
+        "summary": "Missouri's 'Bootheel' drops below 36°30′. Residents there, led by the landowner John Hardeman Walker, wanted to stay with Missouri, according to a 1912 local history.",
         "points": [
-          "The 1820 boundaries took Missouri down the St. Francis River to 36° N, then east to the Mississippi.",
-          "Tradition gives the credit to Walker, a landowner who lobbied to stay in Missouri.",
-          "Others point out that the area's settlers had ties to the New Madrid district in Missouri, not to Arkansas."
+          "The notch first appears in the 1819 act creating Arkansas Territory. Its line ran west along 36° N, then up the St. Francis River to 36°30′. Missouri's 1820 act used the same line.",
+          "In late 1818 Missouri's territorial legislature asked Congress for even more land, reaching southwest to the White River. Congress gave it only the part east of the St. Francis.",
+          "A 1912 local history says residents, led by Walker, pushed for this. Their settlements traded with Missouri's, and Missouri was closer to becoming a state."
         ],
         "tags": ["river", "land-speculation"],
-        "verify": "How much the Walker story is legend; other reasons for the Bootheel."
+        "sources": ["https://archive.org/details/historyofsouthea01doug"],
+        "verify": "The legislature's request, against the original memorial."
       },
       {
         "segment_id": "AR-MO-36th-parallel",
         "anchor": [-90.0, 36.0],
         "physical": { "type": "parallel", "name": "36th parallel north (bottom of the Bootheel)" },
-        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820", "arkansas-territory-1819"],
+        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820", "arkansas-territory-1819", "arkansas-statehood-1836"],
         "established": "1821-08-10",
         "summary": "The bottom of the Bootheel is the 36th parallel, from the St. Francis River east to the Mississippi.",
         "points": [
-          "The 1820 boundary turned east at 36° N.",
+          "The 1819 act creating Arkansas Territory started its northern line here, and Missouri's 1820 act kept it.",
           "That added about 1,000 square miles of rich Delta land to Missouri.",
           "The Bootheel is now cotton and rice country, culturally closer to the Delta than to the rest of Missouri."
         ],
@@ -444,10 +454,12 @@
         "segment_id": "AR-MS",
         "anchor": [-90.9, 33.9],
         "physical": { "type": "river", "name": "Mississippi River (with cut-off land on both sides)" },
-        "agreements": ["mississippi-enabling-act-1817", "arkansas-statehood-1836"],
+        "agreements": ["mississippi-enabling-act-1817", "arkansas-statehood-1836", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803"],
         "established": "1836-06-15",
         "summary": "The Mississippi divides the Arkansas and Mississippi deltas. As the river meanders and cuts off loops, pieces of each state end up on the 'wrong' side.",
         "points": [
+          "The 1763 Treaty of Paris made the middle of the Mississippi the line between British and French land.",
+          "In 1783 the same line became the western edge of the United States. It was no longer a national border after 1803, when the Louisiana Purchase added the land that became Arkansas.",
           "Both states took the river's main channel as their boundary.",
           "When the river suddenly cuts a new channel (avulsion), the boundary stays in the old one, leaving land stranded across the river.",
           "The two states have gone to the Supreme Court several times over such land.",
@@ -466,17 +478,19 @@
         "segment_id": "AR-TN",
         "anchor": [-90.1, 35.4],
         "physical": { "type": "river", "name": "Mississippi River" },
-        "agreements": ["arkansas-statehood-1836", "arkansas-v-tennessee-1918"],
+        "agreements": ["arkansas-statehood-1836", "arkansas-v-tennessee-1918", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803"],
         "established": "1836-06-15",
         "summary": "The Mississippi separates Memphis from Arkansas. Here too, the river's shifts have left islands and cut-off land disputed between the states.",
         "points": [
+          "The 1763 Treaty of Paris made the middle of the Mississippi the line between British and French land. The Supreme Court traced this border back to that treaty.",
+          "In 1783 the same line became the western edge of the United States. It was no longer a national border after 1803, when the Louisiana Purchase added the land that became Arkansas.",
           "Tennessee's western edge since its founding has been the Mississippi.",
           "When Arkansas became a state in 1836, it took the river as its eastern edge.",
           "In Arkansas v. Tennessee (1918), the Supreme Court held that after a sudden channel change, the boundary stays in the old channel.",
           "Memphis grew as a cotton market and river port."
         ],
         "tags": ["river", "supreme-court"],
-        "verify": "The 1918 holding."
+        "verify": ""
       }
     ]
   },
@@ -488,7 +502,7 @@
         "segment_id": "MO-TN",
         "anchor": [-89.55, 36.25],
         "physical": { "type": "river", "name": "Mississippi River" },
-        "agreements": ["missouri-statehood-1821"],
+        "agreements": ["missouri-statehood-1821", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803"],
         "established": "1821-08-10",
         "summary": "A short stretch of the Mississippi between the Bootheel and Tennessee, in the area shaken by the 1811–12 New Madrid earthquakes.",
         "points": [

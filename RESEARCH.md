@@ -110,6 +110,24 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
   - Borders: CO-NM, CO-WY; also AZ-UT
   - Look at: the boundary clause of the 1859 Jefferson constitutions; the *Congressional Globe*, January–February 1861, debates on the Colorado bill
 
+- [ ] **Why does Missouri have the Bootheel?** Mostly answered. Stein (pp. 29–30) says influential residents wanted to stay with Missouri. [Robert Douglass's 1912 *History of Southeast Missouri*](https://archive.org/details/historyofsouthea01doug), vol. 1, p. 242, agrees and names John Hardeman Walker. He also quotes the territorial legislature's memorial, which asked for a line from the Mississippi at 36° to the mouth of the Black River, then up the White River to 36°30′. The acts of 1819 and 1820 give no reason.
+  - Borders: AR-MO-st-francis, AR-MO-36th-parallel
+  - Look at: the original memorial, and why Congress cut it back (*Annals of Congress*, 1818–19 and 1820); Douglass gives no source for Walker's role in the part we read
+
+- [ ] **Why 36°30′ between Missouri and Arkansas?** Citizens of Missouri Territory asked for it in a petition presented in January 1818, before the Missouri Compromise. [Douglass](https://archive.org/details/historyofsouthea01doug) (vol. 1, pp. 234–242) quotes it, and says the theory was that it left 3½ degrees for Arkansas, down to 33°. Stein says it extends the line dividing the states to the east.
+  - Borders: AR-MO-36-30
+  - Look at: the original petition; Douglass gives no source for the 3½ degrees
+
+- [ ] **Why 33° for the Territory of Orleans in 1804?** Stein (p. 28) says Jefferson proposed it, to include all the French settlements. The 1804 act gives no reason. In Jefferson's 1803 drafts the line is at [31°](https://avalon.law.yale.edu/19th_century/jeffdraf.asp) and then at the [mouth of the Arkansas River](https://press-pubs.uchicago.edu/founders/print_documents/a2_2_2-3s25.html).
+  - Borders: AR-LA
+  - Look at: the [*Papers of Thomas Jefferson* on Founders Online](https://founders.archives.gov/documents/Jefferson/01-40-02-0523-0001) (the editors' note on the amendment, and his letters to John Breckinridge and Albert Gallatin, August 1803 to early 1804; open in a browser, since the site blocks automated reading); *Annals of Congress*, early 1804
+
+- [ ] **Was Arkansas's western edge meant to continue Missouri's?** Stein (pp. 31–32) says so. But in May 1824 Congress [set it 40 miles west of Missouri's corner](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/4/STATUTE-4-Pg40.pdf).
+  - Borders: AR-OK-choctaw-line, AR-OK-cherokee-line
+  - Look at: *Annals of Congress*, 1819 and 1824, debates on the Arkansas bills
+- [ ] **What happened to the Choctaw leader Stein mentions?** The [1825 treaty](https://treaties.okstate.edu/treaties/treaty-with-the-choctaw-1825-0211) (Article 10) says Chief Puck-she-nubbee "died on his journey to see the President" and gives no cause. This is context, not a reason for the border.
+  - Borders: AR-OK-choctaw-line
+
 ### Confirms a fact
 - [ ] **When did Iowa's voters reject the smaller state?** We say twice, in 1845.
   - Borders: IA-MN
@@ -145,3 +163,7 @@ A running list, for deciding later whether and how to show these.
 - **Steamboats and Callville.** Stein, p. 24, says Congress moved Callville to Nevada right after steamboats arrived. The [act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/14/STATUTE-14-Pg43.pdf) is dated May 5, 1866. A [1943 history](https://en.wikisource.org/wiki/California_Historical_Society_Quarterly/Volume_22/Steam_Navigation_on_the_Colorado_River) says two attempts in 1865 fell short and the *Esmeralda* first reached Callville around the end of October 1866. That's after the act, but before Nevada accepted the land.
 - **How much land Arizona lost to Nevada.** Stein, p. 24, says 18,000 square miles. On our map it's about 11,600. The same act moved about 18,500 square miles from Utah to Nevada, so he may have used that figure.
 - **Whether Congress changed Colorado's southern border.** Stein, p. 26, says it reduced both the northern and southern borders that Colorado proposed. According to [Wikipedia](https://en.wikipedia.org/wiki/Jefferson_Territory), the settlers' 1859 Jefferson Territory already used 37° in the south, and only its northern border (43°) was cut back to 41°. Not checked against the original document yet; there may also have been other proposals.
+- **What Congress created below 33° in 1804.** Stein, p. 28, calls it a state. The [act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg283.pdf) made it the Territory of Orleans; Louisiana became a state in 1812.
+- **French settlements north of 33°.** Stein, p. 28, says the 33rd parallel was the extent of French settlement in the lower Louisiana Purchase. Arkansas Post, which the [National Park Service](https://www.nps.gov/arpo/learn/historyculture/index.htm) calls the first semi-permanent French settlement in the lower Mississippi River Valley (1686), is at about 34° N.
+- **Where the Choctaw line starts.** Stein, pp. 31–32, says 100 paces west of Fort Smith. The [1825 treaty](https://treaties.okstate.edu/treaties/treaty-with-the-choctaw-1825-0211) says "one hundred paces east of Fort Smith".
+- **What set the upper half of Arkansas's western border.** Stein, pp. 31–32, puts both halves under the Choctaw treaty. That treaty covers only the lower half. The upper half comes from the [1828 Cherokee treaty](https://treaties.okstate.edu/treaties/treaty-with-the-western-cherokee-1828-0288).

@@ -377,5 +377,40 @@
     "text": "Was this column of states, all with four degrees of height, really what Congress had in mind? Consider that nine years later, Colorado applied for statehood and proposed borders that would have made it somewhat larger than it is today. Because of its strong bargaining position (gold had just been discovered there and the Civil War was about to erupt), Colorado succeeded in obtaining borders that made it a bit larger than its neighboring states, but the two borders that Congress did adjust were Colorado's proposed northern and southern borders. It reduced them to 41 and 37, precisely the latitudes required to maintain the equally spaced states envisioned when Congress established 37 as the northern border of the New Mexico Territory and the future state of Arizona.",
     "segments": [],
     "agreements": []
+  },
+  {
+    "id": "stein-ar-south-33",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "28",
+    "text": "Toward that end, he and the Congress created a state for these new Americans that was small enough to govern effectively yet large enough to include all of the existing French settlements. At that time, the 33rd parallel represented the extent of those settlements in the lower region of the Louisiana Purchase.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-ar-north-notch",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "29–30",
+    "text": "The northern border of Arkansas is interrupted by a notch in the northeast corner. The fact that this corner belongs to Missouri reflects attitudes regarding Arkansas when it was separated from Missouri. Plantation owners and other wealthy residents in what would have become Arkansas' northeast corner wished to remain with the more populated territory, since it was currently seeking statehood, and because of its powerful hub at St. Louis. So influential were these individuals that accommodations were made to extend the Missouri line below 36°30′ by having it follow the St. Francis River south to the 36th parallel.",
+    "segments": [
+      "AR-MO-st-francis",
+      "AR-MO-36th-parallel"
+    ],
+    "agreements": []
+  },
+  {
+    "id": "stein-ar-west-choctaw",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "31–32",
+    "text": "The line that serves as the western border of southern Missouri was indeed intended to continue as the western edge of Arkansas. But in negotiating with the Choctaws in 1820, Jackson inadvertently gave them far more of Arkansas than he realized. The Choctaws, after considerable urging (including a possibly involuntary \"suicide\" of one of their leaders), renegotiated the border in 1824, agreeing to relocate farther west, but not as far west as the western border of Missouri.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-ar-west-fort-smith",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "31–32",
+    "text": "Under this later treaty, the eastern boundary of the Choctaw lands began 100 paces west of the southwest corner of the main garrison at Fort Smith. After 100 paces, the lower half of the boundary extended due south to its intersection with the Red River. The upper half angled slightly on a straight line to the southwest corner of Missouri. To this day, this line serves as the western border of Arkansas.",
+    "segments": [],
+    "agreements": []
   }
 ]

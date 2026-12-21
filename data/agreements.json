@@ -123,7 +123,9 @@
     "date": "1812-04-30",
     "type": "act",
     "summary": "Admitted Louisiana with its western limit on the Sabine River. Until the Adams–Onís Treaty, the land between the Sabine and the Arroyo Hondo had been a 'Neutral Ground' claimed by both the United States and Spain.",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg641.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -521,8 +523,10 @@
     "name": "Treaty of Paris",
     "date": "1783-09-03",
     "type": "treaty",
-    "summary": "Ended the Revolutionary War. It described the boundary with British North America in words (the St. Croix River, the 'highlands', the 45th parallel and the middle of the Great Lakes) based on inaccurate maps, which led to 60 years of disputes.",
-    "sources": [],
+    "summary": "Ended the Revolutionary War. It described the boundary with British North America in words (the St. Croix River, the 'highlands', the 45th parallel and the middle of the Great Lakes) based on inaccurate maps, which led to 60 years of disputes. It also made the middle of the Mississippi, down to 31° N, the western edge of the United States.",
+    "sources": [
+      "https://avalon.law.yale.edu/18th_century/paris.asp"
+    ],
     "reviewed": null
   },
   {
@@ -1284,7 +1288,42 @@
     "date": "1804-03-26",
     "type": "act",
     "summary": "Split the Purchase into the Territory of Orleans, south of 33° N, and the District of Louisiana to the north.",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg283.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "choctaw-treaty-1820",
+    "name": "Treaty of Doak's Stand",
+    "date": "1820-10-18",
+    "type": "treaty",
+    "summary": "The Choctaw Nation exchanged part of its land in Mississippi for land between the Arkansas and Red rivers, including part of what is now southwestern Arkansas. Andrew Jackson and Thomas Hinds negotiated for the United States.",
+    "sources": [
+      "https://treaties.okstate.edu/treaties/treaty-with-the-choctaw-1820-0191"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "arkansas-western-boundary-1824",
+    "name": "Act fixing Arkansas Territory's western boundary",
+    "date": "1824-05-26",
+    "type": "act",
+    "summary": "Set Arkansas Territory's western edge on a line running south from a point 40 miles west of Missouri's southwest corner to the Red River. Treaties in 1825 and 1828 moved it back east.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/4/STATUTE-4-Pg40.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "arkansas-fort-smith-extension-1905",
+    "name": "Act extending Arkansas's western boundary at Fort Smith",
+    "date": "1905-02-10",
+    "type": "act",
+    "summary": "Let Arkansas take in a small strip of Indian Territory next to Fort Smith, between the old state line and the Arkansas and Poteau rivers.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/33/STATUTE-33-Pg714.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1292,9 +1331,10 @@
     "name": "Treaty of Washington with the Choctaw",
     "date": "1825-01-20",
     "type": "treaty",
-    "summary": "Moved Arkansas Territory's western line back east to a line running due south from Fort Smith to the Red River.",
-    "verify": "The terms.",
-    "sources": [],
+    "summary": "The Choctaw Nation gave up its land east of a line running due south from 100 paces east of Fort Smith to the Red River. The treaty called the line permanent. It was needed because many US settlers were living on land promised to the Choctaw in 1820.",
+    "sources": [
+      "https://treaties.okstate.edu/treaties/treaty-with-the-choctaw-1825-0211"
+    ],
     "reviewed": null
   },
   {
@@ -1313,9 +1353,10 @@
     "name": "Treaty with the Western Cherokee",
     "date": "1828-05-06",
     "type": "treaty",
-    "summary": "The Arkansas Cherokee agreed to move west of a line from Fort Smith to the southwest corner of Missouri, which set Arkansas' northwestern line.",
-    "verify": "The terms.",
-    "sources": [],
+    "summary": "Defined Arkansas's western boundary: north from the Red River along the Choctaw line to the Arkansas River, then straight to Missouri's southwest corner. The Cherokee in Arkansas agreed to move west of it.",
+    "sources": [
+      "https://treaties.okstate.edu/treaties/treaty-with-the-western-cherokee-1828-0288"
+    ],
     "reviewed": null
   },
   {
@@ -1324,7 +1365,9 @@
     "date": "1836-06-15",
     "type": "act",
     "summary": "Admitted Arkansas as a slave state, paired with Michigan (admitted in 1837).",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/5/STATUTE-5-Pg50.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1333,8 +1376,9 @@
     "date": "1918-03-04",
     "type": "court_case",
     "summary": "Held that when the Mississippi changes course suddenly (avulsion), the boundary stays in the old channel.",
-    "verify": "The date and holding.",
-    "sources": [],
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/246/158"
+    ],
     "reviewed": null
   },
   {

@@ -290,7 +290,7 @@
         "segment_id": "IL-MO",
         "anchor": [-90.2, 38.6],
         "physical": { "type": "river", "name": "Mississippi River (main channel)" },
-        "agreements": ["louisiana-purchase-1803", "illinois-enabling-act-1818", "missouri-statehood-1821", "treaty-of-paris-1763"],
+        "agreements": ["louisiana-purchase-1803", "illinois-enabling-act-1818", "missouri-statehood-1821", "treaty-of-paris-1763", "treaty-of-paris-1783"],
         "established": "1821-08-10",
         "summary": "The Mississippi was the western edge of the United States until the Louisiana Purchase. Illinois and Missouri then took it as their border, although the river has since moved.",
         "points": [
@@ -314,7 +314,7 @@
         "segment_id": "IA-IL",
         "anchor": [-90.6, 41.5],
         "physical": { "type": "river", "name": "Mississippi River (middle of the main navigable channel)" },
-        "agreements": ["illinois-enabling-act-1818", "iowa-statehood-1846", "iowa-v-illinois-1893", "treaty-of-paris-1763"],
+        "agreements": ["illinois-enabling-act-1818", "iowa-statehood-1846", "iowa-v-illinois-1893", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803"],
         "established": "1846-12-28",
         "summary": "The upper Mississippi separates Iowa from Illinois. The Supreme Court decided in 1893 that the line follows the middle of the main navigable channel, not the geographic middle of the river.",
         "points": [
@@ -338,7 +338,7 @@
         "segment_id": "IA-WI",
         "anchor": [-91.15, 43.0],
         "physical": { "type": "river", "name": "Mississippi River" },
-        "agreements": ["wisconsin-territory-1836", "iowa-territory-1838", "iowa-statehood-1846", "treaty-of-paris-1763"],
+        "agreements": ["wisconsin-territory-1836", "iowa-territory-1838", "iowa-statehood-1846", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803"],
         "established": "1838-07-04",
         "summary": "When Wisconsin Territory was created in 1836 it covered both sides of the Mississippi. In 1838 the land west of the river became Iowa Territory.",
         "points": [
@@ -409,7 +409,7 @@
         "segment_id": "MN-WI-mississippi",
         "anchor": [-91.8, 44.2],
         "physical": { "type": "river", "name": "Mississippi River (Prescott to the Iowa line)" },
-        "agreements": ["wisconsin-statehood-1848", "minnesota-territory-1849", "treaty-of-paris-1763"],
+        "agreements": ["wisconsin-statehood-1848", "minnesota-territory-1849", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803"],
         "established": "1848-05-29",
         "summary": "Below the mouth of the St. Croix at Prescott, the Mississippi divides Wisconsin from Minnesota down to Iowa.",
         "points": [
@@ -495,7 +495,7 @@
         "segment_id": "KY-MO",
         "anchor": [-89.2, 36.75],
         "physical": { "type": "river", "name": "Mississippi River (including the Kentucky Bend)" },
-        "agreements": ["louisiana-purchase-1803", "missouri-statehood-1821", "missouri-v-kentucky-1871"],
+        "agreements": ["louisiana-purchase-1803", "missouri-statehood-1821", "missouri-v-kentucky-1871", "treaty-of-paris-1763", "treaty-of-paris-1783"],
         "established": "1821-08-10",
         "summary": "Kentucky's short Mississippi River border includes the Kentucky Bend, a looping meander that leaves a piece of Kentucky cut off from the rest of the state.",
         "points": [
