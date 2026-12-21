@@ -290,10 +290,11 @@
         "segment_id": "OH-WV",
         "anchor": [-81.3, 39.4],
         "physical": { "type": "river", "name": "Ohio River (low-water mark on the north bank)" },
-        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "west-virginia-statehood-1863"],
+        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "west-virginia-statehood-1863", "treaty-of-paris-1763"],
         "established": "1784",
         "summary": "Virginia gave up its land north of the Ohio River in 1784 but kept the river. The line is on the Ohio shore, so the river belongs to West Virginia.",
         "points": [
+          "In the French and Indian War (1754–63), Britain won the land between the Ohio and Mississippi rivers from France. The Ohio, that land's southern edge, was later used as a border by Ohio, Indiana and Illinois.",
           "Virginia's colonial claims reached north and west of the Ohio River.",
           "In 1784 Virginia ceded the land northwest of the river to the United States, which became the Northwest Territory.",
           "The cession kept the river itself in Virginia, so the boundary is the north (Ohio) bank.",

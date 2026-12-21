@@ -477,6 +477,19 @@
     "reviewed": null
   },
   {
+    "id": "treaty-of-paris-1763",
+    "name": "Treaty of Paris (1763)",
+    "date": "1763-02-10",
+    "type": "treaty",
+    "summary": "Ended the French and Indian War. France gave Britain its land east of the Mississippi, except New Orleans, including the land between the Ohio and Mississippi rivers. Those two rivers still form borders of Ohio, Indiana, Illinois and Wisconsin.",
+    "verify": "How the Ohio River became a boundary. The treaty never mentions the Ohio; that link rests on Stein's account of the war (p. 1). Check the Hansens, and whether the Quebec Act (1774) belongs on the Ohio River segments.",
+    "sources": [
+      "Mark Stein, How the States Got Their Shapes, p. 1",
+      "https://avalon.law.yale.edu/18th_century/paris763.asp"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "treaty-of-paris-1783",
     "name": "Treaty of Paris",
     "date": "1783-09-03",
