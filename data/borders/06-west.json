@@ -300,16 +300,15 @@
         "segment_id": "AZ-NM",
         "anchor": [-109.047, 34.0],
         "physical": { "type": "meridian", "name": "32nd meridian west of Washington (about 109°03′ W)" },
-        "agreements": ["arizona-territory-1863"],
+        "agreements": ["arizona-territory-1863", "colorado-territory-1861", "arizona-statehood-1912"],
         "established": "1863-02-24",
-        "summary": "During the Civil War, the Union split New Mexico Territory with a north–south line, not the east–west one Confederates and southern settlers had wanted.",
+        "summary": "Congress split New Mexico Territory in 1863 with a line running due south from Colorado's southwest corner. That left Arizona and New Mexico close to the same size.",
         "points": [
-          "Before the war, settlers in the south wanted a territory of 'Arizona' below 34° N.",
-          "In 1861 the Confederacy claimed a Confederate Arizona Territory south of the 34th parallel.",
-          "In 1863 the Union created Arizona Territory west of 32° west of Washington, a north–south division that ran against the Confederate plan.",
-          "This made Arizona and New Mexico similar tall rectangles."
+          "The corner was on the meridian 32° west of Washington, set as Colorado's western edge in 1861.",
+          "Today New Mexico is about 7% larger than Arizona. In 1863 the two were even closer, because Arizona also had what is now southern Nevada.",
+          "A north–south line also left each territory with part of the land from the Gadsden Purchase."
         ],
-        "tags": ["graticule", "civil-war", "slavery"],
+        "tags": ["graticule"],
         "verify": ""
       }
     ]
@@ -322,7 +321,7 @@
         "segment_id": "AZ-UT",
         "anchor": [-112.0, 37.0],
         "physical": { "type": "parallel", "name": "37th parallel north" },
-        "agreements": ["compromise-1850", "arizona-territory-1863"],
+        "agreements": ["compromise-1850", "arizona-territory-1863", "arizona-statehood-1912"],
         "established": "1850-09-09",
         "summary": "The 37th parallel separated Utah Territory from New Mexico Territory in 1850. The Grand Canyon country north of the river, the 'Arizona Strip', ended up in Arizona even though it's cut off from the rest of the state.",
         "points": [
@@ -350,8 +349,7 @@
         "points": [
           "Nevada Territory (1861) started at 39° west of Washington, after the Comstock silver strike.",
           "In 1862 Congress moved the line one degree east, to 38° W of Washington.",
-          "In 1866 it moved another degree, to 37° W, taking more land from Utah.",
-          "Congress wasn't sympathetic to Utah because of its Mormon government."
+          "In 1866 it moved another degree, to 37° W, taking about 18,500 more square miles from Utah. The act protected miners' existing claims in the Pahranagat and other mining districts."
         ],
         "tags": ["graticule", "mormon", "gold-rush"],
         "verify": "The three steps (1861, 1862, 1866) and the degrees."
@@ -409,7 +407,7 @@
         "segment_id": "AZ-NV-meridian",
         "anchor": [-114.049, 36.6],
         "physical": { "type": "meridian", "name": "37th meridian west of Washington" },
-        "agreements": ["nevada-expansion-1866"],
+        "agreements": ["nevada-expansion-1866", "arizona-statehood-1912"],
         "established": "1866-05-05",
         "summary": "Above the Colorado River, the Arizona–Nevada line is Nevada's eastern meridian.",
         "points": [
@@ -423,17 +421,18 @@
         "segment_id": "AZ-NV-colorado",
         "anchor": [-114.65, 35.7],
         "physical": { "type": "river", "name": "Colorado River (Lake Mead to the California line)" },
-        "agreements": ["nevada-expansion-1866"],
+        "agreements": ["nevada-expansion-1866", "arizona-statehood-1912"],
         "established": "1867-01-18",
         "summary": "Nevada's southern tip, between the Colorado River and California, was taken from Arizona Territory in 1866–67, over Arizona's protests.",
         "points": [
           "The land south of 37° and west of the Colorado had been Pah-Ute County, Arizona Territory.",
-          "Congress gave it to Nevada in 1866, and Nevada accepted it in 1867. Arizona protested for years.",
+          "Congress offered it to Nevada in May 1866, if Nevada's legislature agreed. Nevada accepted in January 1867. Arizona protested for years.",
+          "The land is about 11,600 square miles. It included Callville, a river landing the Mormons founded in 1864 to bring goods to Utah by steamboat.",
           "Hoover Dam (1936) and Lake Mead sit on the line.",
           "The tip gave Nevada the land where Las Vegas would grow."
         ],
         "tags": ["river", "boundary-dispute", "water-access"],
-        "verify": "Pah-Ute County; the date Nevada accepted the land (January 1867)."
+        "verify": "Pah-Ute County; the date Nevada accepted the land (January 1867); Arizona's protests."
       }
     ]
   },
@@ -483,7 +482,7 @@
         "segment_id": "AZ-CA",
         "anchor": [-114.55, 33.7],
         "physical": { "type": "river", "name": "Colorado River" },
-        "agreements": ["california-statehood-1850", "arizona-territory-1863", "arizona-v-california-1963"],
+        "agreements": ["california-statehood-1850", "arizona-territory-1863", "arizona-v-california-1963", "arizona-statehood-1912"],
         "established": "1850-09-09",
         "summary": "California's southeastern edge follows the Colorado River. The two states fought over the river's water for decades, including with the National Guard.",
         "points": [
@@ -614,7 +613,7 @@
         "segment_id": "NM-MEX",
         "anchor": [-107.5, 31.78],
         "physical": { "type": "survey_line", "name": "Gadsden Purchase lines (31°47′ N, 108°08′ W, 31°20′ N)" },
-        "agreements": ["gadsden-purchase-1853"],
+        "agreements": ["gadsden-purchase-1853", "new-mexico-southern-boundary-1854"],
         "established": "1853-12-30",
         "summary": "The 1848 line was based on a map that put El Paso in the wrong place. The Gadsden Purchase (1853) replaced it with these straight lines and gave the United States a southern route for a railroad.",
         "points": [
@@ -638,11 +637,12 @@
         "segment_id": "AZ-MEX-31-20",
         "anchor": [-110.2, 31.333],
         "physical": { "type": "parallel", "name": "31°20′ north" },
-        "agreements": ["gadsden-purchase-1853"],
+        "agreements": ["gadsden-purchase-1853", "arizona-statehood-1912", "new-mexico-southern-boundary-1854"],
         "established": "1853-12-30",
         "summary": "The Gadsden Purchase ran its southern line along 31°20′ west to the 111th meridian. Nogales sits on it.",
         "points": [
-          "The 1853 treaty's line follows 31°20′ from 109°03′ west to 111° W.",
+          "Arizona north of the Gila River came from Mexico in 1848. The land from the Gila south to this line came with the Gadsden Purchase, and Congress added it to New Mexico Territory in 1854.",
+          "The 1853 treaty ran the line along 31°20′ to 111° W. Arizona's part begins at New Mexico's corner, near 109°03′ W.",
           "Nogales, Arizona and Nogales, Sonora face each other across the line.",
           "The 1891–94 boundary survey set monuments along it."
         ],
@@ -653,22 +653,23 @@
         "segment_id": "AZ-MEX-diagonal",
         "anchor": [-112.6, 31.82],
         "physical": { "type": "survey_line", "name": "Straight line to the Colorado River 20 miles below the Gila" },
-        "agreements": ["gadsden-purchase-1853"],
+        "agreements": ["gadsden-purchase-1853", "arizona-statehood-1912", "new-mexico-southern-boundary-1854"],
         "established": "1853-12-30",
         "summary": "From 111° W, the line runs straight northwest to the Colorado River. Mexico kept the land at the head of the Gulf of California, so the United States has no port there.",
         "points": [
+          "The purchase was meant to provide land for a southern railroad to the Pacific. Secretary of State William Marcy told James Gadsden to negotiate a border that allowed for one, according to the State Department's history.",
           "American negotiators had wanted a port on the Gulf of California.",
-          "Mexico refused, and the line meets the Colorado 20 miles below the mouth of the Gila.",
+          "The line meets the Colorado 20 miles below the mouth of the Gila. The treaty gave Americans free passage by water through the Gulf of California instead.",
           "The diagonal runs through the Sonoran Desert, including Organ Pipe Cactus National Monument."
         ],
         "tags": ["treaty-with-mexico", "water-access", "surveying"],
-        "verify": ""
+        "verify": "That American negotiators wanted a port on the Gulf of California."
       },
       {
         "segment_id": "AZ-MEX-colorado",
         "anchor": [-114.78, 32.6],
         "physical": { "type": "river", "name": "Colorado River (Yuma)" },
-        "agreements": ["treaty-of-guadalupe-hidalgo-1848", "gadsden-purchase-1853"],
+        "agreements": ["treaty-of-guadalupe-hidalgo-1848", "gadsden-purchase-1853", "arizona-statehood-1912"],
         "established": "1853-12-30",
         "summary": "A short stretch of the Colorado near Yuma separates Arizona from Mexico before the line turns west into California.",
         "points": [

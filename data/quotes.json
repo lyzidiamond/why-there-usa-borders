@@ -333,5 +333,49 @@
       "AK-CAN-141st-meridian"
     ],
     "agreements": []
+  },
+  {
+    "id": "stein-az-south-angle",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "22–23",
+    "text": "The Gadsden Purchase accounts for the angle in Arizona's southern border that heads northwestward toward California. This border appears as if it misses California, ending 20 miles to the south.",
+    "segments": [
+      "AZ-MEX-diagonal"
+    ],
+    "agreements": [
+      "gadsden-purchase-1853"
+    ]
+  },
+  {
+    "id": "stein-az-south-20-miles",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "22–23",
+    "text": "Those 20 miles, which are specified in the treaty negotiated by James Gadsden, are the result of avoiding the Gila Mountains and of providing a buffer of land around the town of Yuma, Arizona, where the Gila River joins the Colorado River. This juncture had great importance for commerce in the years when the Colorado was navigable from Utah to the Gulf of California, an era that ended with the construction of the Hoover Dam (completed in 1936).",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-az-west-callville",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "24",
+    "text": "Immediately after steamboats came to Callville, Congress lopped it off Arizona and gave it to Nevada. In fact, Congress lopped off 18,000 square miles of Arizona—this being the triangle in Arizona's northwest corner—and added it to the southern end of Nevada.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-az-north-four-degrees",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "25–26",
+    "text": "By establishing the northern border of the New Mexico Territory at 37 degrees, Congress could then create a tier of Rocky Mountain states, each having four degrees of height, between the New Mexico Territory and the Canadian border.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-az-north-colorado-evidence",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "26",
+    "text": "Was this column of states, all with four degrees of height, really what Congress had in mind? Consider that nine years later, Colorado applied for statehood and proposed borders that would have made it somewhat larger than it is today. Because of its strong bargaining position (gold had just been discovered there and the Civil War was about to erupt), Colorado succeeded in obtaining borders that made it a bit larger than its neighboring states, but the two borders that Congress did adjust were Colorado's proposed northern and southern borders. It reduced them to 41 and 37, precisely the latitudes required to maintain the equally spaced states envisioned when Congress established 37 as the northern border of the New Mexico Territory and the future state of Arizona.",
+    "segments": [],
+    "agreements": []
   }
 ]

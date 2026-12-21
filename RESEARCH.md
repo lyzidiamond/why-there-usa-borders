@@ -86,6 +86,30 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
   - 141°: George Canning to Stratford Canning, December 1824: "the latter being the parallel which falls more directly on Mount Elias."
   - The scanned text has errors, so check both quotes against the page images.
 
+- [ ] **Why was New Mexico Territory split north to south in 1863?** Stein says Congress wanted equal states. The act gives no reason.
+  - Measured on our map: New Mexico is 121,615 square miles and Arizona 114,026. With the land later given to Nevada, Arizona was about 125,700 in 1863, so the two were within about 3%. But the line also just extends Colorado's 1861 western edge, so the near-equal sizes could be a side effect.
+  - An east–west split at 34° N was proposed earlier (from memory). It matters here only if the debates show that Congress chose the north–south line because of it.
+  - Borders: AZ-NM
+  - Look at: the *Congressional Globe*, 1862–63, debates on the Arizona bill
+- [ ] **Why does the Gadsden line slant, and why does it end 20 miles below the Gila?** The [treaty](https://avalon.law.yale.edu/19th_century/mx1853.asp) gives the line but no reason. Stein (pp. 22–23) says the 20 miles avoid the Gila Mountains and leave a buffer around Yuma.
+  - Borders: AZ-MEX-diagonal, AZ-MEX-31-20, AZ-MEX-colorado
+  - Look at: William Marcy's instructions to Gadsden, July 1853 (National Archives, Diplomatic Instructions, Mexico, vol. 16; No. 4, July 16, covers the land needed for a railroad south of the Gila); Gadsden's dispatches, 1853; Paul Garber, *The Gadsden Treaty* (1923)
+  - Also check: whether the 20 miles was in the treaty Gadsden signed or came from the Senate's 1854 changes, which reduced the land bought
+
+- [ ] **Why did Congress give Nevada the land west of the Colorado in 1866?** Stein links it to steamboats reaching Callville. The act gives no reason, but it does protect miners' existing claims.
+  - Borders: AZ-NV-colorado, AZ-NV-meridian, NV-UT
+  - Look at: the *Congressional Globe*, early 1866, debates on Nevada's boundaries; Arizona Territory's protests to Congress
+
+- [ ] **Why did Congress choose 37° between Utah and New Mexico in 1850, not 36°30′?** Arizona's northern border comes from this line. Stein (pp. 25–26) says it let Congress fit a tier of Rocky Mountain states, each four degrees tall, between New Mexico Territory and Canada. The 1850 acts name the parallel and give no reason.
+  - The arithmetic works: 37° to 49° is 12 degrees, and Colorado (37°–41°) and Wyoming (41°–45°) are each four degrees tall. Most of Montana runs from 45° to 49°.
+  - But the 1850 act made Utah Territory five degrees tall (37°–42°). The 41° line came with Colorado Territory in 1861, so check whether anyone in 1850 mentioned four-degree states.
+  - Borders: AZ-UT; also CO-NM and KS-OK, which use the same parallel
+  - Look at: the *Congressional Globe*, 31st Congress, 1st session, summer 1850, Senate debates on the Utah and New Mexico bills
+
+- [ ] **What borders did Colorado's settlers propose, and why did Congress change them to 37° and 41°?** Stein (p. 26) says Congress cut back both the northern and southern borders, and treats that as evidence for a four-degree plan.
+  - Borders: CO-NM, CO-WY; also AZ-UT
+  - Look at: the boundary clause of the 1859 Jefferson constitutions; the *Congressional Globe*, January–February 1861, debates on the Colorado bill
+
 ### Confirms a fact
 - [ ] **When did Iowa's voters reject the smaller state?** We say twice, in 1845.
   - Borders: IA-MN
@@ -117,3 +141,7 @@ A running list, for deciding later whether and how to show these.
 - **Why 54°40′.** Stein, pp. 19–20, says it preserved Queen Charlotte Sound and the port of Vancouver. The [letters](https://archive.org/details/proceedingsofala02alasuoft) say it kept Prince of Wales Island whole for Russia. The change from 55° also moved the line south, in Russia's favor.
 - **Why 141° W.** Stein, p. 20, says it's the midpoint of the coast with barrier islands, whose harbors the Russians most wanted, and also mentions Mount St. Elias. The [letters](https://archive.org/details/proceedingsofala02alasuoft) support only the mountain. Russia proposed 139°; it was Britain that asked for 141°, so Russia's wish for harbors doesn't explain it. By a rough measurement, the midpoint from Sitkinak Strait to Ketchikan is about 142° to 143° W.
 - **What Russia wanted from the coastal strip.** Stein, p. 20, says safe harbors. In the [letters](https://archive.org/details/proceedingsofala02alasuoft), Russia's "principal motive" was that without the strip its island posts would have no support and would be "at the mercy" of foreign posts on the mainland.
+- **When steamboats stopped running on the Colorado.** Stein, pp. 22–23, says the river was navigable from Utah to the Gulf until Hoover Dam (completed 1936). The [National Park Service](https://www.nps.gov/lake/learn/historyculture/steamboats-on-the-colorado-river.htm) says steamboats typically ran from the Gulf to the Virgin River, in what is now Nevada, from 1852 to 1909.
+- **Steamboats and Callville.** Stein, p. 24, says Congress moved Callville to Nevada right after steamboats arrived. The [act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/14/STATUTE-14-Pg43.pdf) is dated May 5, 1866. A [1943 history](https://en.wikisource.org/wiki/California_Historical_Society_Quarterly/Volume_22/Steam_Navigation_on_the_Colorado_River) says two attempts in 1865 fell short and the *Esmeralda* first reached Callville around the end of October 1866. That's after the act, but before Nevada accepted the land.
+- **How much land Arizona lost to Nevada.** Stein, p. 24, says 18,000 square miles. On our map it's about 11,600. The same act moved about 18,500 square miles from Utah to Nevada, so he may have used that figure.
+- **Whether Congress changed Colorado's southern border.** Stein, p. 26, says it reduced both the northern and southern borders that Colorado proposed. According to [Wikipedia](https://en.wikipedia.org/wiki/Jefferson_Territory), the settlers' 1859 Jefferson Territory already used 37° in the south, and only its northern border (43°) was cut back to 41°. Not checked against the original document yet; there may also have been other proposals.

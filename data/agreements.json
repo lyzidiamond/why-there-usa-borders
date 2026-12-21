@@ -144,7 +144,8 @@
     "type": "act",
     "summary": "A package of laws that admitted California as a free state, created the New Mexico and Utah territories, and paid Texas $10 million to give up its claims to the upper Rio Grande. The payment fixed Texas's western and northern borders.",
     "sources": [
-      "https://www.archives.gov/milestone-documents/compromise-of-1850"
+      "https://www.archives.gov/milestone-documents/compromise-of-1850",
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/9/STATUTE-9-Pg453.pdf"
     ],
     "reviewed": null
   },
@@ -1513,8 +1514,10 @@
     "name": "Arizona Organic Act",
     "date": "1863-02-24",
     "type": "act",
-    "summary": "Split New Mexico Territory along 32° west of Washington, creating Arizona Territory as a tall rectangle rather than a southern strip.",
-    "sources": [],
+    "summary": "Split New Mexico Territory along a line running due south from the southwest corner of Colorado Territory, creating Arizona Territory on the west side.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/12/STATUTE-12-Pg664.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1532,8 +1535,10 @@
     "date": "1866-05-05",
     "type": "act",
     "summary": "Moved Nevada's eastern line from 38° to 37° west of Washington and added the land south of 37° and west of the Colorado. Nevada accepted the land in January 1867.",
-    "verify": "The earlier 1862 one-degree move; the acceptance date.",
-    "sources": [],
+    "verify": "The date Nevada accepted the land.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/14/STATUTE-14-Pg43.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1649,7 +1654,9 @@
     "date": "1848-02-02",
     "type": "treaty",
     "summary": "Ended the Mexican–American War. Mexico ceded California and the Southwest, and the boundary was set along the Rio Grande, the Gila and a line to the Pacific south of San Diego.",
-    "sources": [],
+    "sources": [
+      "https://avalon.law.yale.edu/19th_century/guadhida.asp"
+    ],
     "reviewed": null
   },
   {
@@ -1657,9 +1664,22 @@
     "name": "Gadsden Purchase",
     "date": "1853-12-30",
     "type": "treaty",
-    "summary": "The United States bought about 30,000 square miles south of the Gila for $10 million. The deal replaced the disputed 1848 line with straight lines and secured a southern railroad route.",
-    "verify": "The area and the ratification date (1854).",
-    "sources": [],
+    "summary": "The United States bought about 30,000 square miles south of the Gila for $10 million. The deal replaced the disputed 1848 line with straight lines and secured a southern railroad route. The Senate approved a revised version, with less land, on April 25, 1854.",
+    "sources": [
+      "https://avalon.law.yale.edu/19th_century/mx1853.asp",
+      "https://history.state.gov/milestones/1830-1860/gadsden-purchase"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "new-mexico-southern-boundary-1854",
+    "name": "Act declaring the southern boundary of New Mexico",
+    "date": "1854-08-04",
+    "type": "act",
+    "summary": "Added the land bought in the Gadsden Purchase to New Mexico Territory, which then included Arizona.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/10/STATUTE-10-Pg575.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1944,6 +1964,19 @@
     "type": "court_case",
     "summary": "Held that Illinois couldn't hand over the lake bed of Chicago's harbor to a railroad, because the state holds such lands in trust for the public. This is the founding 'public trust doctrine' case.",
     "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "arizona-statehood-1912",
+    "name": "Arizona Enabling Act and statehood",
+    "date": "1910-06-20",
+    "type": "act",
+    "summary": "Let Arizona write a constitution and join the Union. The constitution describes the full boundary, including the Gadsden line, the meridian with New Mexico, 37° N and the Colorado River. Arizona became a state on February 14, 1912.",
+    "verify": "The date of statehood.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/36/STATUTE-36-Pg557.pdf",
+      "https://www.azleg.gov/const/1/1.htm"
+    ],
     "reviewed": null
   }
 ]
