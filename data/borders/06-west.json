@@ -236,14 +236,16 @@
         "segment_id": "CO-WY",
         "anchor": [-106.5, 41.0],
         "physical": { "type": "parallel", "name": "41st parallel north" },
-        "agreements": ["colorado-territory-1861", "wyoming-territory-1868"],
+        "agreements": ["colorado-territory-1861", "wyoming-territory-1868", "kansas-nebraska-act-1854", "colorado-statehood-1876"],
         "established": "1861-02-28",
         "summary": "Colorado's northern edge, the 41st parallel, later became Wyoming's southern edge. Both states are rectangles.",
         "points": [
+          "In 1859, gold-field settlers proposed a 'State of Jefferson' that reached north to 43° N. Congress stopped Colorado at 41° in 1861.",
           "Colorado (1861) and Wyoming (1868) were both drawn entirely with lines of latitude and longitude.",
           "Neither is a perfect rectangle on the ground, because surveyors' errors are built into the lines.",
           "Cheyenne grew just north of the line as a Union Pacific railroad town."
         ],
+        "sources": ["https://archive.org/details/bub_gb_reAzi82TlZUC"],
         "tags": ["graticule", "railroad"],
         "verify": ""
       }
@@ -257,14 +259,17 @@
         "segment_id": "CO-UT",
         "anchor": [-109.05, 39.0],
         "physical": { "type": "meridian", "name": "32nd meridian west of Washington (about 109°03′ W)" },
-        "agreements": ["colorado-territory-1861"],
+        "agreements": ["colorado-territory-1861", "compromise-1850", "colorado-statehood-1876"],
         "established": "1861-02-28",
         "summary": "Colorado's western edge is a meridian measured from Washington. As surveyed, it has jogs that make Colorado a polygon with more than four sides.",
         "points": [
+          "In 1859, gold-field settlers proposed a 'State of Jefferson' that reached west to 110° W, about 50 miles past today's border.",
+          "The bill the Senate took up in January 1861 used almost the same line, 33° west of Washington. It was moved one degree east, to 32°, so that Utah's settlers there wouldn't be divided.",
           "The 1861 act set Colorado's western line at 32° west of Washington.",
           "The 1878–79 survey drifted in places. Those jogs are now the official line.",
           "Counting the jogs, Colorado has hundreds of sides, not four."
         ],
+        "sources": ["https://archive.org/details/bub_gb_reAzi82TlZUC", "https://archive.org/details/sim_united-states-congress-congressional-globe_1861-01-31_39", "https://archive.org/details/sim_united-states-congress-congressional-globe_1861-02-05_45"],
         "tags": ["graticule", "survey-error"],
         "verify": "Who did the survey and when (Rollin Reeves, 1878?)."
       }
@@ -278,17 +283,21 @@
         "segment_id": "CO-NM",
         "anchor": [-105.5, 37.0],
         "physical": { "type": "parallel", "name": "37th parallel north (with survey jogs)" },
-        "agreements": ["colorado-territory-1861", "new-mexico-v-colorado-1925"],
+        "agreements": ["colorado-territory-1861", "new-mexico-v-colorado-1925", "compromise-1850", "colorado-statehood-1876"],
         "established": "1861-02-28",
         "summary": "When Colorado was created on the 37th parallel, it took the upper San Luis Valley from New Mexico Territory. Survey errors along the line went to the Supreme Court.",
         "points": [
           "New Mexico Territory (1850) had reached north to 38° N.",
           "Colorado's rectangle took the land between 37° and 38°, including Hispanic villages in the San Luis Valley.",
+          "The bill the Senate took up in January 1861 followed New Mexico's old border. A change on February 4 used 37° all the way across instead.",
+          "New Mexico's delegate in Congress wanted the Spanish-speaking settlers there kept with New Mexico. Senator Green, who managed the bill, said borders should serve 'the permanent good of the Territory, rather than a temporary accommodation'.",
+          "Senator Stephen Douglas objected that the line cut off people 'entirely identified with New Mexico'.",
           "The Darling survey (1868) placed the line slightly off the parallel in places.",
           "In New Mexico v. Colorado (1925), the Supreme Court upheld the surveyed line over the true parallel."
         ],
+        "sources": ["https://archive.org/details/sim_united-states-congress-congressional-globe_1861-01-31_39", "https://archive.org/details/sim_united-states-congress-congressional-globe_1861-02-05_45", "https://archive.org/details/sim_united-states-congress-congressional-globe_1861-02-07_48"],
         "tags": ["graticule", "survey-error", "supreme-court"],
-        "verify": "The Darling survey (1868); the 1925 holding."
+        "verify": "Which villages were in the San Luis Valley in 1861."
       }
     ]
   },

@@ -383,7 +383,7 @@
         "segment_id": "CO-NE-41st-parallel",
         "anchor": [-103.0, 41.002],
         "physical": { "type": "parallel", "name": "41st parallel north" },
-        "agreements": ["colorado-territory-1861"],
+        "agreements": ["colorado-territory-1861", "kansas-nebraska-act-1854", "colorado-statehood-1876"],
         "established": "1861-02-28",
         "summary": "Colorado was drawn as a rectangle in 1861. Its northern edge at 41° N cut off the bottom of Nebraska's panhandle.",
         "points": [
@@ -398,7 +398,7 @@
         "segment_id": "CO-NE-meridian",
         "anchor": [-102.0515, 40.5],
         "physical": { "type": "meridian", "name": "25th meridian west of Washington (about 102°03′ W)" },
-        "agreements": ["colorado-territory-1861"],
+        "agreements": ["colorado-territory-1861", "kansas-nebraska-act-1854", "colorado-statehood-1876"],
         "established": "1861-02-28",
         "summary": "The eastern edge of the Colorado rectangle meets Nebraska for a short stretch between 40° and 41° N, where Colorado's corner fits into Nebraska.",
         "points": [
@@ -419,17 +419,20 @@
         "segment_id": "CO-KS",
         "anchor": [-102.044, 38.5],
         "physical": { "type": "meridian", "name": "25th meridian west of Washington" },
-        "agreements": ["kansas-statehood-1861", "colorado-territory-1861"],
+        "agreements": ["kansas-statehood-1861", "colorado-territory-1861", "kansas-constitution-1859", "kansas-nebraska-act-1854", "colorado-statehood-1876"],
         "established": "1861-01-29",
         "summary": "Kansas Territory once reached the Rockies, and Denver began as a Kansas town. When Kansas became a state in 1861, it was cut back to this meridian.",
         "points": [
           "Kansas Territory (1854) reached west to the Continental Divide.",
           "Denver was founded in 1858 in what was then Arapahoe County, Kansas Territory.",
+          "Kansas chose this line itself, at its 1859 constitutional convention. A delegate said it followed a sandy divide where no one who wanted to be in Kansas would be cut off.",
+          "Some delegates wanted to keep everything out to the Rockies. Another argued that the gold miners had different needs and could end up controlling the state.",
           "When Kansas was admitted in January 1861, its western line was set at 25° west of Washington.",
           "A month later, Congress organized Colorado Territory west of the line."
         ],
+        "sources": ["https://archive.org/details/kansasconstituti00kans", "https://www.kshs.org/p/kansas-historical-quarterly-kansas-territory-and-its-boundary-question/13180"],
         "tags": ["graticule", "gold-rush", "slavery"],
-        "verify": "Denver's founding in Arapahoe County, Kansas Territory (1858)."
+        "verify": "That Denver was in Arapahoe County when it was founded."
       }
     ]
   },
@@ -441,7 +444,7 @@
         "segment_id": "CO-OK",
         "anchor": [-102.5, 36.995],
         "physical": { "type": "parallel", "name": "37th parallel north" },
-        "agreements": ["colorado-territory-1861", "oklahoma-statehood-1907"],
+        "agreements": ["colorado-territory-1861", "oklahoma-statehood-1907", "colorado-statehood-1876"],
         "established": "1861-02-28",
         "summary": "Colorado's southern edge at 37° meets the western tip of the Oklahoma panhandle, the old 'No Man's Land'.",
         "points": [
