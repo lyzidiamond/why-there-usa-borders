@@ -132,7 +132,9 @@
     "date": "1845-12-29",
     "type": "act",
     "summary": "Texas joined the Union and took over the Republic of Texas's border with the United States, which ran along the Sabine and Red rivers as defined in Adams–Onís.",
-    "sources": [],
+    "sources": [
+      "https://avalon.law.yale.edu/19th_century/texan01.asp"
+    ],
     "reviewed": null
   },
   {
@@ -141,7 +143,9 @@
     "date": "1850-09-09",
     "type": "act",
     "summary": "A package of laws that admitted California as a free state, created the New Mexico and Utah territories, and paid Texas $10 million to give up its claims to the upper Rio Grande. The payment fixed Texas's western and northern borders.",
-    "sources": [],
+    "sources": [
+      "https://www.archives.gov/milestone-documents/compromise-of-1850"
+    ],
     "reviewed": null
   },
   {
@@ -195,7 +199,9 @@
     "date": "1820-03-06",
     "type": "act",
     "summary": "Admitted Missouri as a slave state and Maine as a free state, and banned slavery in the rest of the Louisiana Purchase north of 36°30′. The line came back in the Texas annexation terms of 1845, which is why the Texas panhandle stops there.",
-    "sources": [],
+    "sources": [
+      "https://www.archives.gov/milestone-documents/missouri-compromise"
+    ],
     "reviewed": null
   },
   {
@@ -1246,7 +1252,9 @@
     "date": "1854-05-30",
     "type": "act",
     "summary": "Organized Kansas and Nebraska territories, divided at 40° N, and repealed the Missouri Compromise's ban on slavery, leaving it to settlers to decide.",
-    "sources": [],
+    "sources": [
+      "https://avalon.law.yale.edu/19th_century/kanneb.asp"
+    ],
     "reviewed": null
   },
   {

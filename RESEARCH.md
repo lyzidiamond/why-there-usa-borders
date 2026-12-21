@@ -39,6 +39,13 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
   - Borders: IA-MN; possibly the later western states
   - Look at: *Congressional Globe*, 28th Congress, 2nd session (early 1845)
 
+- [ ] **Why does the Texas panhandle stop at 36°30′?** Our story says it's because of the Missouri Compromise line. The 1845 annexation resolution bans slavery in any new state formed north of it, but the 1850 act that set the border gives no reason.
+  - Borders: OK-TX-36-30
+  - Look at: the 1850 debates on the Texas boundary bill (*Congressional Globe*, 31st Congress, 1st session). [1845 resolution](https://avalon.law.yale.edu/19th_century/texan01.asp), [1850 act](https://www.archives.gov/milestone-documents/compromise-of-1850)
+- [ ] **Why 37° for Kansas's southern border?** Our story says it follows the edge of the Cherokee lands; Stein (p. 7) puts this line down to the failure to compromise over slavery. The Kansas–Nebraska Act only names the parallel.
+  - Borders: KS-OK; also AZ-UT, which used 37° first, in 1850
+  - Look at: the 1854 Kansas–Nebraska debates (*Congressional Globe*, 33rd Congress, 1st session); the Cherokee treaties of 1828 and 1835. [1854 act](https://avalon.law.yale.edu/19th_century/kanneb.asp)
+
 ### Confirms a fact
 - [ ] **When did Iowa's voters reject the smaller state?** We say twice, in 1845.
   - Borders: IA-MN

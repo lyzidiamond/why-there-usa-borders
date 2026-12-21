@@ -50,7 +50,7 @@ for (const f of lines.features) {
 features.sort((a, b) => (b.properties['@popup'] === 'panel') - (a.properties['@popup'] === 'panel'));
 
 const map = {
-  name: 'How the States Got Their Shapes',
+  name: 'Why Is That Border There?',
   description: 'Every US state border, and why it is where it is. Click a colored line to read its story: the river, ridge or line of latitude it follows, and the treaty, charter, act or court case that put it there.',
   basemap: { type: 'SQUIDMAPS', style: 'gray', opacity: 1, labelVisibility: false },
   extent: { zoom: { mode: 'range', min: 2, max: 10 }, bounds: null, initialBounds: [-125, 24, -66.5, 49.5], scrollZoom: true },

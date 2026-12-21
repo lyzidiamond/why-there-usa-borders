@@ -372,7 +372,7 @@
         "segment_id": "AR-MO-36-30",
         "anchor": [-92.5, 36.498],
         "physical": { "type": "parallel", "name": "36°30′ north" },
-        "agreements": ["missouri-statehood-1821", "arkansas-territory-1819"],
+        "agreements": ["missouri-statehood-1821", "arkansas-territory-1819", "missouri-compromise-1820"],
         "established": "1821-08-10",
         "summary": "Missouri's southern line at 36°30′ came before the Missouri Compromise. Congress then used it as the dividing line between slave and free territory.",
         "points": [
@@ -388,7 +388,7 @@
         "segment_id": "AR-MO-st-francis",
         "anchor": [-90.2, 36.25],
         "physical": { "type": "river", "name": "St. Francis River" },
-        "agreements": ["missouri-statehood-1821"],
+        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820"],
         "established": "1821-08-10",
         "summary": "Missouri's 'Bootheel' drops below 36°30′. According to local tradition, that's because of one planter, John Hardeman Walker, who wanted his land in Missouri.",
         "points": [
@@ -403,7 +403,7 @@
         "segment_id": "AR-MO-36th-parallel",
         "anchor": [-90.0, 36.0],
         "physical": { "type": "parallel", "name": "36th parallel north (bottom of the Bootheel)" },
-        "agreements": ["missouri-statehood-1821"],
+        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820"],
         "established": "1821-08-10",
         "summary": "The bottom of the Bootheel is the 36th parallel, from the St. Francis River east to the Mississippi.",
         "points": [

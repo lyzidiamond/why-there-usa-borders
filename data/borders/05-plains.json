@@ -28,7 +28,7 @@
         "segment_id": "MO-OK",
         "anchor": [-94.618, 36.75],
         "physical": { "type": "meridian", "name": "Missouri's western meridian (through the mouth of the Kansas River)" },
-        "agreements": ["missouri-statehood-1821"],
+        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820"],
         "established": "1821-08-10",
         "summary": "Missouri's western edge is a meridian running through the mouth of the Kansas River. South of Kansas, it separates Missouri from what was Indian Territory.",
         "points": [
@@ -50,7 +50,7 @@
         "segment_id": "KS-MO-meridian",
         "anchor": [-94.615, 38.0],
         "physical": { "type": "meridian", "name": "Missouri's western meridian (through the mouth of the Kansas River)" },
-        "agreements": ["missouri-statehood-1821", "kansas-nebraska-act-1854"],
+        "agreements": ["missouri-statehood-1821", "kansas-nebraska-act-1854", "missouri-compromise-1820"],
         "established": "1821-08-10",
         "summary": "Missouri's 1820 western line, a meridian through the mouth of the Kansas River, became the front line of 'Bleeding Kansas' in the fight over slavery.",
         "points": [

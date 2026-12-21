@@ -106,6 +106,10 @@ drawn.
 
 ## Data model
 
+**Framing (decided by the user, 2026-12-20):** the project answers one question for every border: "why is that state border
+there?" Stein's book is one of many resources that help answer it, not the base of the project. Where sources disagree, show it.
+The app is titled "Why Is That Border There?"; the folder and package keep the old name.
+
 **Story text (updated by the user, 2026-12-20):** quotes from Mark Stein's book are shown together with the generated
 `summary` and `points`; the user will decide later what to keep, so don't delete either. Quotes live in `data/quotes.json`:
 `id`, `source`, `page`, `text`, and the `segments` and `agreements` they apply to. `commentary` (on a segment or agreement) is

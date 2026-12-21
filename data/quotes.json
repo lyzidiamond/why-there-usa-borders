@@ -92,5 +92,25 @@
     "agreements": [
       "nootka-convention-1790"
     ]
+  },
+  {
+    "id": "stein-7-slavery-lines",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "7",
+    "text": "The long line that defines (with a few deviations) the southern borders of Virginia, Kentucky, Missouri, and the Oklahoma Panhandle tells a tale of the struggle to contain the conflict over slavery. Just above that line is another line, this one defining the northern border of the Oklahoma Panhandle and the southern borders of Kansas, Colorado, and Utah. The story behind this second line reveals the failure of the struggle to compromise when the issue was slavery.",
+    "segments": [
+      "NC-VA",
+      "TN-VA",
+      "KY-TN-walker-line",
+      "KY-TN-tennessee-river",
+      "KY-TN-mississippi-section",
+      "AR-MO-36-30",
+      "OK-TX-36-30",
+      "KS-OK",
+      "CO-OK",
+      "CO-NM",
+      "AZ-UT"
+    ],
+    "agreements": []
   }
 ]

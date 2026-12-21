@@ -27,7 +27,7 @@ export function createSidebar(el: HTMLElement, data: Stories, store: Store) {
 
   el.innerHTML = `
     <header class="intro">
-      <h1>How the States Got Their Shapes</h1>
+      <h1>Why Is That Border There?</h1>
       <p>Every US state border, and why it is where it is. Click a line to read its story: the river, ridge or line of
       latitude it follows, and the treaty, charter, act or court case that put it there.</p>
       <button class="index-link" data-action="open-index">Browse every border, state by state →</button>
