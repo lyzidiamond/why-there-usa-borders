@@ -518,7 +518,7 @@
         "segment_id": "MN-CAN-49th-parallel",
         "anchor": [-96.2, 49.0],
         "physical": { "type": "parallel", "name": "49th parallel north" },
-        "agreements": ["convention-1818"],
+        "agreements": ["convention-1818", "louisiana-purchase-1803"],
         "established": "1818-10-20",
         "summary": "The 1818 Convention set the 49th parallel as the boundary from Lake of the Woods to the Rockies, swapping pieces of the Red River basin between the two countries.",
         "points": [

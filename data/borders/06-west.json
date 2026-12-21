@@ -505,7 +505,7 @@
         "segment_id": "MT-CAN",
         "anchor": [-110.0, 49.0],
         "physical": { "type": "parallel", "name": "49th parallel north" },
-        "agreements": ["convention-1818", "oregon-treaty-1846"],
+        "agreements": ["convention-1818", "oregon-treaty-1846", "louisiana-purchase-1803"],
         "established": "1818-10-20",
         "summary": "The 1818 Convention set the 49th parallel as far as the Rockies. The 1846 Oregon Treaty carried it on to the Pacific.",
         "points": [

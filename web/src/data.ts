@@ -92,7 +92,7 @@ export function esc(s: string): string {
 }
 
 export const quotesHtml = (quotes: Quote[]) => quotes.map(q => `
-  <figure class="quote"><blockquote>${esc(q.text)}</blockquote><figcaption>${esc(q.source)}, p. ${esc(q.page)}</figcaption></figure>`).join('');
+  <figure class="quote"><blockquote>${esc(q.text)}</blockquote><figcaption>${esc(q.source)}, ${/[–,-]/.test(q.page) ? 'pp.' : 'p.'} ${esc(q.page)}</figcaption></figure>`).join('');
 
 /** An agreement's text: quotes, then the author's commentary, then the generated summary. */
 export const agreementText = (a: Agreement, cls = '', withQuotes = true) => (withQuotes ? quotesHtml(a.quotes) : '')

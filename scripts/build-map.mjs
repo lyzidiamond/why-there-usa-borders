@@ -24,7 +24,7 @@ function description(b) {
     `**Defined by:**\n${ag}`,
     b.summary,
     b.points?.map(x => `- ${x}`).join('\n'),
-    ...quotes.forSegment(b.segment_id).map(q => `> ${q.text}\n>\n> — ${q.source}, p. ${q.page}`),
+    ...quotes.forSegment(b.segment_id).map(q => `> ${q.text}\n>\n> — ${q.source}, ${/[–,-]/.test(q.page) ? 'pp.' : 'p.'} ${q.page}`),
     b.commentary,
     `*Tags:* ${b.tags.map(t => '`' + t + '`').join(' ')}`,
     b.sources?.length ? `*Sources:* ${b.sources.map((u, i) => `[${i + 1}](${u})`).join(' · ')}` : '',

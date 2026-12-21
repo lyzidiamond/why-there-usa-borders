@@ -536,7 +536,7 @@
         "segment_id": "ND-CAN",
         "anchor": [-100.5, 49.0],
         "physical": { "type": "parallel", "name": "49th parallel north" },
-        "agreements": ["convention-1818"],
+        "agreements": ["convention-1818", "louisiana-purchase-1803"],
         "established": "1818-10-20",
         "summary": "The 49th parallel, agreed with Britain in 1818, runs straight across the northern Plains, splitting the Red River and Souris River basins.",
         "points": [

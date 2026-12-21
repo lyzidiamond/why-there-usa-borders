@@ -36,5 +36,51 @@
     "agreements": [
       "treaty-of-paris-1763"
     ]
+  },
+  {
+    "id": "stein-2-49th-parallel",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "2",
+    "text": "Probably the most notable American boundary is the long straight line that defines so much of the nation's northern border with Canada. This line is the 49th parallel.",
+    "segments": [
+      "MN-CAN-49th-parallel",
+      "ND-CAN",
+      "MT-CAN",
+      "ID-CAN",
+      "WA-CAN"
+    ],
+    "agreements": [
+      "convention-1818",
+      "oregon-treaty-1846"
+    ]
+  },
+  {
+    "id": "stein-2-purchase-extent",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "2–3",
+    "text": "It first surfaced on the American map following the 1803 Louisiana Purchase. The document conveying France's remaining North American land—a tract that included all or some of Louisiana, Arkansas, Oklahoma, Missouri, Kansas, Iowa, Nebraska, South Dakota, North Dakota, Wyoming, Minnesota, Montana and Colorado—states that the French Republic cedes to the United States “the Colony or Province of Louisiana with the same extent that it now has” …",
+    "segments": [
+      "MN-CAN-49th-parallel",
+      "ND-CAN",
+      "MT-CAN"
+    ],
+    "agreements": [
+      "louisiana-purchase-1803"
+    ]
+  },
+  {
+    "id": "stein-2-convention-1818",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "2–3",
+    "text": "The ambiguous borders of the Louisiana Purchase led England and the United States to negotiate where France's former lands ended and where British North America (Canada) began. Under the Convention of 1818, the two nations agreed upon the 49th parallel from the westernmost longitude of Lake of the Woods to the crest of the Rocky Mountains.",
+    "segments": [
+      "MN-CAN-49th-parallel",
+      "ND-CAN",
+      "MT-CAN"
+    ],
+    "agreements": [
+      "louisiana-purchase-1803",
+      "convention-1818"
+    ]
   }
 ]
