@@ -96,7 +96,7 @@
         "segment_id": "CT-coast",
         "anchor": [-72.7, 41.27],
         "physical": { "type": "coast", "name": "Long Island Sound" },
-        "agreements": ["ct-ny-sound-agreement-1879", "submerged-lands-act-1953", "us-v-maine-1985"],
+        "agreements": ["ct-ny-sound-agreement-1879", "submerged-lands-act-1953", "us-v-maine-1985", "connecticut-charter-1662"],
         "established": "1881",
         "summary": "Connecticut's whole coast faces Long Island Sound, never the open ocean. The state line with New York runs down the middle of the Sound.",
         "points": [
@@ -105,8 +105,9 @@
           "The 1985 ruling that the Sound is inland water means both states own the whole sea floor between them.",
           "Oyster beds, shipyards and the submarine works at Groton (Electric Boat) line the shore."
         ],
+        "sources": ["https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/21/STATUTE-21-Pg351.pdf", "https://archive.org/details/boundarydisputes00bowe"],
         "tags": ["water-access", "boundary-dispute", "seaward-boundary", "industry"],
-        "verify": "The 1879 agreement and 1881 approval; Fishers Island."
+        "verify": ""
       }
     ]
   },

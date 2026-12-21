@@ -455,5 +455,66 @@
     "text": "Congress rejected the Jefferson Territory's proposed 43 degrees northern border (equal to the northern border of Nebraska) for the same reason it accepted its proposed southern border at 37 degrees (equal to the southern border of Kansas). Why one and not the other?\n\nFor starters, 43 was not the northern border of Nebraska at the time. The Jefferson Territory proposed it because 43 encompassed the gold-rich Laramie Mountains.\n\nOn the other hand, 37 degrees was the southern border of Kansas, and extending it as the southern border of Colorado enabled a tier of three Rocky Mountain states to be created north of New Mexico, each with four degrees of height.\n\nIn becoming states, Wyoming (1890) and Montana (1889)—both with four degrees of height—would join Colorado to fill the space between New Mexico and the Canadian border.\n\nThese adjustments reveal Congress once again looking ahead, as it had with the eastern and western borders of Colorado. In fact, Colorado's southern border had already been envisioned in 1850, when Congress located most of the northern border of the New Mexico Territory at 37 degrees.\n\nThe northern and southern borders of Colorado are artifacts of something we think is remarkable, but which goes on more often than we realize. They are artifacts of foresight and planning by our elected representatives.",
     "segments": [],
     "agreements": []
+  },
+  {
+    "id": "stein-ct-intro-plymouth",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "44",
+    "text": "The area that is today called Connecticut was previously part of Massachusetts—or, more specifically, it was part of the Plymouth Colony.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-ct-north-charter-line",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "45",
+    "text": "The Massachusetts Bay Colony's charter described its southern border as a line due west from a point “three English miles to the southward of the southernmost part of the said bay called Massachusetts.” Massachusetts argued for a line due west from a point 3 miles south of the town of Plymouth. Connecticut opted for a line due west from a point 3 miles to the south of the southernmost reach of the Charles River.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-ct-north-congamond",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "47",
+    "text": "Finally, in 1804, the two sides agreed that, as compensation to Massachusetts for losing these towns, Connecticut would partition Congamond Lakes, farther west.",
+    "segments": [
+      "CT-MA"
+    ],
+    "agreements": [
+      "ct-ma-settlement-1804"
+    ]
+  },
+  {
+    "id": "stein-ct-north-four-towns",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "46",
+    "text": "The negotiation was prolonged by the fact that the towns of Enfield, Somers, Suffield, and Woodstock, which existed well before Connecticut, were located in the disputed zone.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-ct-west-panhandle",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "48",
+    "text": "The problem was providing New York with the agreed-upon 20-mile buffer east of the Hudson while at the same time preserving for Connecticut its towns of Greenwich and Stamford. The solution turned out to be a panhandle.",
+    "segments": [
+      "CT-NY"
+    ],
+    "agreements": [
+      "ct-ny-agreement-1683"
+    ]
+  },
+  {
+    "id": "stein-ct-east-pawcatuck",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "49",
+    "text": "To create the colony of Rhode Island, Charles II fixed as its boundary with Connecticut the Pawcatuck River, some 20 miles west of Narragansett Bay, which had been Connecticut's eastern edge. The king now said that the boundary line was to follow the Pawcatuck to its source, then continue due north to the Massachusetts line.",
+    "segments": [
+      "CT-RI-pawcatuck",
+      "CT-RI-north-line"
+    ],
+    "agreements": [
+      "rhode-island-charter-1663"
+    ]
   }
 ]

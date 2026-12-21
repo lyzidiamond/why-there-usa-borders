@@ -441,14 +441,18 @@
         },
         "agreements": [
           "woodward-saffery-survey-1642",
-          "ct-ma-settlement-1804"
-        ],
+          "ct-ma-settlement-1804", "massachusetts-bay-charter-1629", "connecticut-charter-1662", "ct-ma-agreement-1713"],
         "established": "1804",
         "summary": "A 1642 survey placed Massachusetts' southern line roughly 4–7 miles too far south. The settlement of that error left the Southwick Jog.",
         "points": [
-          "Nathaniel Woodward and Solomon Saffery marked the line in 1642, too far south.",
+          "Massachusetts's 1629 charter gave it the land within three miles south of the Charles River, or of any part of it.",
+          "Nathaniel Woodward and Solomon Saffery marked the line in 1642, too far south. An 1882 history says they sailed around Cape Cod and up the Connecticut River instead of crossing the land.",
           "A Connecticut survey in 1695 showed the error, but Massachusetts refused to accept it.",
+          "The two colonies ended up agreeing on a starting point three miles south of 'Charles River, and every part thereof'. In 1846 the Supreme Court said this meant measuring from a small stream that feeds the Charles, not from the river itself.",
+          "In 1713 the colonies moved the line north. Massachusetts kept its towns south of it and gave Connecticut land elsewhere in exchange.",
           "In 1749, Enfield, Suffield, Somers and Woodstock broke away and joined Connecticut.",
+          "A committee looked into it in 1752. It reported that the 1642 survey had started more than seven miles south of the Charles River instead of three.",
+          "Massachusetts wanted land at Southwick to make up for the towns it had lost. Connecticut refused in 1801, and they compromised in 1804.",
           "Commissioners appointed in 1793 settled the line in 1804 and split the disputed land around the Congamond Lakes. That left the Southwick Jog in Massachusetts."
         ],
         "narrative": "Massachusetts' charter set its southern edge three miles south of the Charles River. In 1642 the colony hired two surveyors, Nathaniel Woodward and Solomon Saffery, to mark it. They didn't walk the line west through the woods. They seem to have measured at the coast and then sailed around Cape Cod and up the Connecticut River, taking star readings to find the same latitude. Their line ended up roughly four to seven miles too far south. It put the Connecticut River towns of Enfield, Suffield, Somers and Woodstock under Massachusetts, even though Connecticut people had settled much of that land.\n\nA Connecticut survey in 1695 showed the error, but Massachusetts refused to accept it. In 1749 the disputed towns, tired of Massachusetts taxes and influenced by Connecticut's more popular government, voted to join Connecticut, and Connecticut took them in. Massachusetts protested for decades but couldn't get them back.\n\nThe final settlement in 1804 explains the border's one odd feature, the Southwick Jog. Commissioners appointed in 1793 couldn't agree on the land around the Congamond Lakes, so they split it. Massachusetts kept the lakes and the land to their west, and Connecticut kept the rest. That's why a small notch drops south into Connecticut, the only break in an otherwise nearly straight line. Generations of children in Granby, Connecticut have learned their state's map by asking why that notch is there.",
@@ -458,11 +462,8 @@
           "surveying",
           "boundary-dispute"
         ],
-        "verify": "Unconfirmed: Woodward and Saffery's method (sailing up the Connecticut); the 1749 secession of the towns.",
-        "sources": [
-          "https://en.wikipedia.org/wiki/Southwick_Jog",
-          "https://www.mass.gov/news/massachusetts-takes-a-jog-the-story-behind-southwicks-curious-border"
-        ]
+        "verify": "",
+        "sources": ["https://www.law.cornell.edu/supremecourt/text/45/591", "https://avalon.law.yale.edu/17th_century/mass03.asp", "https://en.wikipedia.org/wiki/Southwick_Jog", "https://www.mass.gov/news/massachusetts-takes-a-jog-the-story-behind-southwicks-curious-border", "https://archive.org/details/boundarydisputes00bowe"]
       }
     ]
   },
@@ -578,13 +579,14 @@
           "name": "Pawcatuck River and Ashaway River"
         },
         "agreements": [
-          "rhode-island-charter-1663"
-        ],
+          "rhode-island-charter-1663", "connecticut-charter-1662", "ct-ri-agreement-1703"],
         "established": "1663",
         "summary": "Rhode Island's 1663 charter set its western edge at the Pawcatuck River, settling a conflict with Connecticut's 1662 charter, which reached all the way to Narragansett Bay.",
         "points": [
+          "Connecticut gained control of the land on its eastern side by defeating the Pequots in the war of the 1630s.",
           "Connecticut's 1662 charter reached east to Narragansett Bay, and Rhode Island's 1663 charter set its own western edge at the Pawcatuck.",
-          "The two colonies' agents, John Clarke and John Winthrop Jr., worked out the compromise in London.",
+          "The two colonies' agents, John Clarke and John Winthrop Jr., worked out the compromise in London. The 1663 charter says the river was agreed on 'after much debate', and that it would also be called the Narragansett River, to match Connecticut's charter.",
+          "Connecticut then said Winthrop had no authority to give the land away.",
           "The land east of the river, the Narragansett Country, stayed in dispute for decades.",
           "Today the river runs through one community in two states: Westerly, Rhode Island and Pawcatuck, Connecticut."
         ],
@@ -595,10 +597,8 @@
           "river",
           "boundary-dispute"
         ],
-        "verify": "Unconfirmed: the details of the Clarke–Winthrop agreement.",
-        "sources": [
-          "https://connecticuthistory.org/surveying-connecticuts-borders/"
-        ]
+        "verify": "",
+        "sources": ["https://connecticuthistory.org/surveying-connecticuts-borders/", "https://avalon.law.yale.edu/17th_century/ri04.asp", "https://archive.org/details/boundarydisputes00bowe"]
       },
       {
         "segment_id": "CT-RI-north-line",
@@ -612,12 +612,14 @@
         },
         "agreements": [
           "rhode-island-charter-1663",
-          "ct-ri-agreement-1703"
-        ],
+          "ct-ri-agreement-1703", "connecticut-charter-1662"],
         "established": "1728",
-        "summary": "The colonies agreed on this line in 1703 and marked it with stone heaps in 1728. Its slightly crooked course was accepted rather than corrected.",
+        "summary": "The colonies agreed on this line in 1703 and marked it with stone heaps in 1728.",
         "points": [
+          "Rhode Island's 1663 charter ran the border up the Pawcatuck River to its head, then due north to Massachusetts.",
           "The 1703 agreement ran the line from the Ashaway River to the corner of an old land purchase, then due north to Massachusetts.",
+          "In the 1720s Connecticut said the river's head was a pond much farther east, which would have given it far more land.",
+          "In 1727 the king settled the dispute by confirming the 1703 line.",
           "Stone heaps were put along the line in 1728.",
           "Chain-and-compass surveying left the line slightly crooked, and the states kept the old markers.",
           "A joint survey in 1839–40 and a commission report in 1941 settled which monuments count."
@@ -630,11 +632,7 @@
           "boundary-dispute"
         ],
         "verify": "",
-        "sources": [
-          "https://digital.newberry.org/ahcb/documents/RI_Consolidated_Chronology.htm",
-          "https://portal.ct.gov/-/media/dot/documents/dcsurvey/ctri1997pdf.pdf",
-          "https://connecticuthistory.org/surveying-connecticuts-borders/"
-        ]
+        "sources": ["https://avalon.law.yale.edu/17th_century/ri04.asp", "https://digital.newberry.org/ahcb/documents/RI_Consolidated_Chronology.htm", "https://portal.ct.gov/-/media/dot/documents/dcsurvey/ctri1997pdf.pdf", "https://connecticuthistory.org/surveying-connecticuts-borders/", "https://archive.org/details/boundarydisputes00bowe"]
       }
     ]
   },
@@ -658,16 +656,18 @@
         "agreements": [
           "treaty-of-hartford-1650",
           "ct-ny-agreement-1683",
-          "oblong-survey-1731"
-        ],
+          "oblong-survey-1731", "connecticut-charter-1662", "duke-of-york-grant-1664", "ct-ny-agreement-1664", "ct-ny-sound-agreement-1879", "treaty-of-westminster-1674"],
         "established": "1731",
         "summary": "A 1683 deal set the line 20 miles east of the Hudson, but let Connecticut keep Greenwich and Stamford in exchange for giving New York 'the Oblong'.",
         "points": [
           "The Duke of York's 1664 grant ran to the Connecticut River, and Connecticut's 1662 charter ran west to the Pacific.",
+          "A 1664 agreement started the line at Mamaroneck, closer to the Hudson. New York later refused to follow it.",
+          "The Dutch recaptured New York in 1673 and gave it back to England in the Treaty of Westminster in 1674.",
           "In 1683 they agreed on a line 20 miles east of the Hudson.",
           "Connecticut kept its coastal towns, Greenwich and Stamford, which formed a panhandle.",
-          "In return New York got 'the Oblong', a strip a little under two miles wide and about 50 miles long, roughly 61,000 acres.",
-          "The line was surveyed and marked in 1731."
+          "In return New York got 'the Oblong', a strip a little under two miles wide and about 50 miles long, roughly 61,000 acres. It runs from Ridgefield north to Massachusetts.",
+          "The line was surveyed and marked in 1731. Hills and compass errors left it crooked, and it bulged into Connecticut.",
+          "In 1879 Connecticut gave up its claim to about 2,600 acres along the crooked line. In exchange, its border was extended into Long Island Sound."
         ],
         "narrative": "When the English took New Netherland from the Dutch in 1664, the Duke of York's grant ran east to the Connecticut River, which would have taken half of Connecticut. Connecticut's own charter of 1662 ran west to the Pacific. The king's commissioners first drew a line that made Connecticut happy, based on a mistaken idea of how the coast ran. Later governors of New York wanted it changed.\n\nIn 1683 the two colonies reached the deal that shaped this border. The general rule would be a line 20 miles east of the Hudson. But Connecticut settlers had already built towns along the coast at Greenwich and Stamford, closer than 20 miles to the river. So Connecticut kept a panhandle along Long Island Sound. In exchange, it gave New York a long, thin strip of land along the rest of the border, called 'the Oblong', a little under two miles wide and about 50 miles long, roughly 61,000 acres. That way the totals evened out. The line was finally surveyed and marked in 1731.\n\nThat's why the border has a stair-step at its southern end. Greenwich sits on a piece of Connecticut that juts southwest, and the towns of the Oblong, such as Pawling and Amenia, have been in New York ever since. The deal was an unusually tidy way of trading land of equal size.",
         "tags": [
@@ -676,11 +676,8 @@
           "boundary-dispute",
           "surveying"
         ],
-        "verify": "Unconfirmed: the details of the 1650 Hartford treaty line.",
-        "sources": [
-          "https://colonialwarsct.org/1731.htm",
-          "https://en.wikipedia.org/wiki/Border_disputes_between_New_York_and_Connecticut"
-        ]
+        "verify": "",
+        "sources": ["https://colonialwarsct.org/1731.htm", "https://en.wikipedia.org/wiki/Border_disputes_between_New_York_and_Connecticut", "https://archive.org/details/boundarydisputes00bowe"]
       }
     ]
   },

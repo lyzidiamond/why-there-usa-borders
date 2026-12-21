@@ -347,12 +347,49 @@
     "reviewed": null
   },
   {
+    "id": "duke-of-york-grant-1664",
+    "name": "Grant to the Duke of York",
+    "date": "1664-03-12",
+    "type": "charter",
+    "summary": "Charles II gave his brother James the land from the Connecticut River to Delaware Bay, plus Long Island and other land. It overlapped the western half of Connecticut.",
+    "sources": [
+      "https://avalon.law.yale.edu/17th_century/me03.asp",
+      "https://digital.newberry.org/ahcb/documents/CT_Consolidated_Chronology.htm"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "ct-ny-agreement-1664",
+    "name": "Connecticut–New York agreement of 1664",
+    "date": "1664-12-01",
+    "type": "compact",
+    "summary": "Set the border from Mamaroneck, north-northwest to Massachusetts. The Crown never confirmed it, and New York later refused to follow it.",
+    "verify": "The exact date.",
+    "sources": [
+      "https://archive.org/details/boundarydisputes00bowe"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "treaty-of-westminster-1674",
+    "name": "Treaty of Westminster",
+    "date": "1674-02-09",
+    "type": "treaty",
+    "summary": "Ended the Anglo-Dutch war. The Dutch, who had recaptured New York in 1673, gave it back to England along with their settlements on the Delaware River. Charles II then granted the land to the Duke of York again.",
+    "sources": [
+      "https://digital.newberry.org/ahcb/documents/NY_Consolidated_Chronology.htm"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "ct-ny-agreement-1683",
     "name": "Connecticut–New York agreement",
     "date": "1683-11-28",
     "type": "compact",
     "summary": "Set the line about 20 miles east of the Hudson. Connecticut kept the coastal towns of Greenwich and Stamford, and gave New York 'the Oblong', a strip of equal area, in return.",
-    "sources": [],
+    "sources": [
+      "https://archive.org/details/boundarydisputes00bowe"
+    ],
     "reviewed": null
   },
   {
@@ -388,7 +425,22 @@
     "date": "1642",
     "type": "survey",
     "summary": "Nathaniel Woodward and Solomon Saffery marked Massachusetts' southern line. They placed it several miles too far south, which caused later disputes with Connecticut and Rhode Island.",
-    "sources": [],
+    "sources": [
+      "https://archive.org/details/boundarydisputes00bowe"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "ct-ma-agreement-1713",
+    "name": "Connecticut–Massachusetts agreement of 1713",
+    "date": "1713-07-13",
+    "type": "compact",
+    "summary": "Moved the border north to about where Massachusetts's charter put it. Massachusetts kept its towns south of the line and gave Connecticut 107,793 acres elsewhere to make up for them.",
+    "sources": [
+      "https://archive.org/details/boundarydisputes00bowe",
+      "https://digital.newberry.org/ahcb/documents/CT_Consolidated_Chronology.htm",
+      "https://www.law.cornell.edu/supremecourt/text/45/591"
+    ],
     "reviewed": null
   },
   {
@@ -397,7 +449,21 @@
     "date": "1804",
     "type": "compact",
     "summary": "Commissioners appointed in 1793 settled the boundary in 1804. Massachusetts recognized Connecticut's control of Enfield, Suffield, Somers and Woodstock, and the land around the Congamond Lakes was split, which left the Southwick Jog in Massachusetts.",
-    "sources": [],
+    "sources": [
+      "https://archive.org/details/boundarydisputes00bowe"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "connecticut-charter-1662",
+    "name": "Charter of Connecticut",
+    "date": "1662-04-23",
+    "type": "charter",
+    "summary": "Charles II gave Connecticut the land from Narragansett Bay to the Pacific, with Massachusetts on the north and the sea on the south. It also brought in New Haven, which had been a separate colony.",
+    "sources": [
+      "https://avalon.law.yale.edu/17th_century/ct03.asp",
+      "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Connecticut"
+    ],
     "reviewed": null
   },
   {
@@ -406,7 +472,9 @@
     "date": "1663-07-08",
     "type": "charter",
     "summary": "John Clarke obtained it from Charles II. It set Rhode Island's western line at the Pawcatuck River and its eastern line three miles east of Narragansett Bay, which conflicted with Connecticut's 1662 charter and with Plymouth and Massachusetts.",
-    "sources": [],
+    "sources": [
+      "https://avalon.law.yale.edu/17th_century/ri04.asp"
+    ],
     "reviewed": null
   },
   {
@@ -415,7 +483,9 @@
     "date": "1846",
     "type": "court_case",
     "summary": "One of the Supreme Court's first disputes between two states. In 1838 the court ruled it could hear the case. In 1846 it decided for Massachusetts and kept the old northern line.",
-    "sources": [],
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/45/591"
+    ],
     "reviewed": null
   },
   {
@@ -442,7 +512,9 @@
     "date": "1703-05-12",
     "type": "compact",
     "summary": "The two colonies agreed that the boundary would run up the Pawcatuck to the Ashaway River, then to the corner of an old land purchase, then due north to Massachusetts. The line was marked with stone heaps in 1728, re-surveyed in 1839–40, and its monuments were confirmed by a commission report in 1941.",
-    "sources": [],
+    "sources": [
+      "https://archive.org/details/boundarydisputes00bowe"
+    ],
     "reviewed": null
   },
   {
@@ -451,7 +523,9 @@
     "date": "1650-09-19",
     "type": "treaty",
     "summary": "Peter Stuyvesant of New Netherland and the New England colonies agreed on a provisional line between Dutch and English claims near Greenwich.",
-    "sources": [],
+    "sources": [
+      "https://archive.org/details/boundarydisputes00bowe"
+    ],
     "reviewed": null
   },
   {
@@ -460,7 +534,9 @@
     "date": "1731-05-14",
     "type": "survey",
     "summary": "Marked the final Connecticut–New York line, including the Oblong, the strip of about 61,000 acres Connecticut gave New York in exchange for keeping its coastal panhandle.",
-    "sources": [],
+    "sources": [
+      "https://archive.org/details/boundarydisputes00bowe"
+    ],
     "reviewed": null
   },
   {
@@ -1943,11 +2019,13 @@
   {
     "id": "ct-ny-sound-agreement-1879",
     "name": "Connecticut–New York boundary agreement (Long Island Sound)",
-    "date": "1879",
+    "date": "1879-12-05",
     "type": "compact",
-    "summary": "Set the line between the two states through Long Island Sound. Congress approved it in 1881.",
-    "verify": "The dates and terms.",
-    "sources": [],
+    "summary": "Set the line between the two states through Long Island Sound and kept the 1731 land border, as New York had re-marked it in 1860. Congress approved it on February 26, 1881.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/21/STATUTE-21-Pg351.pdf",
+      "https://archive.org/details/boundarydisputes00bowe"
+    ],
     "reviewed": null
   },
   {
