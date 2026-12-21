@@ -8,7 +8,7 @@
         "segment_id": "AL-GA-chattahoochee",
         "anchor": [-85.05, 32.0],
         "physical": { "type": "river", "name": "Chattahoochee River (west bank)" },
-        "agreements": ["georgia-cession-1802", "alabama-v-georgia-1860"],
+        "agreements": ["georgia-cession-1802", "alabama-v-georgia-1860", "alabama-territory-1817", "alabama-enabling-act-1819"],
         "established": "1802-04-24",
         "summary": "When Georgia sold its western lands to the United States in 1802, it kept the Chattahoochee River up to West Point. The river belongs to Georgia, and Alabama's line is on the west bank.",
         "points": [
@@ -24,7 +24,7 @@
         "segment_id": "AL-GA-line",
         "anchor": [-85.4, 34.0],
         "physical": { "type": "survey_line", "name": "Straight line from West Point to Nickajack on the Tennessee River" },
-        "agreements": ["georgia-cession-1802"],
+        "agreements": ["georgia-cession-1802", "alabama-territory-1817", "alabama-enabling-act-1819"],
         "established": "1802-04-24",
         "summary": "Above West Point, the 1802 cession left the river and drew a straight line north-northwest to Nickajack, on the Tennessee River near the Tennessee line.",
         "points": [
@@ -47,7 +47,7 @@
         "segment_id": "AL-FL-31st-parallel",
         "anchor": [-86.3, 30.995],
         "physical": { "type": "parallel", "name": "31st parallel north (Ellicott's line)" },
-        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800", "iowa-florida-admission-1845"],
+        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800", "iowa-florida-admission-1845", "alabama-territory-1817", "alabama-enabling-act-1819"],
         "established": "1795-10-27",
         "summary": "The 31st parallel was the US–Spanish boundary set by Pinckney's Treaty in 1795. When Spain left Florida, the old international line became the border between Alabama and the Florida panhandle.",
         "points": [
@@ -63,7 +63,7 @@
         "segment_id": "AL-FL-perdido",
         "anchor": [-87.45, 30.6],
         "physical": { "type": "river", "name": "Perdido River" },
-        "agreements": ["west-florida-annexation-1812", "adams-onis-1819", "iowa-florida-admission-1845"],
+        "agreements": ["west-florida-annexation-1812", "adams-onis-1819", "iowa-florida-admission-1845", "alabama-territory-1817", "alabama-enabling-act-1819"],
         "established": "1819-02-22",
         "summary": "The Perdido River was the old French–Spanish line between Louisiana and West Florida. It became the western edge of the Florida the United States got in 1819.",
         "points": [
@@ -140,14 +140,14 @@
         "segment_id": "AL-MS-diagonal",
         "anchor": [-88.3, 33.3],
         "physical": { "type": "survey_line", "name": "Line from the mouth of Bear Creek to the northwest corner of Washington County" },
-        "agreements": ["mississippi-enabling-act-1817"],
+        "agreements": ["mississippi-enabling-act-1817", "alabama-territory-1817", "alabama-enabling-act-1819"],
         "established": "1817-03-01",
         "summary": "When the Mississippi Territory was split in 1817, Congress drew a north–south line instead of an east–west one, so both new states got a share of the Gulf coast and the Tennessee River.",
         "points": [
           "The Mississippi Territory (1798, later enlarged) covered present-day Mississippi and Alabama.",
           "Splitting it north–south gave each state Gulf frontage. Mississippi got its short coast, and Alabama got Mobile.",
           "The 1817 enabling act ran the line from the mouth of Bear Creek on the Tennessee River to the northwest corner of Washington County.",
-          "The line slants slightly to the southeast, which is why the border isn't a true north–south line."
+          "The line slants slightly to the southwest, which is why the border isn't a true north–south line."
         ],
         "tags": ["surveying", "water-access", "congressional-equality"],
         "verify": "Whether Congress seriously debated an east–west division; the act's wording."
@@ -155,17 +155,19 @@
       {
         "segment_id": "AL-MS-due-south",
         "anchor": [-88.44, 31.1],
-        "physical": { "type": "meridian", "name": "Line due south from Washington County to the Gulf" },
-        "agreements": ["mississippi-enabling-act-1817"],
+        "physical": { "type": "survey_line", "name": "Line from the northwest corner of Washington County to the Gulf" },
+        "agreements": ["mississippi-enabling-act-1817", "alabama-territory-1817", "alabama-enabling-act-1819"],
         "established": "1817-03-01",
-        "summary": "From the corner of the old Washington County, the line runs due south to the Gulf of Mexico.",
+        "summary": "From the corner of the old Washington County, the line runs almost due south to the Gulf of Mexico, drifting a few miles east on the way.",
         "points": [
+          "The 1817 acts called for a line due south from the county's northwest corner to the Gulf.",
+          "The 1819 Alabama Enabling Act said that if that line would cut into Mississippi's Wayne, Greene or Jackson counties, it should run instead straight to a point on the Gulf ten miles east of the mouth of the Pascagoula River.",
           "Washington County was one of the oldest counties in the Mississippi Territory.",
           "The jog where the slanted line meets the straight one sits at that county's corner.",
           "The line reaches the Gulf just east of Pascagoula, Mississippi."
         ],
-        "tags": ["graticule", "surveying"],
-        "verify": ""
+        "tags": ["surveying"],
+        "verify": "That the surveyors made the change the 1819 act allowed. The line on the map fits it, but no survey record has been checked."
       }
     ]
   },
@@ -177,7 +179,7 @@
         "segment_id": "AL-TN",
         "anchor": [-86.9, 34.995],
         "physical": { "type": "parallel", "name": "35th parallel north (as surveyed)" },
-        "agreements": ["georgia-cession-1802", "southwest-territory-1790"],
+        "agreements": ["georgia-cession-1802", "southwest-territory-1790", "alabama-territory-1817", "alabama-enabling-act-1819"],
         "established": "1807",
         "summary": "Tennessee's southern border is the 35th parallel, the old line between the Carolinas' and Georgia's western claims.",
         "points": [
@@ -374,11 +376,11 @@
         "physical": { "type": "parallel", "name": "36°30′ north" },
         "agreements": ["missouri-statehood-1821", "arkansas-territory-1819", "missouri-compromise-1820"],
         "established": "1821-08-10",
-        "summary": "Missouri's southern line at 36°30′ came before the Missouri Compromise. Congress then used it as the dividing line between slave and free territory.",
+        "summary": "Congress used 36°30′ for the northern edge of Arkansas Territory in 1819. The 1820 Missouri Compromise made it Missouri's southern border and, farther west, the line between slave and free territory.",
         "points": [
           "Arkansas Territory was created in 1819 with its northern edge at 36°30′.",
-          "Missouri's 1820 boundaries used the same parallel.",
-          "The Missouri Compromise then extended this line west as the divide between slave and free territory.",
+          "Section 2 of the 1820 act that let Missouri form a state used the same parallel for its southern border.",
+          "Section 8 of the same act banned slavery north of 36°30′ in the rest of the Louisiana Purchase.",
           "The line was used again in the Texas annexation and in the debates before the Civil War."
         ],
         "tags": ["slavery", "graticule", "congressional-equality"],
@@ -388,7 +390,7 @@
         "segment_id": "AR-MO-st-francis",
         "anchor": [-90.2, 36.25],
         "physical": { "type": "river", "name": "St. Francis River" },
-        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820"],
+        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820", "arkansas-territory-1819"],
         "established": "1821-08-10",
         "summary": "Missouri's 'Bootheel' drops below 36°30′. According to local tradition, that's because of one planter, John Hardeman Walker, who wanted his land in Missouri.",
         "points": [
@@ -403,7 +405,7 @@
         "segment_id": "AR-MO-36th-parallel",
         "anchor": [-90.0, 36.0],
         "physical": { "type": "parallel", "name": "36th parallel north (bottom of the Bootheel)" },
-        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820"],
+        "agreements": ["missouri-statehood-1821", "missouri-compromise-1820", "arkansas-territory-1819"],
         "established": "1821-08-10",
         "summary": "The bottom of the Bootheel is the 36th parallel, from the St. Francis River east to the Mississippi.",
         "points": [

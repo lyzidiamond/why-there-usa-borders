@@ -874,8 +874,11 @@
     "date": "1802-04-24",
     "type": "compact",
     "summary": "Georgia gave the United States its land west of the Chattahoochee (today's Alabama and Mississippi) in return for $1.25 million and a promise to remove the Creek and Cherokee from Georgia. The deal confirmed 35° N as Georgia's northern edge.",
-    "sources": [],
-    "reviewed": null
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/64/505"
+    ],
+    "reviewed": null,
+    "verify": "The $1.25 million payment and the promise to remove the Creek and Cherokee. The source quotes only the boundary clause."
   },
   {
     "id": "ellicott-survey-1811",
@@ -988,7 +991,7 @@
     "name": "Louisiana Purchase",
     "date": "1803-04-30",
     "type": "treaty",
-    "summary": "The United States bought France's claim to the Mississippi basin west of the river, doubling the country's size. Its western and southern limits were left undefined.",
+    "summary": "The United States bought France's claim to the Mississippi basin west of the river, doubling the country's size. The treaty didn't spell out its boundaries.",
     "sources": [
       "https://avalon.law.yale.edu/19th_century/louis1.asp"
     ],
@@ -1108,8 +1111,10 @@
     "date": "1860",
     "type": "court_case",
     "summary": "Held that the Alabama–Georgia boundary along the Chattahoochee runs along the river's western bank, so the river belongs to Georgia.",
-    "verify": "The year (decided in the December 1859 term) and exact holding.",
-    "sources": [],
+    "verify": "The exact decision date. The report is headed December Term, 1859.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/64/505"
+    ],
     "reviewed": null
   },
   {
@@ -1118,7 +1123,9 @@
     "date": "1795-10-27",
     "type": "treaty",
     "summary": "Spain accepted 31° N as the boundary of West Florida and a line east from the Chattahoochee–Flint confluence to the St. Marys as East Florida's border. It also opened the Mississippi to American shipping.",
-    "sources": [],
+    "sources": [
+      "https://avalon.law.yale.edu/18th_century/sp1795.asp"
+    ],
     "reviewed": null
   },
   {
@@ -1167,7 +1174,31 @@
     "date": "1817-03-01",
     "type": "act",
     "summary": "Divided the Mississippi Territory and set the new state's eastern line from the mouth of Bear Creek to Washington County, then due south to the Gulf. Mississippi became a state on December 10, 1817.",
-    "sources": [],
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg348.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "alabama-territory-1817",
+    "name": "Alabama Territory Act",
+    "date": "1817-03-03",
+    "type": "act",
+    "summary": "Made the eastern part of the Mississippi Territory into Alabama Territory. It describes the full boundary: 31° N and the Perdido River on the Florida side, Georgia's line, Tennessee's line, and the new line with Mississippi.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg371.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "alabama-enabling-act-1819",
+    "name": "Alabama Enabling Act",
+    "date": "1819-03-02",
+    "type": "act",
+    "summary": "Let Alabama form a state with the territory's boundaries. If the line due south from Washington County would cut into Mississippi's Wayne, Greene or Jackson counties, it was to run instead straight to a point on the Gulf ten miles east of the mouth of the Pascagoula River.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg489.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1194,8 +1225,10 @@
     "name": "Arkansas Territory Organic Act",
     "date": "1819-03-02",
     "type": "act",
-    "summary": "Created Arkansas Territory from the part of Missouri Territory south of 36°30′.",
-    "sources": [],
+    "summary": "Created Arkansas Territory from the southern part of Missouri Territory. The dividing line ran west along 36° N from the Mississippi to the St. Francis River, up that river to 36°30′, then west.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg493.pdf"
+    ],
     "reviewed": null
   },
   {

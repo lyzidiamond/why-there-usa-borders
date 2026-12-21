@@ -54,6 +54,10 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
   - Borders: ND-SD
   - Look at: *Congressional Record*, 50th Congress; petitions from Dakota Territory's own conventions
 
+- [ ] **Why was the Mississippi Territory split north to south?** Our story says it was so both states got part of the Gulf coast and the Tennessee River. The 1817 acts give the line but no reason.
+  - Borders: AL-MS-diagonal, AL-MS-due-south, AL-coast
+  - Look at: *Annals of Congress*, 14th Congress, 2nd session (winter 1816–17); petitions from the territory. [Mississippi act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg348.pdf), [Alabama Territory act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg371.pdf)
+
 ### Confirms a fact
 - [ ] **When did Iowa's voters reject the smaller state?** We say twice, in 1845.
   - Borders: IA-MN

@@ -398,7 +398,7 @@
         "segment_id": "AL-coast",
         "anchor": [-88.0, 30.3],
         "physical": { "type": "coast", "name": "Gulf of Mexico and Mobile Bay" },
-        "agreements": ["west-florida-annexation-1812", "mississippi-enabling-act-1817", "submerged-lands-act-1953", "us-v-louisiana-1960"],
+        "agreements": ["west-florida-annexation-1812", "mississippi-enabling-act-1817", "submerged-lands-act-1953", "us-v-louisiana-1960", "alabama-territory-1817", "alabama-enabling-act-1819"],
         "established": "1817-03-01",
         "summary": "Alabama's narrow window on the Gulf exists because Congress split the Mississippi Territory north to south. Mobile Bay is at its heart.",
         "points": [
