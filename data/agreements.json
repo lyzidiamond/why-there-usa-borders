@@ -11,6 +11,19 @@
     "reviewed": null
   },
   {
+    "id": "nootka-convention-1790",
+    "name": "Nootka Sound Convention",
+    "date": "1790-10-28",
+    "type": "treaty",
+    "summary": "Agreement between Britain and Spain after a Spanish officer seized British property on the Northwest Coast in 1789. Spain agreed to restore it. North of the parts of the coast already occupied by Spain, subjects of each country could trade at the other's settlements.",
+    "verify": "Stein (p. 5) says the 42nd parallel already existed as a boundary before 1803 and cites this convention, but its text names no parallel or latitude: Article V says only 'to the north of the parts of the said coast already occupied by Spain'. Find where 42° comes from before linking this to CA-OR, NV-OR, ID-NV and ID-UT. Check the Hansens.",
+    "sources": [
+      "https://en.wikisource.org/wiki/Nootka_Sound_Convention",
+      "Mark Stein, How the States Got Their Shapes, p. 5"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "mason-dixon-1767",
     "name": "Mason–Dixon survey",
     "date": "1767-10-09",

@@ -82,5 +82,15 @@
       "louisiana-purchase-1803",
       "convention-1818"
     ]
+  },
+  {
+    "id": "stein-5-42nd-parallel",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "5",
+    "text": "The 42nd parallel already existed as a boundary before the 1803 Louisiana Purchase. In 1790, England and Spain had concluded a treaty known as the Nootka Convention.",
+    "segments": [],
+    "agreements": [
+      "nootka-convention-1790"
+    ]
   }
 ]
