@@ -1,6 +1,9 @@
 // Shapes of the files written by scripts/build-web-data.mjs, and loading them.
 import type { FeatureCollection, LineString, MultiLineString } from 'geojson';
 
+/** A passage from a book, shown verbatim. */
+export interface Quote { text: string; source: string; page: string }
+
 export interface Story {
   id: string;
   name: string;
@@ -18,6 +21,8 @@ export interface Story {
   agreements?: string[];
   summary?: string;
   points?: string[];
+  quotes?: Quote[]; // shown above the generated summary and points
+  commentary?: string; // written by the site's author
   tags?: string[];
   sources?: string[];
 }
@@ -27,7 +32,9 @@ export interface Agreement {
   name: string;
   date: string;
   type: string;
-  summary: string;
+  summary?: string;
+  quotes: Quote[];
+  commentary?: string;
   segments: string[];
 }
 
@@ -83,3 +90,10 @@ export const AGREEMENT_TYPE_SINGULAR: Record<string, string> = {
 export function esc(s: string): string {
   return s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 }
+
+export const quotesHtml = (quotes: Quote[]) => quotes.map(q => `
+  <figure class="quote"><blockquote>${esc(q.text)}</blockquote><figcaption>${esc(q.source)}, p. ${esc(q.page)}</figcaption></figure>`).join('');
+
+/** An agreement's text: quotes, then the author's commentary, then the generated summary. */
+export const agreementText = (a: Agreement, cls = '', withQuotes = true) => (withQuotes ? quotesHtml(a.quotes) : '')
+  + [a.commentary, a.summary].filter(Boolean).map(t => `<p class="${cls}">${esc(t!)}</p>`).join('');

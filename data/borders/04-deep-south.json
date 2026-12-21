@@ -47,7 +47,7 @@
         "segment_id": "AL-FL-31st-parallel",
         "anchor": [-86.3, 30.995],
         "physical": { "type": "parallel", "name": "31st parallel north (Ellicott's line)" },
-        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800"],
+        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800", "iowa-florida-admission-1845"],
         "established": "1795-10-27",
         "summary": "The 31st parallel was the US–Spanish boundary set by Pinckney's Treaty in 1795. When Spain left Florida, the old international line became the border between Alabama and the Florida panhandle.",
         "points": [
@@ -63,7 +63,7 @@
         "segment_id": "AL-FL-perdido",
         "anchor": [-87.45, 30.6],
         "physical": { "type": "river", "name": "Perdido River" },
-        "agreements": ["west-florida-annexation-1812", "adams-onis-1819"],
+        "agreements": ["west-florida-annexation-1812", "adams-onis-1819", "iowa-florida-admission-1845"],
         "established": "1819-02-22",
         "summary": "The Perdido River was the old French–Spanish line between Louisiana and West Florida. It became the western edge of the Florida the United States got in 1819.",
         "points": [
@@ -86,7 +86,7 @@
         "segment_id": "FL-GA-st-marys",
         "anchor": [-81.95, 30.7],
         "physical": { "type": "river", "name": "St. Marys River" },
-        "agreements": ["royal-proclamation-1763", "pinckneys-treaty-1795", "adams-onis-1819"],
+        "agreements": ["royal-proclamation-1763", "pinckneys-treaty-1795", "adams-onis-1819", "iowa-florida-admission-1845"],
         "established": "1763-10-07",
         "summary": "The St. Marys River became Georgia's southern edge in 1763, and it stayed the line through British, Spanish and American rule of Florida.",
         "points": [
@@ -102,7 +102,7 @@
         "segment_id": "FL-GA-line",
         "anchor": [-83.5, 30.645],
         "physical": { "type": "survey_line", "name": "Line from the Flint–Chattahoochee confluence to the source of the St. Marys" },
-        "agreements": ["pinckneys-treaty-1795", "florida-v-georgia-1855", "fl-ga-survey-1859"],
+        "agreements": ["pinckneys-treaty-1795", "florida-v-georgia-1855", "fl-ga-survey-1859", "iowa-florida-admission-1845"],
         "established": "1859",
         "summary": "Pinckney's Treaty ran a straight line from the meeting of the Flint and Chattahoochee rivers to the head of the St. Marys. Finding that head in the Okefenokee Swamp took decades of disputed surveys.",
         "points": [
@@ -118,7 +118,7 @@
         "segment_id": "FL-GA-chattahoochee",
         "anchor": [-84.93, 30.86],
         "physical": { "type": "river", "name": "Chattahoochee River (Lake Seminole to 31° N)" },
-        "agreements": ["pinckneys-treaty-1795", "adams-onis-1819"],
+        "agreements": ["pinckneys-treaty-1795", "adams-onis-1819", "iowa-florida-admission-1845"],
         "established": "1819-02-22",
         "summary": "A short stretch of the Chattahoochee, from where it meets the Flint up to 31° N, separates the Florida panhandle from Georgia.",
         "points": [

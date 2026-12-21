@@ -1,10 +1,12 @@
 // Join border geometry with the research database into a squidmaps map document.
 import fs from 'node:fs';
-import { loadBorders } from './load-borders.mjs';
+import { loadBorders, loadQuotes } from './load-borders.mjs';
 import { COLOR, CATEGORIES, categoryOf, pairName, segmentName } from './shared.mjs';
 const lines = JSON.parse(fs.readFileSync('data/border-segments.geojson'));
 const borders = Object.fromEntries(loadBorders().flatMap(b => b.segments.map(s => [s.segment_id, { ...s, multi: b.segments.length > 1 }])));
 const agreements = Object.fromEntries(JSON.parse(fs.readFileSync('data/agreements.json')).map(a => [a.id, a]));
+
+const quotes = loadQuotes();
 
 const TYPES = CATEGORIES;
 const typeOf = categoryOf;
@@ -21,7 +23,9 @@ function description(b) {
     `**Follows:** ${phys}`,
     `**Defined by:**\n${ag}`,
     b.summary,
-    b.points.map(x => `- ${x}`).join('\n'),
+    b.points?.map(x => `- ${x}`).join('\n'),
+    ...quotes.forSegment(b.segment_id).map(q => `> ${q.text}\n>\n> — ${q.source}, p. ${q.page}`),
+    b.commentary,
     `*Tags:* ${b.tags.map(t => '`' + t + '`').join(' ')}`,
     b.sources?.length ? `*Sources:* ${b.sources.map((u, i) => `[${i + 1}](${u})`).join(' · ')}` : '',
   ].filter(Boolean).join('\n\n');

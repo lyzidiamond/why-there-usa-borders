@@ -482,6 +482,7 @@
     "date": "1763-02-10",
     "type": "treaty",
     "summary": "Ended the French and Indian War. France gave Britain its land east of the Mississippi, except New Orleans, including the land between the Ohio and Mississippi rivers. Those two rivers still form borders of Ohio, Indiana, Illinois and Wisconsin.",
+    "commentary": "",
     "verify": "How the Ohio River became a boundary. The treaty never mentions the Ohio; that link rests on Stein's account of the war (p. 1). Check the Hansens, and whether the Quebec Act (1774) belongs on the Ohio River segments.",
     "sources": [
       "Mark Stein, How the States Got Their Shapes, p. 1",
@@ -973,6 +974,20 @@
     "type": "act",
     "summary": "Under the Missouri Compromise, Missouri was admitted as a slave state. Its 1820 constitution described the state's boundaries, including the disputed northern line.",
     "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "iowa-florida-admission-1845",
+    "name": "Act admitting Iowa and Florida",
+    "date": "1845-03-03",
+    "type": "act",
+    "summary": "Admitted Florida, defined as the East and West Florida that Spain ceded in 1819. It also offered Iowa statehood with a northern line through the mouth of the Mankato (Blue Earth) River and a western line at 17°30′ west of Washington, if Iowa's voters or legislature agreed. The House debated the size of states during the co-admission.",
+    "verify": "The House debate on state size: the Hansens describe it; find it in the Congressional Globe (28th Congress, 2nd session) before giving any reasons for state sizes.",
+    "sources": [
+      "https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_5/28th_Congress/2nd_Session/Chapter_48",
+      "5 Stat. 742 (March 3, 1845), sections 2, 4 and 5",
+      "Tegan and Jerry Hansen, State Boundaries of America, p. ix"
+    ],
     "reviewed": null
   },
   {

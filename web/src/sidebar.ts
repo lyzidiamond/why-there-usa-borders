@@ -1,5 +1,5 @@
 // Left sidebar: search, agreement dropdown, category legend/filter and theme filter.
-import { AGREEMENT_TYPES, PENDING_COLOR, esc, tagLabel, year, type Stories, type Story } from './data';
+import { AGREEMENT_TYPES, PENDING_COLOR, agreementText, esc, tagLabel, year, type Stories, type Story } from './data';
 import type { Store } from './state';
 
 /** Segments that pass the category and theme filters. */
@@ -175,7 +175,7 @@ export function createSidebar(el: HTMLElement, data: Stories, store: Store) {
     const a = agreement ? data.agreements[agreement] : null;
     card.hidden = !a;
     card.innerHTML = a ? `
-      <p>${esc(a.summary)}</p>
+      ${agreementText(a)}
       <p class="muted">Created ${a.segments.length} border segment${a.segments.length === 1 ? '' : 's'}, highlighted on the map.
       <button class="text-btn" data-action="clear-agreement">Clear</button></p>` : '';
 

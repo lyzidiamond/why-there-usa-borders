@@ -360,7 +360,7 @@
         "segment_id": "FL-coast-atlantic",
         "anchors": [[-80.5, 28.2], [-80.1, 26.5], [-81.0, 24.72], [-81.5, 24.63], [-81.95, 24.54]],
         "physical": { "type": "coast", "name": "Atlantic Ocean and the Florida Keys" },
-        "agreements": ["adams-onis-1819", "submerged-lands-act-1953", "us-v-maine-1975"],
+        "agreements": ["adams-onis-1819", "submerged-lands-act-1953", "us-v-maine-1975", "iowa-florida-admission-1845"],
         "established": "1819-02-22",
         "summary": "On the Atlantic side, Florida's state waters end at 3 nautical miles, the same as the other Atlantic states. That's only a third of what Florida has in the Gulf.",
         "points": [
@@ -376,7 +376,7 @@
         "segment_id": "FL-coast-gulf",
         "anchors": [[-82.7, 27.6], [-84.3, 30.0], [-86.5, 30.38], [-82.15, 26.55], [-84.62, 29.8]],
         "physical": { "type": "coast", "name": "Gulf of Mexico" },
-        "agreements": ["adams-onis-1819", "florida-readmission-1868", "submerged-lands-act-1953", "us-v-louisiana-1960"],
+        "agreements": ["adams-onis-1819", "florida-readmission-1868", "submerged-lands-act-1953", "us-v-louisiana-1960", "iowa-florida-admission-1845"],
         "established": "1868-06-25",
         "summary": "In the Gulf, Florida's waters reach three marine leagues (about 9 nautical miles), because Congress approved a Reconstruction-era constitution that claimed them.",
         "points": [

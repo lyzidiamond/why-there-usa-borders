@@ -1,5 +1,11 @@
 // Load every research file in data/borders/*.json into one array of border records.
 import fs from 'node:fs';
+/** data/quotes.json: book quotes, each linked to segments and agreements. `for*` return them in file order. */
+export function loadQuotes() {
+  const all = JSON.parse(fs.readFileSync('data/quotes.json'));
+  const pick = (key, id) => all.filter(q => q[key].includes(id)).map(({ text, source, page }) => ({ text, source, page }));
+  return { all, forSegment: id => pick('segments', id), forAgreement: id => pick('agreements', id) };
+}
 export function loadBorders() {
   const dir = 'data/borders';
   const out = [];

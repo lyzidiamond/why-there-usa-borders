@@ -8,7 +8,7 @@ import { topology } from 'topojson-server';
 import { feature } from 'topojson-client';
 import { presimplify, simplify, quantile } from 'topojson-simplify';
 import * as turf from '@turf/turf';
-import { loadBorders } from './load-borders.mjs';
+import { loadBorders, loadQuotes } from './load-borders.mjs';
 import { CATEGORIES, categoryOf, pairName, segmentName } from './shared.mjs';
 
 const OUT = 'web/public/data';
@@ -26,6 +26,7 @@ const roundGeom = g => {
 // --- research records ---
 const records = {};
 for (const b of loadBorders()) for (const s of b.segments) records[s.segment_id] = { ...s, multi: b.segments.length > 1 };
+const quotes = loadQuotes();
 const agreementList = JSON.parse(fs.readFileSync('data/agreements.json'));
 
 // --- border segments ---
@@ -54,6 +55,8 @@ for (const f of lines.features) {
       agreements: r.agreements,
       summary: r.summary,
       points: r.points ?? [],
+      quotes: quotes.forSegment(f.id),
+      commentary: r.commentary ?? '',
       tags: r.tags ?? [],
       sources: r.sources ?? [],
     }),
@@ -95,7 +98,7 @@ for (const s of Object.values(stories)) for (const id of s.agreements ?? []) use
 const agreements = {};
 for (const a of agreementList) if (used.has(a.id)) {
   const { verify, reviewed, ...pub } = a; // fact-checking notes, not for readers
-  agreements[a.id] = { ...pub, segments: used.get(a.id) };
+  agreements[a.id] = { ...pub, quotes: quotes.forAgreement(a.id), segments: used.get(a.id) };
 }
 const tagCount = {};
 for (const s of Object.values(stories)) for (const t of s.tags ?? []) tagCount[t] = (tagCount[t] ?? 0) + 1;

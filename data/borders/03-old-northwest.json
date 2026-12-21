@@ -17,6 +17,7 @@
           "The river was the line between slave and free states. Cincinnati, across from Kentucky, was a major Underground Railroad crossing.",
           "In Ohio v. Kentucky (1980), the Supreme Court held that the boundary is the low-water mark on the north shore as it was in 1792, not where it is now after dams raised the water."
         ],
+        "commentary": "",
         "tags": ["river", "slavery", "supreme-court"],
         "verify": "The 1980 holding (the 1792 low-water mark)."
       }
@@ -40,6 +41,7 @@
           "In Indiana v. Kentucky (1890), the Supreme Court ruled that the land is still Kentucky's.",
           "The Ellis Park racetrack sits there today, a piece of Kentucky on the Indiana side of the river."
         ],
+        "commentary": "",
         "tags": ["river", "supreme-court", "slavery"],
         "verify": "The 1890 decision and the Green River Island / Ellis Park details."
       }
@@ -62,6 +64,7 @@
           "In Illinois v. Kentucky (1991), the Supreme Court again held that the line is the 1792 low-water mark on the north shore, not the modern one.",
           "Cairo, at the meeting of the Ohio and Mississippi, was an important Union base in the Civil War."
         ],
+        "commentary": "",
         "tags": ["river", "supreme-court"],
         "verify": "The 1991 holding."
       }
@@ -297,6 +300,7 @@
           "Missouri entered as a slave state and Illinois as a free one, so the river divided slavery from freedom. Dred Scott's freedom claim was based partly on time he had spent in Illinois.",
           "In 1881 the river cut a new channel east of Kaskaskia, Illinois' first capital. The town is now west of the river but still in Illinois, and can only be reached by land from Missouri."
         ],
+        "commentary": "",
         "tags": ["river", "slavery", "boundary-dispute"],
         "verify": "The date of the Kaskaskia channel change (1881)."
       }
@@ -320,6 +324,7 @@
           "After a steamboat hit that bridge, the case was argued in court, with Abraham Lincoln representing the railroad.",
           "In Iowa v. Illinois (1893), the Supreme Court placed the boundary in the middle of the main navigable channel."
         ],
+        "commentary": "",
         "tags": ["river", "railroad", "supreme-court"],
         "verify": "The 1856 bridge and the Effie Afton case; the 1893 holding."
       }
@@ -343,6 +348,7 @@
           "The Mississippi between them runs through the 'Driftless Area', bluff country the glaciers never flattened.",
           "Effigy Mounds National Monument sits on the Iowa bluffs."
         ],
+        "commentary": "",
         "tags": ["river", "geography"],
         "verify": ""
       }
@@ -412,6 +418,7 @@
           "The river widens here into Lake Pepin, where water skiing was invented in 1922.",
           "River towns such as Winona, Red Wing and La Crosse grew from lumber and grain trade on the river."
         ],
+        "commentary": "",
         "tags": ["river"],
         "verify": "The water skiing story (Ralph Samuelson, 1922)."
       }
@@ -425,16 +432,18 @@
         "segment_id": "IA-MN",
         "anchor": [-93.5, 43.5],
         "physical": { "type": "parallel", "name": "43°30′ north" },
-        "agreements": ["iowa-statehood-1846"],
+        "agreements": ["iowa-statehood-1846", "iowa-florida-admission-1845"],
         "established": "1846-12-28",
         "summary": "Iowa's northern edge was a compromise. Iowa's voters rejected a smaller state twice, and Congress settled on 43°30′.",
         "points": [
           "Iowa's first proposed constitution claimed a large state reaching north to the Minnesota River (the 'Lucas boundaries').",
-          "Congress offered a smaller state, the 'Nicollet boundaries', so the region could later make more free states. Iowa's voters rejected it twice, in 1845.",
+          "The act of March 3, 1845, which admitted Florida, also offered Iowa statehood with a smaller area, the 'Nicollet boundaries'. Its northern line ran through the mouth of the Mankato (Blue Earth) River, and its western line was 17°30′ west of Washington.",
+          "The House debated the size of states during the co-admission of Iowa and Florida.",
+          "The act needed Iowa's consent. Iowa's voters rejected it twice, in 1845.",
           "The 1846 compromise set the northern line at 43°30′, with the Missouri and Big Sioux rivers on the west.",
           "The land north of the line became part of Minnesota Territory in 1849."
         ],
-        "tags": ["graticule", "congressional-equality", "slavery"],
+        "tags": ["graticule", "state-size"],
         "verify": "The 'Lucas' and 'Nicollet' boundaries, and that the votes were in 1845."
       }
     ]

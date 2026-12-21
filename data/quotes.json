@@ -1,0 +1,40 @@
+[
+  {
+    "id": "stein-1-multistate-border",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "1",
+    "text": "The French and Indian War resulted in the oldest of three multistate borders … The boundaries of that war are still on the map today, for they provide borders for the states of Ohio, Indiana, Illinois, and Wisconsin.",
+    "segments": [
+      "OH-WV",
+      "KY-OH",
+      "IN-KY",
+      "IL-KY",
+      "IL-MO",
+      "IA-IL",
+      "IA-WI",
+      "MN-WI-mississippi"
+    ],
+    "agreements": [
+      "treaty-of-paris-1763"
+    ]
+  },
+  {
+    "id": "stein-1-ohio-mississippi",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "1",
+    "text": "With this victory England added to her North American possessions all the land between the Ohio River and the Mississippi River.",
+    "segments": [
+      "OH-WV",
+      "KY-OH",
+      "IN-KY",
+      "IL-KY",
+      "IL-MO",
+      "IA-IL",
+      "IA-WI",
+      "MN-WI-mississippi"
+    ],
+    "agreements": [
+      "treaty-of-paris-1763"
+    ]
+  }
+]

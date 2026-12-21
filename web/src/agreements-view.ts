@@ -1,6 +1,6 @@
 // The agreement list: every treaty, charter, act, compact, survey and court case, grouped by type in date order,
 // with the borders each one shaped. Entries are plain links, so they open on the map and work in a new tab.
-import { AGREEMENT_TYPES, PENDING_COLOR, esc, year, type Agreement, type Stories } from './data';
+import { AGREEMENT_TYPES, PENDING_COLOR, agreementText, esc, year, type Agreement, type Stories } from './data';
 import { setupPage } from './page';
 import type { Store } from './state';
 
@@ -46,7 +46,7 @@ export function createAgreements(el: HTMLElement, data: Stories, store: Store) {
                 <span class="ag-year">${year(a.date)}</span>
                 <div class="ix-main">
                   <a class="ag-title" href="#agreement=${encodeURIComponent(a.id)}" title="Highlight its borders on the map">${esc(a.name)}</a>
-                  <p>${esc(a.summary)}</p>
+                  ${agreementText(a)}
                   ${borders(a)}
                 </div>
               </li>`).join('')}

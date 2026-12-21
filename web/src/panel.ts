@@ -1,5 +1,5 @@
 // The story panel that opens when a segment is selected.
-import { AGREEMENT_TYPE_SINGULAR, PENDING_COLOR, esc, tagLabel, year, type Stories } from './data';
+import { AGREEMENT_TYPE_SINGULAR, PENDING_COLOR, agreementText, esc, quotesHtml, tagLabel, year, type Stories } from './data';
 import type { Store } from './state';
 
 export function createPanel(el: HTMLElement, data: Stories, store: Store) {
@@ -33,7 +33,9 @@ export function createPanel(el: HTMLElement, data: Stories, store: Store) {
           <dl class="facts">
             <dt>Follows</dt><dd>${esc(s.physical.name)} <span class="muted">(${esc(s.physical.type.replace(/_/g, ' '))})</span></dd>
           </dl>
-          <p class="summary">${esc(s.summary ?? '')}</p>
+          ${quotesHtml(s.quotes ?? [])}
+          ${s.commentary ? `<p>${esc(s.commentary)}</p>` : ''}
+          ${s.summary ? `<p class="summary">${esc(s.summary)}</p>` : ''}
           ${s.points?.length ? `<ul class="points">${s.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
           ${ags.length ? `
             <h3>Defined by</h3>
@@ -44,7 +46,7 @@ export function createPanel(el: HTMLElement, data: Stories, store: Store) {
                   <span class="ag-name">${esc(a.name)}</span>
                   <span class="ag-meta">${esc(AGREEMENT_TYPE_SINGULAR[a.type] ?? a.type)} · ${year(a.date)} · ${a.segments.length} segment${a.segments.length === 1 ? '' : 's'}</span>
                 </button>
-                <p class="ag-summary">${esc(a.summary)}</p>
+                ${agreementText(a, 'ag-summary', !s.quotes?.length) /* don't repeat quotes shown above */}
               </li>`).join('')}
             </ul>` : ''}
           ${s.tags?.length ? `

@@ -53,7 +53,8 @@ export function createIndex(el: HTMLElement, data: Stories, store: Store) {
                   title="${esc(catBy[s.category]?.label ?? 'Not yet researched')}"></span>
                 <span class="ix-main">
                   <span class="ix-name"><strong>${esc(otherSide(s, sec.code))}</strong>${s.physical ? ` <span class="ix-follows">· ${esc(s.physical.name)}</span>` : ''}</span>
-                  ${s.summary ? `<span class="ix-summary">${esc(s.summary)}</span>` : ''}
+                  ${s.quotes?.length ? `<span class="ix-summary">“${esc(s.quotes[0].text)}”</span>`
+                    : s.summary ? `<span class="ix-summary">${esc(s.summary)}</span>` : ''}
                 </span>
                 <span class="ix-meta">${[year(s.established), `${s.length_km.toLocaleString()} km`].filter(Boolean).join('<br>')}</span>
               </a></li>`).join('')}
