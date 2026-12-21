@@ -140,5 +140,128 @@
       "ND-CAN"
     ],
     "agreements": []
+  },
+  {
+    "id": "stein-al-intro-yazoo",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "11–12",
+    "text": "Initially, the northern border of this land was a line from the juncture of the Yazoo and Mississippi Rivers due east to the Chattahoochee River. The southern boundary was the 31st parallel. Both these borders had their origins in England's often shifting colonial boundary with Spain.",
+    "segments": [
+      "AL-FL-31st-parallel",
+      "LA-MS-31st-parallel"
+    ],
+    "agreements": [
+      "mississippi-territory-1798"
+    ]
+  },
+  {
+    "id": "stein-al-north-35",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "12–13",
+    "text": "By extending Georgia's border with North Carolina, Congress fixed a line at 35 degrees as the division between the Mississippi Territory and its northern neighbors, North Carolina and Tennessee.",
+    "segments": [
+      "AL-TN",
+      "MS-TN"
+    ],
+    "agreements": [
+      "mississippi-territory-1804"
+    ]
+  },
+  {
+    "id": "stein-al-north-jog",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "12–13",
+    "text": "Where Alabama's northern border meets Mississippi's northern border, the line jogs slightly to the south. This adjustment corrected a deviation in the surveying of the western end of Alabama's northern border.",
+    "segments": [
+      "AL-TN",
+      "MS-TN"
+    ],
+    "agreements": []
+  },
+  {
+    "id": "stein-al-east-redefining",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "13",
+    "text": "Redefining the northern border of the Mississippi Territory required updating of the territory's eastern border with Georgia (what would become the eastern border of Alabama), since the original border, the Chattahoochee River, turns eastward in this newly added region.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-al-east-line",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "13",
+    "text": "At the point where the Chattahoochee turns east, a straight line takes over and heads to the northern border. But while it is a straight line, it is not a north-south line.",
+    "segments": [
+      "AL-GA-line",
+      "AL-GA-chattahoochee"
+    ],
+    "agreements": [
+      "georgia-cession-1802"
+    ]
+  },
+  {
+    "id": "stein-al-east-equal-width",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "13",
+    "text": "The reason for the angle has to do with the effort to create equal states. The straight line segment of Alabama's eastern border terminates at that point on the northern border that would have resulted in Georgia, Alabama, and Mississippi each having equally wide northern borders—if the western border of Alabama also continued its straight line to the northern border. But the western border, which was stipulated later, ran into a problem at the Tennessee River.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-al-south-georgia-line",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "14",
+    "text": "It follows the St. Mary's River from the coast to its headwaters in the Okefenokee Swamp, and then continues as a straight line westward to the mouth of the Chattahoochee River.",
+    "segments": [
+      "FL-GA-st-marys",
+      "FL-GA-line"
+    ],
+    "agreements": []
+  },
+  {
+    "id": "stein-al-south-jump-31",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "14",
+    "text": "But west of the Chattahoochee the boundary jumps to 31—the line stipulated in Georgia's colonial charter.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-al-south-west-florida",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "14–15",
+    "text": "With the approach and onset of the War of 1812, Spain, no longer the military power it had been, allied itself to British interests. In response, the United States took this opportunity to acquire greater access to the Gulf and control of both banks of the Mississippi by seizing two tracts of Spanish Florida. The first of these it annexed to Louisiana. But it annexed the second tract that it seized to the Mississippi Territory.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-al-south-tabs",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "14–15",
+    "text": "When the Mississippi Territory was divided to create the states of Alabama and Mississippi, this land that had been Florida was split and became the tabs at the bottom of Alabama and Mississippi.",
+    "segments": [
+      "AL-coast",
+      "MS-coast"
+    ],
+    "agreements": []
+  },
+  {
+    "id": "stein-al-west-proposals",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "16–17",
+    "text": "The southern tier of the Mississippi Territory consisted of highly productive bottomland fed by rivers that were themselves highly prized since they flowed directly to the Gulf of Mexico and the sea. When residents in the western half of the territory first contemplated division of the territory for statehood, they proposed the Tombigbee River as the boundary between Mississippi and Alabama. Residents on the eastern side, however, countered this by proposing the Pearl River as the boundary.",
+    "segments": [
+      "AL-MS-due-south",
+      "AL-MS-diagonal"
+    ],
+    "agreements": []
+  },
+  {
+    "id": "stein-al-west-equal-tier",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "16–17",
+    "text": "Congress opted to divide the territory's rich southern tier equally, establishing a line that was extended due south from what was then the northwest corner of Washington County to the Gulf of Mexico.",
+    "segments": [],
+    "agreements": []
   }
 ]

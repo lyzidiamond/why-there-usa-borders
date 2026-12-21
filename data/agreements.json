@@ -556,8 +556,10 @@
     "name": "Royal Proclamation of 1763",
     "date": "1763-10-07",
     "type": "act",
-    "summary": "Created the Province of Quebec, with its southern boundary at the 45th parallel, and reserved lands west of the Appalachians for Native nations.",
-    "sources": [],
+    "summary": "Created the Province of Quebec, with its southern boundary at the 45th parallel, and the British provinces of East and West Florida, with West Florida's northern edge at 31° N. It extended Georgia south to the St. Marys River and reserved lands west of the Appalachians for Native nations.",
+    "sources": [
+      "https://avalon.law.yale.edu/18th_century/proc1763.asp"
+    ],
     "reviewed": null
   },
   {
@@ -724,12 +726,26 @@
     "reviewed": null
   },
   {
+    "id": "carolina-charter-1663",
+    "name": "First Carolina Charter",
+    "date": "1663-03-24",
+    "type": "charter",
+    "summary": "Granted Carolina to eight Lords Proprietors, from 36° N south to 31° N and west to the 'South Seas'. The 1665 charter replaced it with a larger grant.",
+    "verify": "Whether this is where the later 31° line came from: West Florida's northern edge (1763), then the US–Spain line (1795). If so, link it to AL-FL-31st-parallel and LA-MS-31st-parallel.",
+    "sources": [
+      "https://avalon.law.yale.edu/17th_century/nc01.asp"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "carolina-charter-1665",
     "name": "Second Carolina Charter",
     "date": "1665-06-30",
     "type": "charter",
-    "summary": "Expanded the 1663 grant to the Lords Proprietors, moving Carolina's northern edge from 36° to 36°30′ N.",
-    "sources": [],
+    "summary": "Expanded the 1663 grant to the Lords Proprietors, moving Carolina's northern edge from 36° to 36°30′ N and its southern edge from 31° to 29° N.",
+    "sources": [
+      "https://avalon.law.yale.edu/17th_century/nc04.asp"
+    ],
     "reviewed": null
   },
   {
@@ -800,6 +816,18 @@
     "reviewed": null
   },
   {
+    "id": "carolina-division-1730",
+    "name": "Royal instructions dividing the Carolinas",
+    "date": "1730",
+    "type": "charter",
+    "summary": "Instructions to the governors for a line between North and South Carolina: from a point near the coast southwest of the Cape Fear River, northwest to 35° N, then west.",
+    "verify": "All of it: the original instructions haven't been checked. Stein (pp. 12–13) says the 35° line dates to this division and that Georgia inherited it. If that's confirmed, link this to GA-NC, GA-TN, AL-TN and MS-TN.",
+    "sources": [
+      "Mark Stein, How the States Got Their Shapes, pp. 12–13"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "nc-sc-survey-1737",
     "name": "North Carolina–South Carolina survey (1735–37)",
     "date": "1737",
@@ -845,7 +873,9 @@
     "date": "1732-06-09",
     "type": "charter",
     "summary": "Granted James Oglethorpe's trustees the land between the Savannah and Altamaha rivers, west to the 'South Seas'.",
-    "sources": [],
+    "sources": [
+      "https://avalon.law.yale.edu/18th_century/ga01.asp"
+    ],
     "reviewed": null
   },
   {
@@ -1139,13 +1169,37 @@
     "reviewed": null
   },
   {
+    "id": "west-florida-proclamation-1810",
+    "name": "Madison's West Florida proclamation",
+    "date": "1810-10-27",
+    "type": "act",
+    "summary": "President Madison ordered the United States to take possession of the land south of the Mississippi Territory between the Mississippi and Perdido rivers. He said it was already part of the Louisiana Purchase, and that a crisis under the Spanish authorities endangered neighboring US territory.",
+    "sources": [
+      "https://www.presidency.ucsb.edu/documents/proclamation-16-taking-possession-part-louisiana-annexation-west-florida"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "louisiana-enlargement-1812",
+    "name": "Act enlarging Louisiana",
+    "date": "1812-04-14",
+    "type": "act",
+    "summary": "Added the West Florida land from the Mississippi east to the Pearl River to Louisiana, if its legislature agreed.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg708.pdf"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "west-florida-annexation-1812",
     "name": "Annexation of West Florida",
     "date": "1812-05-14",
     "type": "act",
-    "summary": "After the 1810 West Florida revolt, the United States annexed the land between the Mississippi and the Perdido in stages. The Pearl River area went to Louisiana in 1812, and the Mobile district to Mississippi Territory in 1812–13.",
-    "verify": "The sequence and dates of the annexation.",
-    "sources": [],
+    "summary": "Added the West Florida land south of 31° between the Pearl and Perdido rivers, including Mobile, to the Mississippi Territory.",
+    "verify": "When the United States took control of Mobile.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg734.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1166,6 +1220,28 @@
     "summary": "A joint survey by Gustavus Orr and B. F. Whitner of the line from the Chattahoochee–Flint confluence to the St. Marys source. It was later accepted as the boundary.",
     "verify": "The names, the date, and when both states accepted it.",
     "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "mississippi-territory-1798",
+    "name": "Mississippi Territory Act",
+    "date": "1798-04-07",
+    "type": "act",
+    "summary": "Created the Mississippi Territory between the Mississippi and Chattahoochee rivers, from 31° N up to a line due east from the mouth of the Yazoo. The same act set up commissioners to settle Georgia's competing claim to land there.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/1/STATUTE-1-Pg549.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "mississippi-territory-1804",
+    "name": "Act extending the Mississippi Territory north",
+    "date": "1804-03-27",
+    "type": "act",
+    "summary": "Added the land between the Mississippi Territory and Tennessee, bounded by Georgia on the east and Louisiana on the west.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg303.pdf"
+    ],
     "reviewed": null
   },
   {

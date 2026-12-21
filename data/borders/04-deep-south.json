@@ -8,7 +8,7 @@
         "segment_id": "AL-GA-chattahoochee",
         "anchor": [-85.05, 32.0],
         "physical": { "type": "river", "name": "Chattahoochee River (west bank)" },
-        "agreements": ["georgia-cession-1802", "alabama-v-georgia-1860", "alabama-territory-1817", "alabama-enabling-act-1819"],
+        "agreements": ["georgia-cession-1802", "alabama-v-georgia-1860", "alabama-territory-1817", "alabama-enabling-act-1819", "mississippi-territory-1798"],
         "established": "1802-04-24",
         "summary": "When Georgia sold its western lands to the United States in 1802, it kept the Chattahoochee River up to West Point. The river belongs to Georgia, and Alabama's line is on the west bank.",
         "points": [
@@ -47,10 +47,11 @@
         "segment_id": "AL-FL-31st-parallel",
         "anchor": [-86.3, 30.995],
         "physical": { "type": "parallel", "name": "31st parallel north (Ellicott's line)" },
-        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800", "iowa-florida-admission-1845", "alabama-territory-1817", "alabama-enabling-act-1819"],
+        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800", "iowa-florida-admission-1845", "alabama-territory-1817", "alabama-enabling-act-1819", "royal-proclamation-1763", "mississippi-territory-1798"],
         "established": "1795-10-27",
         "summary": "The 31st parallel was the US–Spanish boundary set by Pinckney's Treaty in 1795. When Spain left Florida, the old international line became the border between Alabama and the Florida panhandle.",
         "points": [
+          "Britain first used 31° N here, as West Florida's northern edge, in the Royal Proclamation of 1763.",
           "After 1783, Spain claimed West Florida as far north as about 32°28′. Pinckney's Treaty (1795) moved the line south to 31°.",
           "Andrew Ellicott surveyed the line in 1798–1800 and set stone markers. Some still survive.",
           "The United States took West Florida in pieces between 1810 and 1813 and got the rest of Florida in 1819.",
@@ -63,7 +64,7 @@
         "segment_id": "AL-FL-perdido",
         "anchor": [-87.45, 30.6],
         "physical": { "type": "river", "name": "Perdido River" },
-        "agreements": ["west-florida-annexation-1812", "adams-onis-1819", "iowa-florida-admission-1845", "alabama-territory-1817", "alabama-enabling-act-1819"],
+        "agreements": ["west-florida-annexation-1812", "adams-onis-1819", "iowa-florida-admission-1845", "alabama-territory-1817", "alabama-enabling-act-1819", "west-florida-proclamation-1810"],
         "established": "1819-02-22",
         "summary": "The Perdido River was the old French–Spanish line between Louisiana and West Florida. It became the western edge of the Florida the United States got in 1819.",
         "points": [
@@ -90,22 +91,25 @@
         "established": "1763-10-07",
         "summary": "The St. Marys River became Georgia's southern edge in 1763, and it stayed the line through British, Spanish and American rule of Florida.",
         "points": [
+          "Spain and the Georgia colony fought over their border in 1739, according to Mark Stein (p. 14).",
           "The Royal Proclamation of 1763 extended Georgia south to the St. Marys when Britain took Florida from Spain.",
           "Spain got Florida back in 1783, and the river became an international border.",
           "Fugitive slaves and Seminoles crossed into Spanish Florida, which led to American raids and eventually to the First Seminole War.",
           "The river's source is in the Okefenokee Swamp."
         ],
         "tags": ["treaty-with-spain", "river", "slavery", "royal-charter"],
-        "verify": "That the 1763 Proclamation set the St. Marys as Georgia's border."
+        "verify": "That the 1739 fighting was over the border, and how it ended."
       },
       {
         "segment_id": "FL-GA-line",
         "anchor": [-83.5, 30.645],
         "physical": { "type": "survey_line", "name": "Line from the Flint–Chattahoochee confluence to the source of the St. Marys" },
-        "agreements": ["pinckneys-treaty-1795", "florida-v-georgia-1855", "fl-ga-survey-1859", "iowa-florida-admission-1845"],
+        "agreements": ["pinckneys-treaty-1795", "florida-v-georgia-1855", "fl-ga-survey-1859", "iowa-florida-admission-1845", "royal-proclamation-1763"],
         "established": "1859",
         "summary": "Pinckney's Treaty ran a straight line from the meeting of the Flint and Chattahoochee rivers to the head of the St. Marys. Finding that head in the Okefenokee Swamp took decades of disputed surveys.",
         "points": [
+          "Britain first drew this line in the Royal Proclamation of 1763, as the northern edge of East Florida.",
+          "West of the Chattahoochee, the same proclamation put West Florida's northern edge at 31° N, about 20 miles farther north. That's why Georgia's and Alabama's southern borders don't line up.",
           "The 1795 treaty ran the line east from the meeting of the Chattahoochee and Flint rivers to the source of the St. Marys.",
           "Andrew Ellicott began the survey in 1799 but couldn't finish it because of conflict in the area.",
           "Later surveys disagreed about the St. Marys source in the swamp. Florida sued Georgia in the Supreme Court in the 1850s.",
@@ -118,7 +122,7 @@
         "segment_id": "FL-GA-chattahoochee",
         "anchor": [-84.93, 30.86],
         "physical": { "type": "river", "name": "Chattahoochee River (Lake Seminole to 31° N)" },
-        "agreements": ["pinckneys-treaty-1795", "adams-onis-1819", "iowa-florida-admission-1845"],
+        "agreements": ["pinckneys-treaty-1795", "adams-onis-1819", "iowa-florida-admission-1845", "royal-proclamation-1763"],
         "established": "1819-02-22",
         "summary": "A short stretch of the Chattahoochee, from where it meets the Flint up to 31° N, separates the Florida panhandle from Georgia.",
         "points": [
@@ -147,6 +151,7 @@
           "The Mississippi Territory (1798, later enlarged) covered present-day Mississippi and Alabama.",
           "Splitting it north–south gave each state Gulf frontage. Mississippi got its short coast, and Alabama got Mobile.",
           "The 1817 enabling act ran the line from the mouth of Bear Creek on the Tennessee River to the northwest corner of Washington County.",
+          "The northernmost few miles follow the Tennessee River, from the mouth of Bear Creek down to Tennessee's border, so the river's east side is in Alabama.",
           "The line slants slightly to the southwest, which is why the border isn't a true north–south line."
         ],
         "tags": ["surveying", "water-access", "congressional-equality"],
@@ -179,7 +184,7 @@
         "segment_id": "AL-TN",
         "anchor": [-86.9, 34.995],
         "physical": { "type": "parallel", "name": "35th parallel north (as surveyed)" },
-        "agreements": ["georgia-cession-1802", "southwest-territory-1790", "alabama-territory-1817", "alabama-enabling-act-1819"],
+        "agreements": ["georgia-cession-1802", "southwest-territory-1790", "alabama-territory-1817", "alabama-enabling-act-1819", "mississippi-territory-1804"],
         "established": "1807",
         "summary": "Tennessee's southern border is the 35th parallel, the old line between the Carolinas' and Georgia's western claims.",
         "points": [
@@ -201,7 +206,7 @@
         "segment_id": "MS-TN",
         "anchor": [-89.4, 34.995],
         "physical": { "type": "parallel", "name": "35th parallel north (as surveyed)" },
-        "agreements": ["georgia-cession-1802", "jackson-purchase-1818"],
+        "agreements": ["georgia-cession-1802", "jackson-purchase-1818", "mississippi-territory-1804"],
         "established": "1819",
         "summary": "The same 35th parallel, extended west to the Mississippi after the Chickasaw land cession opened the area to settlement.",
         "points": [
@@ -224,7 +229,7 @@
         "segment_id": "LA-MS-pearl",
         "anchor": [-89.7, 30.6],
         "physical": { "type": "river", "name": "Pearl River" },
-        "agreements": ["west-florida-annexation-1812", "louisiana-statehood-1812"],
+        "agreements": ["west-florida-annexation-1812", "louisiana-statehood-1812", "west-florida-proclamation-1810", "louisiana-enlargement-1812"],
         "established": "1812-04-30",
         "summary": "Louisiana's 'Florida Parishes', the land between the Mississippi and the Pearl River, came from Spanish West Florida after a short-lived revolt in 1810.",
         "points": [
@@ -240,7 +245,7 @@
         "segment_id": "LA-MS-31st-parallel",
         "anchor": [-90.6, 31.0],
         "physical": { "type": "parallel", "name": "31st parallel north" },
-        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800"],
+        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800", "royal-proclamation-1763", "mississippi-territory-1798"],
         "established": "1795-10-27",
         "summary": "From the Mississippi to the Pearl, the border is the 31st parallel, the 1795 US–Spanish line.",
         "points": [

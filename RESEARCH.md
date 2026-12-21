@@ -28,6 +28,17 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
   - Borders: CA-OR, NV-OR, ID-NV, ID-UT
   - Look at: the Hansens; Spanish and British claims on the Northwest Coast in the 1790s. [Convention text](https://en.wikisource.org/wiki/Nootka_Sound_Convention)
 
+- [ ] **How did 35° become Georgia's, Alabama's and Mississippi's northern border?** Stein (pp. 12–13) traces it to the 1730 division of the Carolinas, inherited by Georgia. But Georgia's 1732 charter only covered land from the Savannah to the Altamaha rivers, and South Carolina gave the United States a strip south of 35° in 1787 (not in our data yet).
+  - Borders: AL-TN, MS-TN, GA-TN, GA-NC
+  - Look at: the 1730 instructions (*Colonial Records of North Carolina*); South Carolina's 1787 cession; the full text of Georgia's 1802 agreement
+
+- [ ] **Where did the 31st parallel come from?** It appears in the [1663 Carolina charter](https://avalon.law.yale.edu/17th_century/nc01.asp), a century before the [1763 proclamation](https://avalon.law.yale.edu/18th_century/proc1763.asp) used it for West Florida. We haven't found anything connecting the two.
+  - Borders: AL-FL-31st-parallel, LA-MS-31st-parallel
+  - Look at: Board of Trade reports from 1763 on setting up the Floridas; the Hansens
+- [ ] **Did the 1739 war decide Georgia's southern border?** Stein (p. 14) says Georgia won and defined it. The earliest document we have for the St. Marys line is the 1763 proclamation, after Spain gave Florida to Britain.
+  - Borders: FL-GA-st-marys, FL-GA-line
+  - Look at: any settlement between Britain and Spain after the 1739 war
+
 ### Affects the reason we can give
 - [ ] **Why 42° in the Adams–Onís Treaty?** Stein's explanation (rivers and the fur trade) is his interpretation.
   - Borders: CA-OR, NV-OR, ID-NV, ID-UT
@@ -56,7 +67,18 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
 
 - [ ] **Why was the Mississippi Territory split north to south?** Our story says it was so both states got part of the Gulf coast and the Tennessee River. The 1817 acts give the line but no reason.
   - Borders: AL-MS-diagonal, AL-MS-due-south, AL-coast
-  - Look at: *Annals of Congress*, 14th Congress, 2nd session (winter 1816–17); petitions from the territory. [Mississippi act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg348.pdf), [Alabama Territory act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg371.pdf)
+  - Stein (pp. 16–17) says western residents proposed the Tombigbee River, eastern residents the Pearl, and Congress chose a line that split the rich southern land equally, then angled it so Alabama wouldn't be much larger. He gives no source in the passages we have.
+  - Measured on our map: the southern part (31° to the Washington County corner) is 11,044 square miles in Mississippi and 12,257 in Alabama. A line due north from that corner would have made Alabama 19% larger than Mississippi; the angled line makes it 8% larger.
+  - Look at: *Annals of Congress*, 14th Congress, 2nd session (winter 1816–17); petitions from the territory proposing the Tombigbee or the Pearl (*Territorial Papers of the United States*, the Mississippi and Alabama volumes). [Mississippi act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg348.pdf), [Alabama Territory act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg371.pdf)
+
+- [ ] **Why did the Mississippi Territory first stop at the Yazoo line, and did French settlers matter?** Stein (Alabama intro) says the line reflected a difficult situation with France, because many French people lived north of it. The [1798 act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/1/STATUTE-1-Pg549.pdf) gives no reason.
+  - Borders: none today, but it's background for AL-MS, AL-TN and MS-TN
+  - Look at: British West Florida's 1764 boundary, which is said to have moved up to this line; *Annals of Congress*, 5th Congress, 2nd session (March 1798)
+
+- [ ] **Why does Alabama's border with Georgia run to Nickajack?** Stein (p. 13) says it was angled so Georgia, Alabama and Mississippi would have equally wide northern borders. The [1802 agreement](https://www.law.cornell.edu/supremecourt/text/64/505) just says "in a direct line to Nickajack, on the Tennessee river".
+  - Measured on our map along 35°, with Alabama's western line extended straight: Georgia 141.5 miles, Alabama 140.3, Mississippi 125.9. Actual today: 141.5, 147.0, 119.2.
+  - Borders: AL-GA-line
+  - Look at: letters and reports of the 1802 commissioners (for the United States: James Madison, Albert Gallatin and Levi Lincoln); *American State Papers: Public Lands*
 
 ### Confirms a fact
 - [ ] **When did Iowa's voters reject the smaller state?** We say twice, in 1845.
@@ -65,3 +87,21 @@ Where to look is from Claude's memory unless it has a link, so confirm a source 
 - [ ] **Was Idaho Territory created on March 3 or March 4, 1863?** Our entry for the act says March 4, but the Idaho–Washington borders say March 3.
   - Borders: ID-WA-snake, ID-WA-meridian
   - Look at: the act itself, 12 Stat. 808
+
+- [ ] **Why does the line jog south where Alabama meets Mississippi?** Stein (pp. 12–13) says it corrected a survey error at the western end of Alabama's line. Our map shows the jog, a bit under a mile, but we have no survey record. Our 1807 date for the Alabama survey is unconfirmed too.
+  - Borders: AL-TN, MS-TN
+  - Look at: Van Zandt's *Boundaries of the United States and the Several States*; Tennessee, Alabama and Mississippi survey records
+
+## Where a book and the documents disagree
+
+A running list, for deciding later whether and how to show these.
+
+- **Mississippi Territory and Georgia's cession.** Stein, p. 12: "The land Georgia gave to the United States became the Mississippi Territory." Congress created the territory on [April 7, 1798](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/1/STATUTE-1-Pg549.pdf), while Georgia still claimed the land. Georgia gave it up on April 24, 1802, and Congress extended the territory north to Tennessee in [1804](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg303.pdf).
+- **The 42nd parallel and Nootka.** Stein, p. 5, says 42° was already a boundary before 1803 and cites the Nootka Convention. Its [text](https://en.wikisource.org/wiki/Nootka_Sound_Convention) names no latitude.
+- **Seven degrees of width.** Stein, p. 8 (from the user's summary, not a quote), says six western states are almost exactly seven degrees wide. That's exact for Colorado and Wyoming, and looser for Washington, Oregon and the Dakotas.
+- **Congress and 35° in 1804.** Stein, pp. 12–13, says Congress "fixed a line at 35 degrees" with North Carolina and Tennessee as the northern neighbors. The [1804 act](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg303.pdf) only says "south of the state of Tennessee": no latitude, and no North Carolina.
+- **What prompted Alabama's eastern line.** Stein, p. 13, says redrawing the Mississippi Territory's northern border "required updating" its border with Georgia. The straight line was agreed on April 24, 1802, two years before the territory was extended north on March 27, 1804.
+- **31° and Georgia's charter.** Stein, p. 14: "But west of the Chattahoochee the boundary jumps to 31—the line stipulated in Georgia's colonial charter." [Georgia's 1732 charter](https://avalon.law.yale.edu/18th_century/ga01.asp) names no latitude. [Carolina's 1663 charter](https://avalon.law.yale.edu/17th_century/nc01.asp) does use 31°.
+- **Why the United States took West Florida.** Stein, pp. 14–15, says it was a response to Spain siding with Britain around the War of 1812, to gain access to the Gulf and both banks of the Mississippi. [Madison's 1810 proclamation](https://www.presidency.ucsb.edu/documents/proclamation-16-taking-possession-part-louisiana-annexation-west-florida) came before the war and gives other reasons: the land was already part of the Louisiana Purchase, and a crisis under the Spanish authorities endangered neighboring US territory. That's the official reason; private letters may show others.
+- **Whether Spanish Florida first reached the Mississippi.** Stein (p. 14, from the user's summary, not a quote) says it originally did. In the [1763 treaty](https://avalon.law.yale.edu/18th_century/paris763.asp), Article VII, it was France that gave up Mobile and the land east of the Mississippi, and Spain gave up Florida separately.
+- **The Mississippi Territory's size.** Stein (pp. 16–17, from the user's summary, not a quote) says it was about twice the size of Georgia. By today's borders, Alabama and Mississippi together are 1.7 times Georgia's area.
