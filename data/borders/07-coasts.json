@@ -363,33 +363,35 @@
         "segment_id": "FL-coast-atlantic",
         "anchors": [[-80.5, 28.2], [-80.1, 26.5], [-81.0, 24.72], [-81.5, 24.63], [-81.95, 24.54]],
         "physical": { "type": "coast", "name": "Atlantic Ocean and the Florida Keys" },
-        "agreements": ["adams-onis-1819", "submerged-lands-act-1953", "us-v-maine-1975", "iowa-florida-admission-1845"],
+        "agreements": ["adams-onis-1819", "submerged-lands-act-1953", "us-v-maine-1975", "iowa-florida-admission-1845", "us-v-florida-1975", "florida-readmission-1868"],
         "established": "1819-02-22",
         "summary": "On the Atlantic side, Florida's state waters end at 3 nautical miles, the same as the other Atlantic states. That's only a third of what Florida has in the Gulf.",
         "points": [
           "St. Augustine (1565) is the oldest continuously inhabited European settlement in the United States.",
           "Spain gave Florida to the United States in the Adams–Onís Treaty.",
-          "Florida was part of the Atlantic states' 1975 case and is limited to 3 miles on this side.",
+          "Florida's 1868 constitution ran its Atlantic boundary 'to the edge of the Gulf Stream'. In United States v. Florida (1975), decided the same day as the Atlantic states' case, the Court rejected that claim and limited Florida to 3 miles on this side.",
           "The Keys, curving southwest to Key West, sit between the Atlantic and the Gulf, along the only living coral barrier reef in the continental US."
         ],
+        "sources": ["https://en.wikisource.org/wiki/Constitution_of_the_State_of_Florida_(1868)", "https://www.law.cornell.edu/supremecourt/text/420/531"],
         "tags": ["treaty-with-spain", "seaward-boundary", "supreme-court"],
-        "verify": "That Florida was a party to US v. Maine (1975); how the Keys are treated in the Atlantic/Gulf split."
+        "verify": "How the Keys are treated in the Atlantic/Gulf split (the 1975 case rejected Florida's claim that they belong to the Gulf)."
       },
       {
         "segment_id": "FL-coast-gulf",
         "anchors": [[-82.7, 27.6], [-84.3, 30.0], [-86.5, 30.38], [-82.15, 26.55], [-84.62, 29.8]],
         "physical": { "type": "coast", "name": "Gulf of Mexico" },
-        "agreements": ["adams-onis-1819", "florida-readmission-1868", "submerged-lands-act-1953", "us-v-louisiana-1960", "iowa-florida-admission-1845"],
+        "agreements": ["adams-onis-1819", "florida-readmission-1868", "submerged-lands-act-1953", "us-v-louisiana-1960", "iowa-florida-admission-1845", "us-v-florida-1975"],
         "established": "1868-06-25",
         "summary": "In the Gulf, Florida's waters reach three marine leagues (about 9 nautical miles), because Congress approved a Reconstruction-era constitution that claimed them.",
         "points": [
-          "Florida's 1868 constitution described the state's Gulf boundary as 3 leagues from shore, and Congress approved it when it readmitted Florida.",
+          "Florida's 1868 constitution described the state's Gulf boundary as 'three leagues from the land', and Congress approved it when it readmitted Florida.",
           "The Submerged Lands Act honored claims like this that existed when a state joined the Union or was readmitted.",
           "In United States v. Louisiana (1960), the Court upheld 3 leagues for Texas and Gulf Florida, and 3 miles for the states between them.",
           "The Deepwater Horizon spill (2010) fouled panhandle beaches. Drilling has long been restricted off Florida's Gulf coast."
         ],
+        "sources": ["https://en.wikisource.org/wiki/Constitution_of_the_State_of_Florida_(1868)", "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/15/STATUTE-15-Pg73.pdf", "https://www.law.cornell.edu/supremecourt/text/363/1", "https://www.law.cornell.edu/supremecourt/text/420/531"],
         "tags": ["seaward-boundary", "supreme-court", "offshore-oil", "civil-war"],
-        "verify": "The wording of the 1868 constitution; that Florida's 1960 case was decided with Louisiana's."
+        "verify": "That Florida's 1960 case was decided separately the same day."
       }
     ]
   },

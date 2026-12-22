@@ -969,7 +969,7 @@
     "date": "1663-03-24",
     "type": "charter",
     "summary": "Granted Carolina to eight Lords Proprietors, from 36° N south to 31° N and west to the 'South Seas'. The 1665 charter replaced it with a larger grant.",
-    "verify": "Whether this is where the later 31° line came from: West Florida's northern edge (1763), then the US–Spain line (1795). If so, link it to AL-FL-31st-parallel and LA-MS-31st-parallel.",
+    "verify": "Whether this is where the later 31° line came from: West Florida's northern edge (1763), then the 1783 Treaty of Paris and the US–Spain line (1795). If so, link it to AL-FL-31st-parallel and LA-MS-31st-parallel.",
     "sources": [
       "https://avalon.law.yale.edu/17th_century/nc01.asp"
     ],
@@ -1402,8 +1402,10 @@
     "date": "1800",
     "type": "survey",
     "summary": "Andrew Ellicott and Spanish commissioners surveyed the 31st parallel east from the Mississippi from 1798 to 1800. Ellicott's work east of the Chattahoochee was cut short.",
-    "verify": "The dates, and how far the survey got.",
-    "sources": [],
+    "verify": "The exact dates, and how far the line was run east of the Flint.",
+    "sources": [
+      "https://archive.org/details/journalofandrewe00elli"
+    ],
     "reviewed": null
   },
   {
@@ -1434,9 +1436,9 @@
     "date": "1812-05-14",
     "type": "act",
     "summary": "Added the West Florida land south of 31° between the Pearl and Perdido rivers, including Mobile, to the Mississippi Territory.",
-    "verify": "When the United States took control of Mobile.",
     "sources": [
-      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg734.pdf"
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg734.pdf",
+      "https://digital.newberry.org/ahcb/documents/FL_Consolidated_Chronology.htm"
     ],
     "reviewed": null
   },
@@ -1445,9 +1447,11 @@
     "name": "Florida v. Georgia",
     "date": "1855",
     "type": "court_case",
-    "summary": "Florida's Supreme Court suit over which survey line, and which source of the St. Marys, fixed its border with Georgia.",
-    "verify": "The year, the holding, and whether the case ever reached a final judgment.",
-    "sources": [],
+    "summary": "Florida sued Georgia in the Supreme Court over which source of the St. Marys fixed their border. In the December 1854 term the Court let the United States take part, because the disputed strip, more than 1.2 million acres, had been surveyed and sold as federal land in Florida.",
+    "verify": "The exact date of the ruling, and how the case ended.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/58/478"
+    ],
     "reviewed": null
   },
   {
@@ -2066,8 +2070,10 @@
     "date": "1960-05-31",
     "type": "court_case",
     "summary": "Under the Submerged Lands Act, gave Texas and Florida's Gulf coast 3 marine leagues, and Louisiana, Mississippi and Alabama 3 nautical miles.",
-    "verify": "The date, and whether Florida's case was decided separately the same day.",
-    "sources": [],
+    "verify": "The date, and whether Florida's case was decided separately the same day (United States v. Florida, 363 U.S. 121).",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/363/1"
+    ],
     "reviewed": null
   },
   {
@@ -2077,6 +2083,17 @@
     "type": "court_case",
     "summary": "Rejected the Atlantic states' claims, based on colonial charters, to the seabed beyond 3 miles.",
     "sources": [],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-florida-1975",
+    "name": "United States v. Florida (1975)",
+    "date": "1975-03-17",
+    "type": "court_case",
+    "summary": "Decided the same day as United States v. Maine. The Court rejected Florida's claims that its 1868 constitution gave it more than 3 miles on the Atlantic side and that the Keys and the Straits of Florida belong to the Gulf.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/420/531"
+    ],
     "reviewed": null
   },
   {
@@ -2206,9 +2223,11 @@
     "name": "Florida's 1868 constitution and readmission",
     "date": "1868-06-25",
     "type": "act",
-    "summary": "Congress readmitted Florida under its 1868 constitution, whose boundary ran 3 marine leagues into the Gulf. That later gave Florida its wider Gulf waters.",
-    "verify": "The constitution's wording, and readmission under the Omnibus Act of June 25, 1868.",
-    "sources": [],
+    "summary": "Congress readmitted Florida on June 25, 1868 under its 1868 constitution. That constitution's boundary ran 'three leagues from the land' in the Gulf, and on the Atlantic side 'to the edge of the Gulf Stream'. The Gulf claim later gave Florida its wider Gulf waters.",
+    "sources": [
+      "https://en.wikisource.org/wiki/Constitution_of_the_State_of_Florida_(1868)",
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/15/STATUTE-15-Pg73.pdf"
+    ],
     "reviewed": null
   },
   {
