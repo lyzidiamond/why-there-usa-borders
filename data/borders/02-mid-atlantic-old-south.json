@@ -116,16 +116,20 @@
         "segment_id": "DC-MD",
         "anchor": [-76.95, 38.92],
         "physical": { "type": "survey_line", "name": "Sides of the original ten-mile square" },
-        "agreements": ["residence-act-1790"],
+        "agreements": ["residence-act-1790", "constitution-district-clause-1787", "maryland-dc-cession-1788", "residence-act-amendment-1791", "dc-boundary-proclamations-1791"],
         "established": "1791",
-        "summary": "Three sides of the original diamond-shaped federal district, a ten-mile square on land Maryland and Virginia gave up. It was marked with boundary stones in 1791–92.",
+        "summary": "One full side and parts of two others of the original diamond-shaped federal district, a ten-mile square on land Maryland and Virginia gave up. It was marked with boundary stones in 1791–92.",
         "points": [
-          "The Residence Act of 1790 let President Washington choose a site of up to ten miles square on the Potomac.",
-          "Washington set the square with its corners pointing north, south, east and west, starting at Jones Point in Alexandria.",
+          "Maryland (1788) and Virginia (1789) each offered up to 10 miles square, as the Constitution allowed.",
+          "The Residence Act of 1790 let President Washington choose a site of up to ten miles square on the Potomac, between the Eastern Branch and the Conococheague.",
+          "Washington's choice reached below the Eastern Branch, so Congress changed the law on March 3, 1791 to allow land there, 'so as to include a convenient part of the Eastern Branch and of the lands lying on the lower side thereof, and also the town of Alexandria'.",
+          "The amendment allowed land only 'above the mouth of Hunting Creek', and the square's southern corner sits at Jones's Point, 'the upper cape of Hunting Creek'.",
+          "His proclamation of March 30, 1791 fixed the square: four 10-mile lines starting at Jones's Point in Virginia, the first running 45 degrees west of north. So its corners point north, south, east and west.",
           "Andrew Ellicott surveyed it, with Benjamin Banneker, a free Black astronomer, doing early astronomical work.",
           "Forty sandstone markers were set a mile apart, and many survive.",
-          "Since Virginia's side was returned in 1846, these three sides are all that's left of the original square."
+          "Since Virginia's part was returned in 1846, only the Maryland part of the square remains."
         ],
+        "sources": ["https://avalon.law.yale.edu/18th_century/art1.asp", "https://www.presidency.ucsb.edu/documents/proclamation-1-defining-the-boundaries-the-district-columbia", "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/1/STATUTE-1-Pg130.pdf", "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/1/STATUTE-1-Pg214.pdf", "https://www.presidency.ucsb.edu/documents/proclamation-ordering-the-completion-survey-establish-the-boundaries-the-district-columbia"],
         "tags": ["surveying", "geography"],
         "verify": "Banneker's role and how long he worked (1791); the number of stones (40) and how many survive."
       }
@@ -139,17 +143,17 @@
         "segment_id": "DC-VA",
         "anchor": [-77.07, 38.88],
         "physical": { "type": "river", "name": "Potomac River (high-water mark on the Virginia shore)" },
-        "agreements": ["residence-act-1790", "alexandria-retrocession-1846"],
+        "agreements": ["residence-act-1790", "alexandria-retrocession-1846", "maryland-charter-1632", "virginia-dc-cession-1789", "dc-boundary-proclamations-1791", "dc-va-boundary-1945"],
         "established": "1846-07-09",
         "summary": "DC's Virginia side was returned to Virginia in 1846. The border is now the Potomac's Virginia shore, because the river came to DC from Maryland.",
         "points": [
           "The original square included Alexandria and what is now Arlington, south of the Potomac.",
-          "Alexandria's merchants felt neglected by Congress, and they worried that Congress might restrict the slave trade, which was a big business in the city.",
-          "In 1846 Congress returned the land south of the river to Virginia, and Virginia accepted.",
-          "Maryland's charter gave it the whole Potomac, and DC inherited that, so the line runs along the Virginia shore. That's why the islands in the river, such as Theodore Roosevelt Island, are in DC."
+          "In 1846 Congress returned the land south of the river to Virginia, saying it 'has not been, nor is ever likely to be, necessary' for the seat of government. Virginia had already agreed to take it back, and Alexandria's voters approved, 763 to 222.",
+          "Maryland's 1632 charter ran to 'the further Bank' of the Potomac, so the whole river was Maryland's, and DC inherited that part. A 1945 act set the line at the mean high-water mark on the Virginia shore. That's why the islands in the river, such as Theodore Roosevelt Island, are in DC."
         ],
-        "tags": ["slavery", "river", "congressional-equality"],
-        "verify": "Whether the line is the high-water mark on the Virginia shore; the role of the slave trade in the decision to return the land."
+        "sources": ["https://avalon.law.yale.edu/17th_century/ma01.asp", "https://www.presidency.ucsb.edu/documents/proclamation-1-defining-the-boundaries-the-district-columbia", "https://www.presidency.ucsb.edu/documents/proclamation-ordering-the-completion-survey-establish-the-boundaries-the-district-columbia", "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/9/STATUTE-9-Pg35.pdf", "https://www.presidency.ucsb.edu/documents/proclamation-48-announcement-vote-retrocede-the-county-alexandria-the-state-virginia", "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/59/STATUTE-59-Pg552.pdf"],
+        "tags": ["river", "congressional-equality"],
+        "verify": ""
       }
     ]
   },

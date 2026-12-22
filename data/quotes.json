@@ -579,5 +579,21 @@
     "text": "To eliminate this problem, the center point of the arc was relocated in 1750 from the steeple of the old Dutch church to the courthouse and the smaller \"wedge\" that resulted was given to Delaware.",
     "segments": [],
     "agreements": []
+  },
+  {
+    "id": "stein-dc-anacostia",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "61",
+    "text": "Upriver from the point where it empties into the Potomac, the Anacostia River is navigable for about 5.5 miles. Washington located the northeast borderline as near as possible to the point where the Anacostia ceases to be navigable.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-dc-northwest",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "62",
+    "text": "The reason President Washington did not similarly locate the city's northwestern border at Georgetown, the farthest navigable point on the Potomac, had to do with the fact that he was working with a square. Had he fixed the northwest border at Georgetown, instead of 3 miles farther upstream, the southeast border would have been 3 miles below the Anacostia, which would have exceeded the available segment of the Potomac.",
+    "segments": [],
+    "agreements": []
   }
 ]

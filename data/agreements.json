@@ -763,6 +763,18 @@
     "reviewed": null
   },
   {
+    "id": "dc-va-boundary-1945",
+    "name": "District of Columbia–Virginia boundary act",
+    "date": "1945-10-31",
+    "type": "act",
+    "summary": "Set the line at the mean high-water mark on the Virginia shore of the Potomac, following it as it changes from fills, erosion or silt. Land between that line and the 1791 high-water mark went to Virginia.",
+    "verify": "When Virginia consented and the act took effect.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/59/STATUTE-59-Pg552.pdf"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "new-jersey-v-delaware-1934",
     "name": "New Jersey v. Delaware (1934)",
     "date": "1934-02-05",
@@ -784,12 +796,72 @@
     "reviewed": null
   },
   {
+    "id": "constitution-district-clause-1787",
+    "name": "Constitution: the District clause",
+    "date": "1787-09-17",
+    "type": "charter",
+    "summary": "Article I, Section 8 lets Congress govern a district 'not exceeding ten Miles square' that particular states cede to become the seat of government.",
+    "sources": [
+      "https://avalon.law.yale.edu/18th_century/art1.asp"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "maryland-dc-cession-1788",
+    "name": "Maryland's cession act",
+    "date": "1788-12-23",
+    "type": "act",
+    "summary": "Maryland authorized its members of Congress to cede any district in the state, up to 10 miles square, that Congress chose for the seat of government.",
+    "sources": [
+      "https://www.presidency.ucsb.edu/documents/proclamation-1-defining-the-boundaries-the-district-columbia"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "virginia-dc-cession-1789",
+    "name": "Virginia's cession act",
+    "date": "1789-12-03",
+    "type": "act",
+    "summary": "Virginia ceded a tract of up to 10 miles square, anywhere in the state that Congress chose, for the permanent seat of government.",
+    "sources": [
+      "https://www.presidency.ucsb.edu/documents/proclamation-1-defining-the-boundaries-the-district-columbia"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "residence-act-1790",
     "name": "Residence Act",
     "date": "1790-07-16",
     "type": "act",
-    "summary": "Placed the permanent capital on the Potomac in a district of up to ten miles square, chosen by the President, on land ceded by Maryland and Virginia.",
-    "sources": [],
+    "summary": "Accepted a district of up to ten miles square on the Potomac, 'at some place between the mouths of the Eastern Branch and Connogochegue', to be surveyed by three commissioners under the President's direction.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/1/STATUTE-1-Pg130.pdf",
+      "https://www.presidency.ucsb.edu/documents/proclamation-1-defining-the-boundaries-the-district-columbia"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "residence-act-amendment-1791",
+    "name": "Amendment to the Residence Act",
+    "date": "1791-03-03",
+    "type": "act",
+    "summary": "Let the President include land below the Eastern Branch, down to Hunting Creek, 'and also the town of Alexandria'. The public buildings still had to be on the Maryland side of the Potomac.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/1/STATUTE-1-Pg214.pdf",
+      "https://www.presidency.ucsb.edu/documents/proclamation-ordering-the-completion-survey-establish-the-boundaries-the-district-columbia"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "dc-boundary-proclamations-1791",
+    "name": "Washington's proclamations of the District's lines",
+    "date": "1791-03-30",
+    "type": "act",
+    "summary": "On January 24, 1791 Washington ordered trial lines run near Alexandria and Georgetown. On March 30, after Congress allowed land farther south, he fixed the square: four 10-mile lines starting at Jones's Point, the first running 45 degrees west of north.",
+    "sources": [
+      "https://www.presidency.ucsb.edu/documents/proclamation-1-defining-the-boundaries-the-district-columbia",
+      "https://www.presidency.ucsb.edu/documents/proclamation-ordering-the-completion-survey-establish-the-boundaries-the-district-columbia"
+    ],
     "reviewed": null
   },
   {
@@ -797,9 +869,11 @@
     "name": "Retrocession of Alexandria",
     "date": "1846-07-09",
     "type": "act",
-    "summary": "Congress returned the part of the District of Columbia south of the Potomac (Alexandria and today's Arlington) to Virginia.",
-    "verify": "The role of the slave trade in the decision.",
-    "sources": [],
+    "summary": "Congress gave the part of the District that Virginia had ceded (Alexandria and today's Arlington) back to Virginia, if Alexandria's voters agreed. The act said that part 'has not been, nor is ever likely to be, necessary' for the seat of government. Voters approved it 763 to 222 on September 1–2, 1846.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/9/STATUTE-9-Pg35.pdf",
+      "https://www.presidency.ucsb.edu/documents/proclamation-48-announcement-vote-retrocede-the-county-alexandria-the-state-virginia"
+    ],
     "reviewed": null
   },
   {
