@@ -34,6 +34,26 @@ For: why the Gadsden line slants and ends 20 miles below the Gila (AZ-MEX-diagon
 
 - [ ] [Paul Garber, *The Gadsden Treaty*](https://archive.org/details/gadsdentreaty0000paul)
 
+### Kansas Collection (kancoll.org)
+For: the 1857 survey of Kansas's southern line along 37° and what it found about the Cherokee line (KS-OK).
+
+- [ ] [Kansas Collection](http://www.kancoll.org/): the *Kansas Historical Quarterly* texts of Johnston's survey journal (1932) and Campbell's diary (1937). The secure page fails and the plain one returns "gone"; it may have moved.
+
+### History Nebraska (history.nebraska.gov)
+For: the survey of the Kansas–Nebraska line at 40° (KS-NE).
+
+- [ ] [History Nebraska](https://history.nebraska.gov/): its publication on the "southern state line".
+
+### Justia (Supreme Court cases)
+For: how the 1820 Kentucky–Tennessee compact was applied (KY-TN). Cornell's copy wasn't found.
+
+- [ ] [Poole v. Fleeger, 36 U.S. 185 (1837)](https://supreme.justia.com/cases/federal/us/36/185/)
+
+### Statutes at Large, vol. 7, p. 194 (GovTrack refused; GovInfo's copy is blank)
+For: the end of the 1818 Chickasaw treaty (the Jackson Purchase), including where it was signed (KY-TN, KY-MO).
+
+- [ ] [7 Stat. 194 (GovTrack copy)](https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/7/STATUTE-7-Pg194.pdf)
+
 ## Blocked, but read somewhere else
 
 - Justia, [64 U.S. 505](https://supreme.justia.com/cases/federal/us/64/505/): use [Cornell's copy](https://www.law.cornell.edu/supremecourt/text/64/505). Cornell has many other Supreme Court cases too.

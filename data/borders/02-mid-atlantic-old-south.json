@@ -304,11 +304,11 @@
         "segment_id": "OH-WV",
         "anchor": [-81.3, 39.4],
         "physical": { "type": "river", "name": "Ohio River (low-water mark on the north bank)" },
-        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "west-virginia-statehood-1863", "treaty-of-paris-1763"],
+        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "west-virginia-statehood-1863"],
         "established": "1784",
         "summary": "Virginia gave up its land north of the Ohio River in 1784 but kept the river. The line is on the Ohio shore, so the river belongs to West Virginia.",
         "points": [
-          "In the French and Indian War (1754–63), Britain won the land between the Ohio and Mississippi rivers from France. The Ohio, that land's southern edge, was later used as a border by Ohio, Indiana and Illinois.",
+          "At the end of the French and Indian War (1763), France gave Britain its land east of the Mississippi. The treaty's line was the Mississippi, not the Ohio. The Ohio became a boundary when Virginia ceded its lands 'northwest of the river Ohio' in 1784, and Congress organized the 'Territory of the United States northwest of the River Ohio' in 1787.",
           "Virginia's colonial claims reached north and west of the Ohio River.",
           "In 1784 Virginia ceded the land northwest of the river to the United States, which became the Northwest Territory.",
           "The cession kept the river itself in Virginia, so the boundary is the north (Ohio) bank.",
@@ -316,6 +316,7 @@
           "In the 1800s the Ohio was also the line between slave and free states."
         ],
         "commentary": "",
+        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.law.cornell.edu/supremecourt/text/500/380"],
         "tags": ["river", "slavery", "civil-war"],
         "verify": "Whether the OH–WV line is set at the 1792 low-water mark, as the Supreme Court held for Ohio v. Kentucky (1980)."
       }

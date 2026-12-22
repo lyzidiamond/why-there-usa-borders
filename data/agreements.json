@@ -72,8 +72,10 @@
     "name": "Northwest Ordinance",
     "date": "1787-07-13",
     "type": "ordinance",
-    "summary": "Organized the territory north of the Ohio River and called for three to five states to be carved from it. It placed the dividing line through the southern tip of Lake Michigan, the source of the Toledo War, and it banned slavery north of the Ohio.",
-    "sources": [],
+    "summary": "Organized the territory north of the Ohio River and called for three to five states to be carved from it. It let Congress form one or two more states north of an east–west line through the southern tip of Lake Michigan, the source of the Toledo War, and it banned slavery north of the Ohio.",
+    "sources": [
+      "https://avalon.law.yale.edu/18th_century/nworder.asp"
+    ],
     "reviewed": null
   },
   {
@@ -345,9 +347,10 @@
     "name": "Missouri Compromise",
     "date": "1820-03-06",
     "type": "act",
-    "summary": "Admitted Missouri as a slave state and Maine as a free state, and banned slavery in the rest of the Louisiana Purchase north of 36°30′. The line came back in the Texas annexation terms of 1845, which is why the Texas panhandle stops there.",
+    "summary": "The act of March 6, 1820 authorizing Missouri to form a state, part of the Missouri Compromise. It set Missouri's boundaries, including the Mississippi line 'in the middle of the main channel thereof,' and banned slavery in the rest of the Louisiana Purchase north of 36°30′. That line came back in the Texas annexation terms of 1845, which is why the Texas panhandle stops there.",
     "sources": [
-      "https://www.archives.gov/milestone-documents/missouri-compromise"
+      "https://www.archives.gov/milestone-documents/missouri-compromise",
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg545.pdf"
     ],
     "reviewed": null
   },
@@ -777,7 +780,7 @@
     "name": "Treaty of Paris (1763)",
     "date": "1763-02-10",
     "type": "treaty",
-    "summary": "Ended the French and Indian War. France gave Britain its land east of the Mississippi, except New Orleans, including the land between the Ohio and Mississippi rivers. Those two rivers still form borders of Ohio, Indiana, Illinois and Wisconsin.",
+    "summary": "Ended the French and Indian War. France gave Britain its land east of the Mississippi, except New Orleans, and the two agreed their boundary would be 'a line drawn along the middle of the River Mississippi.' The Mississippi still forms the western border of Wisconsin, Illinois, Kentucky, Tennessee and Mississippi. The treaty doesn't mention the Ohio.",
     "commentary": "",
     "verify": "How the Ohio River became a boundary. The treaty never mentions the Ohio; that link rests on Stein's account of the war (p. 1). Check the Hansens, and whether the Quebec Act (1774) belongs on the Ohio River segments.",
     "sources": [
@@ -1076,7 +1079,9 @@
     "date": "1784-03-01",
     "type": "act",
     "summary": "Virginia gave the United States its claims northwest of the Ohio River, keeping the river itself. The land became the Northwest Territory.",
-    "sources": [],
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/500/380"
+    ],
     "reviewed": null
   },
   {
@@ -1085,7 +1090,9 @@
     "date": "1792-06-01",
     "type": "act",
     "summary": "Kentucky, separated from Virginia under Virginia's 1789 act, became the 15th state, with the old Kentucky County boundaries.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-1/pdf/STATUTE-1-Pg189.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1335,11 +1342,12 @@
   {
     "id": "illinois-v-kentucky-1991",
     "name": "Illinois v. Kentucky",
-    "date": "1991-06-27",
+    "date": "1991-05-28",
     "type": "court_case",
-    "summary": "Confirmed the 1792 low-water mark on the north shore of the Ohio as the Illinois–Kentucky boundary.",
-    "verify": "The holding.",
-    "sources": [],
+    "summary": "Held that 'the boundary is the line of the low-water mark as it was in 1792' on the north shore of the Ohio, the same rule as for Ohio and Indiana.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/500/380"
+    ],
     "reviewed": null
   },
   {
@@ -1357,7 +1365,9 @@
     "date": "1816-04-19",
     "type": "act",
     "summary": "Set Indiana's boundaries, including moving the northern line 10 miles north of Lake Michigan's southern tip and running the western line up the Wabash, then due north.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg289.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1365,8 +1375,12 @@
     "name": "Illinois Enabling Act",
     "date": "1818-04-18",
     "type": "act",
-    "summary": "Set Illinois' boundaries. Nathaniel Pope's amendment moved the northern line to 42°30′, which took in Chicago and the Lake Michigan shore.",
-    "sources": [],
+    "summary": "Set Illinois' boundaries: from the mouth of the Wabash, up it and with Indiana's line to the middle of Lake Michigan, north along the middle of the lake to 42°30′, west to the middle of the Mississippi, down it to the Ohio, and up the Ohio 'along its north-western shore.' Delegate Nathaniel Pope's House amendment of April 3, 1818 put in these lines, he said, 'to gain, for the proposed State, a coast on Lake Michigan.' The act gave concurrent jurisdiction on the Wabash, and attached the leftover northern land to Michigan Territory. Illinois was admitted by resolution on December 3, 1818.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg428-2.pdf",
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg536.pdf",
+      "https://archive.org/details/cu31924092705205"
+    ],
     "reviewed": null
   },
   {
@@ -1446,9 +1460,10 @@
     "name": "Iowa v. Illinois",
     "date": "1893-01-03",
     "type": "court_case",
-    "summary": "Held that the boundary on a navigable river is the middle of its main navigable channel, not the geographic middle of the river.",
-    "verify": "The date and holding.",
-    "sources": [],
+    "summary": "Held that the Iowa–Illinois boundary 'is the middle of the main navigable channel of the Mississippi river,' not the middle of the river between its banks, and appointed a commission to mark it at nine bridges.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/147/1"
+    ],
     "reviewed": null
   },
   {
@@ -1465,8 +1480,10 @@
     "name": "Wisconsin Enabling Act",
     "date": "1846-08-06",
     "type": "act",
-    "summary": "Set Wisconsin's western boundary along the St. Louis River, a line south to the St. Croix, the St. Croix and the Mississippi.",
-    "sources": [],
+    "summary": "Set Wisconsin's western boundary along the St. Louis River, a line south to the St. Croix, the St. Croix and the Mississippi. Its southern line is Illinois' northern boundary 'as established by' the 1818 Illinois act.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg56.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -2492,8 +2509,11 @@
     "date": "1929-01-14",
     "type": "court_case",
     "summary": "The first of several decisions limiting how much Lake Michigan water Chicago could divert through its Sanitary and Ship Canal.",
-    "verify": "The date and the series of decrees (1930, 1967, 1980).",
-    "sources": [],
+    "verify": "Later decrees (1967, 1980) not checked. The 1930 decree is dated April 21, 1930 (281 U.S. 696).",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/278/367",
+      "https://www.law.cornell.edu/supremecourt/text/281/696"
+    ],
     "reviewed": null
   },
   {
@@ -2512,7 +2532,9 @@
     "date": "1892-12-05",
     "type": "court_case",
     "summary": "Held that Illinois couldn't hand over the lake bed of Chicago's harbor to a railroad, because the state holds such lands in trust for the public. This is the founding 'public trust doctrine' case.",
-    "sources": [],
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/146/387"
+    ],
     "reviewed": null
   },
   {
@@ -2525,6 +2547,52 @@
     "sources": [
       "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/36/STATUTE-36-Pg557.pdf",
       "https://www.azleg.gov/const/1/1.htm"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "illinois-territory-1809",
+    "name": "Act dividing Indiana Territory (Illinois Territory)",
+    "date": "1809-02-03",
+    "type": "act",
+    "summary": "From March 1, 1809, made the part of Indiana Territory west of the Wabash and of 'a direct line drawn from the said Wabash river and Post Vincennes, due north to the territorial line between the United States and Canada' a separate territory called Illinois.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg514-3.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "illinois-northern-boundary-survey-1831",
+    "name": "Act to survey Illinois' northern boundary",
+    "date": "1831-03-02",
+    "type": "survey",
+    "summary": "Set up a board of the U.S. surveyor general for Illinois, Missouri and Arkansas and a commissioner appointed by Illinois to 'ascertain, survey and mark the northern line of the state of Illinois' as defined in the 1818 enabling act. In 1828 the House had heard that the line's position was uncertain near a lead-mining district claimed by both Illinois and Michigan Territory.",
+    "verify": "When the survey was run and what it found.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-4/pdf/STATUTE-4-Pg479.pdf",
+      "https://archive.org/details/cu31924092705163"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "illinois-v-missouri-1970",
+    "name": "Illinois v. Missouri",
+    "date": "1970-06-22",
+    "type": "court_case",
+    "summary": "Decree fixing the Illinois–Missouri boundary around Kaskaskia Island. Kaskaskia Island and Beaver Island were 'decreed to exist in Illinois'; the Cottonwoods and Roth Island were decreed to Missouri.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/399/146"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "iowa-boundary-act-1846",
+    "name": "Act defining Iowa's boundaries",
+    "date": "1846-08-04",
+    "type": "act",
+    "summary": "Replaced the boundaries in the 1845 admission act with the present ones, beginning 'in the middle of the main channel of the Mississippi River' and running along the Des Moines and Missouri rivers.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf"
     ],
     "reviewed": null
   }

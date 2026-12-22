@@ -792,13 +792,14 @@
         "established": "1818-04-18",
         "summary": "Illinois has a Lake Michigan shore only because its northern border was moved in 1818. Lawsuits over that shore produced two landmark legal doctrines.",
         "points": [
-          "Nathaniel Pope's amendment moved the line north to 42°30′, which gave Illinois Chicago and its lakefront.",
-          "In Illinois Central Railroad v. Illinois (1892), the Court held that the state couldn't give the lake bed to a railroad. This is the 'public trust' doctrine.",
-          "Chicago reversed its river in 1900 to send sewage away from the lake. The other lake states sued, and the Court limited how much water Chicago could take.",
+          "Nathaniel Pope's amendment moved the line north to 42°30′, which gave Illinois Chicago and its lakefront. He said the object was 'to gain, for the proposed State, a coast on Lake Michigan.'",
+          "In Illinois Central Railroad v. Illinois (1892), the Court held that the state couldn't give the lake bed to a railroad, because it holds such lands 'in trust for the people of the state.' This is the 'public trust' doctrine.",
+          "The Sanitary District's main drainage canal opened in January 1900 and reversed the Chicago River's flow, carrying Chicago's sewage away from Lake Michigan. Other lake states sued. In 1929 the Court found the diversion unlawful, and its 1930 decree cut it to an annual average of 6,500 cubic feet per second, then 5,000 after 1935.",
           "Much of the lakefront is public parkland."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg428-2.pdf", "https://archive.org/details/cu31924092705205", "https://www.law.cornell.edu/supremecourt/text/146/387", "https://www.law.cornell.edu/supremecourt/text/278/367", "https://www.law.cornell.edu/supremecourt/text/281/696"],
         "tags": ["lake-access", "supreme-court", "railroad", "water-access"],
-        "verify": "The 1892 holding; the dates of the diversion decrees."
+        "verify": "Later diversion decrees (1967, 1980) not checked."
       }
     ]
   },

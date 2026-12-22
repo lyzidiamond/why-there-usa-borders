@@ -7,17 +7,18 @@
         "segment_id": "KY-OH",
         "anchor": [-83.7, 38.7],
         "physical": { "type": "river", "name": "Ohio River (1792 low-water mark on the north shore)" },
-        "agreements": ["virginia-cession-1784", "kentucky-statehood-1792", "ohio-v-kentucky-1980", "treaty-of-paris-1763"],
+        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "kentucky-statehood-1792", "ohio-v-kentucky-1980"],
         "established": "1792-06-01",
         "summary": "Virginia kept the Ohio River when it gave up the land north of it, and Kentucky inherited the river. The line is the river's north bank as it was in 1792.",
         "points": [
-          "In the French and Indian War (1754–63), Britain won the land between the Ohio and Mississippi rivers from France. The Ohio, that land's southern edge, was later used as a border by Ohio, Indiana and Illinois.",
+          "At the end of the French and Indian War (1763), France gave Britain its land east of the Mississippi. The treaty's line was the Mississippi, not the Ohio. The Ohio became a boundary when Virginia ceded its lands 'northwest of the river Ohio' in 1784, and Congress organized the 'Territory of the United States northwest of the River Ohio' in 1787.",
           "Virginia's 1784 cession gave up the land northwest of the Ohio River, but not the river itself.",
           "Kentucky separated from Virginia in 1792 with the whole river inside its borders.",
           "The river was the line between slave and free states. Cincinnati, across from Kentucky, was a major Underground Railroad crossing.",
           "In Ohio v. Kentucky (1980), the Supreme Court held that the boundary is the low-water mark on the north shore as it was in 1792, not where it is now after dams raised the water."
         ],
         "commentary": "",
+        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.law.cornell.edu/supremecourt/text/500/380"],
         "tags": ["river", "slavery", "supreme-court"],
         "verify": "The 1980 holding (the 1792 low-water mark)."
       }
@@ -31,17 +32,18 @@
         "segment_id": "IN-KY",
         "anchor": [-86.5, 37.95],
         "physical": { "type": "river", "name": "Ohio River (1792 low-water mark on the north shore)" },
-        "agreements": ["virginia-cession-1784", "kentucky-statehood-1792", "indiana-v-kentucky-1890", "treaty-of-paris-1763"],
+        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "kentucky-statehood-1792", "indiana-v-kentucky-1890"],
         "established": "1792-06-01",
         "summary": "The same Ohio River line, with a quirk: land that was Kentucky's in 1792 is still Kentucky's even where the river has moved.",
         "points": [
-          "In the French and Indian War (1754–63), Britain won the land between the Ohio and Mississippi rivers from France. The Ohio, that land's southern edge, was later used as a border by Ohio, Indiana and Illinois.",
+          "At the end of the French and Indian War (1763), France gave Britain its land east of the Mississippi. The treaty's line was the Mississippi, not the Ohio. The Ohio became a boundary when Virginia ceded its lands 'northwest of the river Ohio' in 1784, and Congress organized the 'Territory of the United States northwest of the River Ohio' in 1787.",
           "Kentucky's line is the Ohio's north bank as it was when Kentucky became a state.",
           "Green River Island, near Evansville, was an island in Kentucky's part of the river. The channel north of it later filled in, joining it to the Indiana shore.",
           "In Indiana v. Kentucky (1890), the Supreme Court ruled that the land is still Kentucky's.",
           "The Ellis Park racetrack sits there today, a piece of Kentucky on the Indiana side of the river."
         ],
         "commentary": "",
+        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.law.cornell.edu/supremecourt/text/500/380"],
         "tags": ["river", "supreme-court", "slavery"],
         "verify": "The 1890 decision and the Green River Island / Ellis Park details."
       }
@@ -55,18 +57,20 @@
         "segment_id": "IL-KY",
         "anchor": [-88.6, 37.2],
         "physical": { "type": "river", "name": "Ohio River (1792 low-water mark on the north shore)" },
-        "agreements": ["virginia-cession-1784", "kentucky-statehood-1792", "illinois-v-kentucky-1991", "treaty-of-paris-1763"],
+        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "kentucky-statehood-1792", "illinois-v-kentucky-1991", "illinois-enabling-act-1818"],
         "established": "1792-06-01",
         "summary": "The lowest stretch of the Ohio, down to Cairo. Like the rest of Kentucky's Ohio River line, it follows the north shore as it was in 1792.",
         "points": [
-          "In the French and Indian War (1754–63), Britain won the land between the Ohio and Mississippi rivers from France. The Ohio, that land's southern edge, was later used as a border by Ohio, Indiana and Illinois.",
+          "At the end of the French and Indian War (1763), France gave Britain its land east of the Mississippi. The treaty's line was the Mississippi, not the Ohio. The Ohio became a boundary when Virginia ceded its lands 'northwest of the river Ohio' in 1784, and Congress organized the 'Territory of the United States northwest of the River Ohio' in 1787.",
           "The Virginia cession and Kentucky statehood made the river Kentucky's.",
-          "In Illinois v. Kentucky (1991), the Supreme Court again held that the line is the 1792 low-water mark on the north shore, not the modern one.",
+          "Illinois' 1818 enabling act ran its line up the Ohio 'along its north-western shore.'",
+          "In Illinois v. Kentucky (1991), the Supreme Court held that 'the boundary is the line of the low-water mark as it was in 1792,' not the modern one. It said Congress 'intended Illinois' southern boundary to be the same as that granted Ohio and Indiana.'",
           "Cairo, at the meeting of the Ohio and Mississippi, was an important Union base in the Civil War."
         ],
         "commentary": "",
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg428-2.pdf", "https://www.law.cornell.edu/supremecourt/text/500/380", "https://www.govinfo.gov/content/pkg/STATUTE-1/pdf/STATUTE-1-Pg189.pdf", "https://avalon.law.yale.edu/18th_century/nworder.asp"],
         "tags": ["river", "supreme-court"],
-        "verify": "The 1991 holding."
+        "verify": "Cairo in the Civil War (from memory)."
       }
     ]
   },
@@ -123,29 +127,34 @@
         "segment_id": "IL-IN-wabash",
         "anchor": [-87.75, 38.45],
         "physical": { "type": "river", "name": "Wabash River" },
-        "agreements": ["northwest-ordinance-1787", "indiana-enabling-act-1816"],
+        "agreements": ["northwest-ordinance-1787", "indiana-enabling-act-1816", "illinois-territory-1809", "illinois-enabling-act-1818"],
         "established": "1816-04-19",
         "summary": "The Northwest Ordinance used the Wabash River to divide its western and middle states, up as far as the old French post at Vincennes.",
         "points": [
           "The 1787 Ordinance ran the line up the Wabash from the Ohio to 'Post Vincents' (Vincennes).",
-          "Indiana's 1816 enabling act kept following the Wabash past Vincennes, up to where a due-north line from Vincennes meets the river, near Terre Haute.",
+          "Indiana's 1816 enabling act ran it 'along the middle of the Wabash, from its mouth to a point, where a due north line drawn from the town of Vincennes, would last touch the north western shore of the said river.' That point is near Terre Haute, about 46 miles north of Vincennes (measured on our map).",
+          "Between Vincennes and that point the river crosses the meridian of Vincennes several times (measured on our map), so a due-north line from Vincennes would have cut back and forth across it. The act's words 'would last touch' start the straight line at the northernmost of those crossings.",
+          "Both the 1816 Indiana act and the 1818 Illinois act gave the two states concurrent jurisdiction on the Wabash.",
           "The Wabash was a fur-trade route and a frontier of conflict with the Shawnee and other nations, including at the Battle of Tippecanoe (1811)."
         ],
+        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg514-3.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg289.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg428-2.pdf"],
         "tags": ["river"],
-        "verify": "The wording of the 1816 act."
+        "verify": "Where the line leaves the river, near Terre Haute (from memory); the fur trade and Tippecanoe (from memory)."
       },
       {
         "segment_id": "IL-IN-meridian",
         "anchor": [-87.527, 40.7],
         "physical": { "type": "meridian", "name": "Line due north from the Wabash to Lake Michigan (the Vincennes meridian)" },
-        "agreements": ["northwest-ordinance-1787", "indiana-enabling-act-1816"],
+        "agreements": ["northwest-ordinance-1787", "indiana-enabling-act-1816", "illinois-territory-1809", "illinois-enabling-act-1818"],
         "established": "1816-04-19",
         "summary": "North of the Wabash, the border is the meridian of Vincennes, run due north to Lake Michigan.",
         "points": [
-          "The Ordinance continued the line 'due north' from Vincennes.",
+          "The Ordinance drew 'a direct line drawn from the Wabash and Post Vincents, due North, to the territorial line between the United States and Canada.'",
+          "Congress used the same line in 1809 to split Illinois Territory from Indiana Territory.",
           "This straight line separates the Chicago area from northwest Indiana.",
           "Because Indiana moved its northern line 10 miles north, this meridian reaches Lake Michigan."
         ],
+        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg514-3.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg289.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg428-2.pdf"],
         "tags": ["graticule", "surveying"],
         "verify": ""
       }
@@ -159,18 +168,23 @@
         "segment_id": "IL-WI",
         "anchor": [-89.0, 42.5],
         "physical": { "type": "parallel", "name": "42°30′ north" },
-        "agreements": ["northwest-ordinance-1787", "illinois-enabling-act-1818"],
+        "agreements": ["northwest-ordinance-1787", "illinois-enabling-act-1818", "illinois-northern-boundary-survey-1831", "wisconsin-enabling-act-1846"],
         "established": "1818-04-18",
-        "summary": "Illinois' territorial delegate got its northern border moved about 51 miles north of the Northwest Ordinance's line, to 42°30′. That put Chicago in Illinois.",
+        "summary": "Illinois' territorial delegate, Nathaniel Pope, had Congress put its northern border at 42°30′, about 51 miles north of Indiana's northern line. That gave Illinois a Lake Michigan shore and Chicago.",
         "points": [
-          "Under the Ordinance, Illinois would have ended at the latitude of Lake Michigan's southern tip, leaving out the site of Chicago.",
-          "Nathaniel Pope, the territory's delegate in Congress, amended the 1818 enabling act to move the line to 42°30′.",
-          "His argument was that a lake port would tie Illinois to the Northeast through the Great Lakes and the Erie Canal, not just to the South through the Mississippi.",
+          "The Northwest Ordinance let Congress form one or two states 'in that part of the said territory which lies north of an east and west line drawn through the southerly bend or extreme of Lake Michigan.'",
+          "On April 3, 1818, Pope moved in the House to replace the bill's boundaries with new ones running 'north along the middle of said lake to north latitude 42 deg. 30 minutes; thence west to the middle of the Mississippi river.' The motion passed without a division.",
+          "Pope said the object was 'to gain, for the proposed State, a coast on Lake Michigan,' which 'would afford additional security to the perpetuity of the Union, inasmuch as the State would thereby be connected with the States of Indiana, Ohio, Pennsylvania, and New York, through the Lakes.' He added that giving the state 'the port of Chicago' would draw its attention to a canal between Lake Michigan and the Illinois River.",
+          "Pope also told the House that all the country north of the new state 'must form but one State,' because the Ordinance allowed no more than five states in the Northwest Territory.",
+          "In 1828 a House member said the line's position was uncertain near a lead-mining district of six or seven thousand people, 'claimed on the one side by Illinois, and on the other by Michigan.' An 1831 act set up a U.S.–Illinois board to 'ascertain, survey and mark' it.",
+          "Wisconsin later protested that it had lost land it was owed.",
+          "Wisconsin's 1846 enabling act ran its southern line 'due east with the northern boundary of the State of Illinois,' as set by the 1818 act.",
           "The strip, now the 14 northern counties including Chicago, is about 8,500 square miles.",
-          "Wisconsin later protested that it had lost land it was owed."
+          "42°30′ is about 61 miles north of Lake Michigan's southern tip, the Ordinance's line, and about 51 miles north of Indiana's northern line (both measured on our map)."
         ],
-        "tags": ["lake-access", "congressional-equality", "graticule", "slavery"],
-        "verify": "51 mi and 14 counties; the size of the strip (about 8,500 sq mi); details of Wisconsin's protests in the 1840s."
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg428-2.pdf", "https://archive.org/details/cu31924092705205", "https://archive.org/details/cu31924092705163", "https://www.govinfo.gov/content/pkg/STATUTE-4/pdf/STATUTE-4-Pg479.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg56.pdf"],
+        "tags": ["lake-access", "congressional-equality", "graticule"],
+        "verify": "14 counties and about 8,500 sq mi (not in the documents); Wisconsin's protests in the 1840s (no primary source found); the bill's northern line before Pope's amendment (his motion only says he struck out 'the lines defining the boundaries'); when the 1831 survey was run."
       }
     ]
   },
@@ -290,19 +304,21 @@
         "segment_id": "IL-MO",
         "anchor": [-90.2, 38.6],
         "physical": { "type": "river", "name": "Mississippi River (main channel)" },
-        "agreements": ["louisiana-purchase-1803", "illinois-enabling-act-1818", "missouri-statehood-1821", "treaty-of-paris-1763", "treaty-of-paris-1783"],
+        "agreements": ["louisiana-purchase-1803", "illinois-enabling-act-1818", "missouri-statehood-1821", "treaty-of-paris-1763", "treaty-of-paris-1783", "missouri-compromise-1820", "illinois-v-missouri-1970"],
         "established": "1821-08-10",
         "summary": "The Mississippi was the western edge of the United States until the Louisiana Purchase. Illinois and Missouri then took it as their border, although the river has since moved.",
         "points": [
           "The Mississippi became an international boundary in 1763, when France lost the French and Indian War and gave Britain its land east of the river, except New Orleans.",
           "The 1783 treaty made the Mississippi the western edge of the United States. The Louisiana Purchase (1803) brought in the land on the far side.",
-          "Illinois (1818) and Missouri (1821) both used the river's main channel as their border.",
+          "Illinois' 1818 act used 'the middle of the Mississippi river'; Missouri's 1820 act used 'the middle of the main channel.' In Iowa v. Illinois (1893) the Supreme Court said such terms 'are synonymous.'",
           "Missouri entered as a slave state and Illinois as a free one, so the river divided slavery from freedom. Dred Scott's freedom claim was based partly on time he had spent in Illinois.",
-          "In 1881 the river cut a new channel east of Kaskaskia, Illinois' first capital. The town is now west of the river but still in Illinois, and can only be reached by land from Missouri."
+          "In 1881 the river cut a new channel east of Kaskaskia, Illinois' first capital. The town is now west of the river but still in Illinois, and can only be reached by land from Missouri.",
+          "In Illinois v. Missouri (1970), the Supreme Court decreed Kaskaskia Island and Beaver Island part of Illinois, and the Cottonwoods and Roth Island part of Missouri."
         ],
         "commentary": "",
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg428-2.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg545.pdf", "https://www.law.cornell.edu/supremecourt/text/147/1", "https://www.law.cornell.edu/supremecourt/text/399/146"],
         "tags": ["river", "slavery", "boundary-dispute"],
-        "verify": "The date of the Kaskaskia channel change (1881)."
+        "verify": "The date of the Kaskaskia channel change (1881); the 1970 decree doesn't give it."
       }
     ]
   },
@@ -314,19 +330,20 @@
         "segment_id": "IA-IL",
         "anchor": [-90.6, 41.5],
         "physical": { "type": "river", "name": "Mississippi River (middle of the main navigable channel)" },
-        "agreements": ["illinois-enabling-act-1818", "iowa-statehood-1846", "iowa-v-illinois-1893", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803"],
+        "agreements": ["illinois-enabling-act-1818", "iowa-statehood-1846", "iowa-v-illinois-1893", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803", "iowa-boundary-act-1846"],
         "established": "1846-12-28",
         "summary": "The upper Mississippi separates Iowa from Illinois. The Supreme Court decided in 1893 that the line follows the middle of the main navigable channel, not the geographic middle of the river.",
         "points": [
           "The Mississippi became an international boundary in 1763, when France lost the French and Indian War and gave Britain its land east of the river, except New Orleans.",
-          "Illinois took the river as its western edge in 1818, and Iowa did the same in 1846.",
+          "Illinois took the river as its western edge in 1818. Iowa's boundary act of August 4, 1846 ran its line 'down the middle of the main channel of said Mississippi River.'",
           "The first railroad bridge across the Mississippi opened between Rock Island and Davenport in 1856.",
           "After a steamboat hit that bridge, the case was argued in court, with Abraham Lincoln representing the railroad.",
-          "In Iowa v. Illinois (1893), the Supreme Court placed the boundary in the middle of the main navigable channel."
+          "In Iowa v. Illinois (1893), the Supreme Court held that the boundary 'is the middle of the main navigable channel of the Mississippi river,' and appointed a commission to mark it at nine bridges."
         ],
         "commentary": "",
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf", "https://www.law.cornell.edu/supremecourt/text/67/485", "https://www.law.cornell.edu/supremecourt/text/147/1"],
         "tags": ["river", "railroad", "supreme-court"],
-        "verify": "The 1856 bridge and the Effie Afton case; the 1893 holding."
+        "verify": "The Effie Afton case and Lincoln's role (from memory; no primary source found). Don't confuse it with the Supreme Court bridge case of 1862 (Mississippi & Missouri R.R. v. Ward), where 'Mr. Lincoln, of Ohio' argued against the railroad."
       }
     ]
   },
