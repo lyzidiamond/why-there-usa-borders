@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "typecheck": "tsc",
     "check": "node scripts/check-data.mjs",
+    "tokens": "node scripts/token-usage.mjs --write",
     "squidmaps": "node scripts/build-map.mjs && bash scripts/publish-draft.sh"
   },
   "keywords": [],
