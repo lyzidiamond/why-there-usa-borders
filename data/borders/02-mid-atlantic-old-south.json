@@ -566,17 +566,19 @@
         "segment_id": "GA-SC",
         "anchor": [-82.0, 33.3],
         "physical": { "type": "river", "name": "Savannah, Tugaloo and Chattooga rivers" },
-        "agreements": ["georgia-charter-1732", "treaty-of-beaufort-1787", "georgia-v-south-carolina-1990"],
+        "agreements": ["georgia-charter-1732", "treaty-of-beaufort-1787", "georgia-v-south-carolina-1990", "georgia-v-south-carolina-1922"],
         "established": "1787-04-28",
         "summary": "Georgia was created in 1732 on the land between the Savannah and Altamaha rivers. The 1787 Treaty of Beaufort fixed the Savannah and its headwaters as the line with South Carolina.",
         "points": [
           "Georgia's 1732 charter used the Savannah River as its northern edge, which separated it from South Carolina.",
           "After the Revolution the two states disagreed over which headwater stream counted as the Savannah and over the land beyond.",
-          "The 1787 Treaty of Beaufort chose the Savannah, then the Tugaloo, then the Chattooga.",
-          "In Georgia v. South Carolina (1990), the Supreme Court divided the islands in the river."
+          "The 1787 Treaty of Beaufort chose the most northern branch of the Savannah, then the most northern branch of the Tugaloo, which is the Chattooga. It reserved all islands in the Savannah and Tugaloo to Georgia.",
+          "In 1922 the Supreme Court put the line midway between the banks, or between an island and the South Carolina shore, and gave Georgia the islands in the Chattooga too.",
+          "In 1990 the Court let South Carolina keep the Barnwell Islands, which it had long governed, and ruled that islands formed after 1787 don't move the line."
         ],
+        "sources": ["https://avalon.law.yale.edu/18th_century/ga01.asp", "https://www.law.cornell.edu/supremecourt/text/257/516", "https://www.law.cornell.edu/supremecourt/text/497/376", "https://digital.newberry.org/ahcb/documents/SC_Consolidated_Chronology.htm"],
         "tags": ["original-colony", "royal-charter", "river", "supreme-court"],
-        "verify": "The terms of the Treaty of Beaufort (April 1787); the 1990 case's holding on the islands."
+        "verify": ""
       }
     ]
   },
@@ -588,18 +590,22 @@
         "segment_id": "GA-NC",
         "anchor": [-83.9, 34.987],
         "physical": { "type": "parallel", "name": "35th parallel north" },
-        "agreements": ["georgia-cession-1802", "ellicott-survey-1811"],
+        "agreements": ["georgia-charter-1732", "treaty-of-beaufort-1787", "georgia-cession-1802", "ellicott-survey-1811"],
         "established": "1811",
         "summary": "Georgia's northern edge was set at 35° N. After the 'Walton War' between Georgia and North Carolina, Andrew Ellicott located the parallel in 1811.",
         "points": [
+          "Georgia's 1732 charter ran its northern line west from the head of the Savannah.",
+          "The 1787 Treaty of Beaufort followed the most northern branch of the Tugaloo, the Chattooga, up to South Carolina's northern line. Georgia's line with North Carolina starts there.",
           "Georgia's 1802 cession to the federal government confirmed the 35th parallel as its northern edge.",
-          "Georgia created Walton County in a strip it believed was south of 35°. North Carolina claimed the same land.",
-          "The 'Walton War' (around 1804–11) involved competing militias and at least one death.",
-          "In 1811 Andrew Ellicott found that the strip was in North Carolina, and he marked the point at Ellicott Rock.",
+          "In 1802 the United States passed to Georgia a strip it had received from South Carolina in 1787, which was thought to lie between Georgia and North Carolina.",
+          "Georgia created Walton County there on December 10, 1803. North Carolina claimed the same land, and a joint survey in 1807 put it in North Carolina.",
+          "The 'Walton War' involved competing militias and at least one death.",
+          "Georgia didn't accept the 1807 survey until Andrew Ellicott confirmed it in 1811–12. He marked the point at Ellicott Rock.",
           "The line was later surveyed farther west."
         ],
+        "sources": ["https://avalon.law.yale.edu/18th_century/ga01.asp", "https://www.law.cornell.edu/supremecourt/text/257/516", "https://digital.newberry.org/ahcb/documents/GA_Consolidated_Chronology.htm", "https://digital.newberry.org/ahcb/documents/NC_Consolidated_Chronology.htm"],
         "tags": ["graticule", "boundary-dispute", "surveying"],
-        "verify": "The Walton War's dates and casualties; Ellicott Rock (1811)."
+        "verify": "The Walton War's casualties; Ellicott Rock."
       }
     ]
   },
@@ -616,12 +622,13 @@
         "summary": "The 1818 survey placed the 35th parallel about a mile too far south. Georgia has tried several times to move the line north to reach the Tennessee River's water.",
         "points": [
           "Georgia's northern edge was meant to be 35° N.",
-          "The 1818 survey team, including James Camak, put the line south of the true parallel.",
+          "In June 1818 commissioners from both states marked the line, including James Camak. Surveying errors put it south of the true parallel.",
           "If the line were on the true parallel, a small piece of the Tennessee River at Nickajack Lake would be in Georgia.",
           "During droughts, Georgia lawmakers have passed resolutions (for example in 2008 and 2013) asking Tennessee to move the line. Tennessee has refused."
         ],
+        "sources": ["https://digital.newberry.org/ahcb/documents/TN_Consolidated_Chronology.htm"],
         "tags": ["graticule", "survey-error", "water-access", "boundary-dispute"],
-        "verify": "Camak's role and the year (1818); the size of the error (about 1 mi); the years of Georgia's resolutions (2008, 2013)."
+        "verify": "Camak's role; the size of the error (about 1 mi); the years of Georgia's resolutions (2008, 2013)."
       }
     ]
   }

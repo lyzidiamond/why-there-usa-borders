@@ -14,11 +14,12 @@
         "points": [
           "Under the 1802 cession, Georgia gave up its claims west of the Chattahoochee, the land that became Alabama and Mississippi.",
           "The cession ran the line up the river's western bank.",
-          "In Alabama v. Georgia (1860), the Supreme Court confirmed that the line is on the west bank.",
+          "In Alabama v. Georgia (heard in the December 1859 term), the Supreme Court rejected Alabama's claim to the low-water mark. It put the line on the western bank at the water line of the river's average stage, so the riverbed belongs to Georgia.",
           "In recent decades the 'tri-state water wars' among Georgia, Alabama and Florida have been fought over how much Chattahoochee water Atlanta can take."
         ],
+        "sources": ["https://www.law.cornell.edu/supremecourt/text/64/505", "https://digital.newberry.org/ahcb/documents/GA_Consolidated_Chronology.htm"],
         "tags": ["river", "supreme-court", "water-access", "indian-removal"],
-        "verify": "The date and holding of Alabama v. Georgia (1859 or 1860?)."
+        "verify": "The exact decision date of Alabama v. Georgia."
       },
       {
         "segment_id": "AL-GA-line",
@@ -33,6 +34,7 @@
           "The line was surveyed in the 1820s after Alabama became a state.",
           "Because the line ends at the Tennessee border, Georgia gets no Tennessee River frontage, which matters in the Georgia–Tennessee border dispute."
         ],
+        "sources": ["https://www.law.cornell.edu/supremecourt/text/64/505", "https://digital.newberry.org/ahcb/documents/GA_Consolidated_Chronology.htm"],
         "tags": ["survey-error", "surveying", "indian-removal"],
         "verify": "The year the line was surveyed (1826?) and any errors in it."
       }

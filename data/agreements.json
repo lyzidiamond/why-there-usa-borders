@@ -1121,9 +1121,22 @@
     "name": "Treaty of Beaufort",
     "date": "1787-04-28",
     "type": "compact",
-    "summary": "Georgia and South Carolina agreed that the Savannah, Tugaloo and Chattooga rivers would be their boundary.",
-    "verify": "The date and terms.",
-    "sources": [],
+    "summary": "Commissioners from Georgia and South Carolina, meeting at Beaufort, agreed that the line would follow the most northern branch of the Savannah up to where the Tugaloo and Keowee meet, then the most northern branch of the Tugaloo to South Carolina's northern line. All islands in the Savannah and Tugaloo were reserved to Georgia, and both states could navigate the rivers.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/257/516",
+      "https://digital.newberry.org/ahcb/documents/SC_Consolidated_Chronology.htm"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "georgia-v-south-carolina-1922",
+    "name": "Georgia v. South Carolina (1922)",
+    "date": "1922-01-30",
+    "type": "court_case",
+    "summary": "Held that the line runs midway between the riverbanks where there are no islands, and midway between an island and the South Carolina shore where there are. Islands in the Chattooga belong to Georgia, like those in the Savannah and Tugaloo.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/257/516"
+    ],
     "reviewed": null
   },
   {
@@ -1131,9 +1144,10 @@
     "name": "Georgia v. South Carolina",
     "date": "1990-06-25",
     "type": "court_case",
-    "summary": "The Supreme Court settled the boundary through the Savannah River's islands and out to sea, applying the Treaty of Beaufort.",
-    "verify": "The holding.",
-    "sources": [],
+    "summary": "The Supreme Court settled the boundary at the mouth of the Savannah and around its islands. South Carolina kept the Barnwell Islands because it had governed them for a long time, and islands that formed after 1787 didn't move the line.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/497/376"
+    ],
     "reviewed": null
   },
   {
@@ -1143,7 +1157,8 @@
     "type": "compact",
     "summary": "Georgia gave the United States its land west of the Chattahoochee (today's Alabama and Mississippi) in return for $1.25 million and a promise to remove the Creek and Cherokee from Georgia. The deal confirmed 35° N as Georgia's northern edge.",
     "sources": [
-      "https://www.law.cornell.edu/supremecourt/text/64/505"
+      "https://www.law.cornell.edu/supremecourt/text/64/505",
+      "https://digital.newberry.org/ahcb/documents/GA_Consolidated_Chronology.htm"
     ],
     "reviewed": null,
     "verify": "The $1.25 million payment and the promise to remove the Creek and Cherokee. The source quotes only the boundary clause."
@@ -1153,9 +1168,11 @@
     "name": "Ellicott's 35th-parallel survey",
     "date": "1811",
     "type": "survey",
-    "summary": "Andrew Ellicott located 35° N on the Chattooga River for Georgia, ending the Walton War with a finding for North Carolina.",
-    "verify": "The date and outcome.",
-    "sources": [],
+    "summary": "Andrew Ellicott confirmed that a joint survey of 1807 had placed 35° N correctly. That left Georgia's Walton County inside North Carolina, and Georgia's legislature accepted the result.",
+    "verify": "Ellicott's own report, and the exact dates.",
+    "sources": [
+      "https://digital.newberry.org/ahcb/documents/NC_Consolidated_Chronology.htm"
+    ],
     "reviewed": null
   },
   {
@@ -1163,9 +1180,11 @@
     "name": "Georgia–Tennessee survey",
     "date": "1818",
     "type": "survey",
-    "summary": "James Camak and others marked the 35th parallel. Their line runs about a mile south of the true parallel.",
-    "verify": "The people, the date and the size of the error.",
-    "sources": [],
+    "summary": "In June 1818 commissioners from Tennessee and Georgia marked the line. Surveying errors put it slightly south of 35° N, but it has remained the boundary.",
+    "verify": "The people involved and the size of the error.",
+    "sources": [
+      "https://digital.newberry.org/ahcb/documents/TN_Consolidated_Chronology.htm"
+    ],
     "reviewed": null
   },
   {
@@ -1378,8 +1397,8 @@
     "name": "Alabama v. Georgia",
     "date": "1860",
     "type": "court_case",
-    "summary": "Held that the Alabama–Georgia boundary along the Chattahoochee runs along the river's western bank, so the river belongs to Georgia.",
-    "verify": "The exact decision date. The report is headed December Term, 1859.",
+    "summary": "Held that the 1802 cession put the line on the Chattahoochee's western bank, at the water line of the river's average stage, not at low water as Alabama claimed. The riverbed belongs to Georgia, and both states can navigate the river.",
+    "verify": "The exact decision date (the case was heard in the December 1859 term).",
     "sources": [
       "https://www.law.cornell.edu/supremecourt/text/64/505"
     ],
