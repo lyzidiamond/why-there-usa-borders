@@ -338,18 +338,18 @@
         "segment_id": "IA-IL",
         "anchor": [-90.6, 41.5],
         "physical": { "type": "river", "name": "Mississippi River (middle of the main navigable channel)" },
-        "agreements": ["illinois-enabling-act-1818", "iowa-statehood-1846", "iowa-v-illinois-1893", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803", "iowa-boundary-act-1846"],
+        "agreements": ["illinois-enabling-act-1818", "iowa-statehood-1846", "iowa-v-illinois-1893", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803", "iowa-boundary-act-1846", "iowa-eastern-boundary-1839"],
         "established": "1846-12-28",
         "summary": "The upper Mississippi separates Iowa from Illinois. The Supreme Court decided in 1893 that the line follows the middle of the main navigable channel, not the geographic middle of the river.",
         "points": [
           "The Mississippi became an international boundary in 1763, when France lost the French and Indian War and gave Britain its land east of the river, except New Orleans.",
-          "Illinois took the river as its western edge in 1818. Iowa's boundary act of August 4, 1846 ran its line 'down the middle of the main channel of said Mississippi River.'",
+          "Illinois took the river as its western edge in 1818. In 1839 Congress declared 'the middle or centre of the main channel of the river Mississippi' Iowa Territory's eastern boundary, and Iowa's boundary act of August 4, 1846 kept it.",
           "The first railroad bridge across the Mississippi opened between Rock Island and Davenport in 1856.",
           "After a steamboat hit that bridge, the case was argued in court, with Abraham Lincoln representing the railroad.",
-          "In Iowa v. Illinois (1893), the Supreme Court held that the boundary 'is the middle of the main navigable channel of the Mississippi river,' and appointed a commission to mark it at nine bridges."
+          "In Iowa v. Illinois (1893), the Supreme Court held that the boundary 'is the middle of the main navigable channel of the Mississippi river,' and appointed a commission to mark it at nine bridges. The two states disagreed over where each could tax the bridges."
         ],
         "commentary": "",
-        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf", "https://www.law.cornell.edu/supremecourt/text/67/485", "https://www.law.cornell.edu/supremecourt/text/147/1"],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf", "https://www.law.cornell.edu/supremecourt/text/67/485", "https://www.law.cornell.edu/supremecourt/text/147/1", "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg357.pdf", "https://www.law.cornell.edu/supremecourt/text/151/238"],
         "tags": ["river", "railroad", "supreme-court"],
         "verify": "The Effie Afton case and Lincoln's role (from memory; no primary source found). Don't confuse it with the Supreme Court bridge case of 1862 (Mississippi & Missouri R.R. v. Ward), where 'Mr. Lincoln, of Ohio' argued against the railroad."
       }
@@ -363,19 +363,21 @@
         "segment_id": "IA-WI",
         "anchor": [-91.15, 43.0],
         "physical": { "type": "river", "name": "Mississippi River" },
-        "agreements": ["wisconsin-territory-1836", "iowa-territory-1838", "iowa-statehood-1846", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803"],
+        "agreements": ["wisconsin-territory-1836", "iowa-territory-1838", "iowa-statehood-1846", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803", "michigan-territory-extension-1834", "iowa-eastern-boundary-1839", "iowa-boundary-act-1846", "wisconsin-enabling-act-1846"],
         "established": "1838-07-04",
         "summary": "When Wisconsin Territory was created in 1836 it covered both sides of the Mississippi. In 1838 the land west of the river became Iowa Territory.",
         "points": [
           "The Mississippi became an international boundary in 1763, when France lost the French and Indian War and gave Britain its land east of the river, except New Orleans.",
-          "Wisconsin Territory at first stretched west across the Mississippi to the Missouri River.",
-          "In 1838 Congress split off the land west of the river as Iowa Territory.",
+          "In 1834 Congress attached the land west of the Mississippi and north of Missouri to Michigan Territory 'for the purpose of temporary government'.",
+          "Wisconsin Territory, created in 1836, at first stretched west across the Mississippi to the Missouri River.",
+          "In 1838 Congress split off the land west of the river as Iowa Territory. In 1839 it set Iowa Territory's eastern line at 'the middle or centre of the main channel' of the Mississippi.",
           "The Mississippi between them runs through the 'Driftless Area', bluff country the glaciers never flattened.",
           "Effigy Mounds National Monument sits on the Iowa bluffs."
         ],
         "commentary": "",
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-4/pdf/STATUTE-4-Pg701.pdf", "https://en.wikisource.org/wiki/Page:United_States_Statutes_at_Large_Volume_5.djvu/47", "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg235.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg357.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg56.pdf"],
         "tags": ["river", "geography"],
-        "verify": ""
+        "verify": "The Driftless Area and Effigy Mounds (from memory)."
       }
     ]
   },
@@ -457,19 +459,24 @@
         "segment_id": "IA-MN",
         "anchor": [-93.5, 43.5],
         "physical": { "type": "parallel", "name": "43°30′ north" },
-        "agreements": ["iowa-statehood-1846", "iowa-florida-admission-1845"],
+        "agreements": ["iowa-statehood-1846", "iowa-florida-admission-1845", "iowa-boundary-act-1846", "minnesota-territory-1849"],
         "established": "1846-12-28",
         "summary": "Iowa's northern edge was a compromise. Iowa's voters rejected a smaller state twice, and Congress settled on 43°30′.",
         "points": [
-          "Iowa's first proposed constitution claimed a large state reaching north to the Minnesota River (the 'Lucas boundaries').",
+          "Iowa's first convention, in 1844, drew the state north to the St. Peter's (Minnesota) River, 'opposite the mouth of the Blue Earth', and down the St. Peter's to the Mississippi.",
+          "At that convention, a 45th-parallel line was rejected. One delegate, Mr. Chapman, said it 'would make the State too large'; another, Mr. Lucas, said it would take in 'comparatively valueless country' and that 'extending our boundary so far, would operate to our prejudice in Congress.'",
           "The act of March 3, 1845, which admitted Florida, also offered Iowa statehood with a smaller area, the 'Nicollet boundaries'. Its northern line ran through the mouth of the Mankato (Blue Earth) River, and its western line was 17°30′ west of Washington.",
-          "The House debated the size of states during the co-admission of Iowa and Florida.",
+          "The lines came from the report of 'the late Mr. Nicollett, United States Geologist,' as Iowa's delegate Augustus C. Dodge described him. Nicollet wrote that they would make Iowa 'an extended valley, with nearly all its streams flowing in one general direction, to contribute their share to the mighty Mississippi,' and that by 'not extending the boundary so as to estrange one portion of the people from the other, on account of a difference of origin or a different course of trade,' settlers would share 'a homogeneity of character and interest.'",
+          "In the House, Mr. Duncan said those lines 'were the boundaries of nature,' chosen 'so that other States could be formed.' Mr. A. V. Brown said they 'were taken precisely from Nicolet's map.' Mr. Vinton argued that the new western states had been given too much land for their votes in the Senate. Duncan's amendment passed, 91 to 40.",
+          "In the 1846 debate, Mr. Vinton defended the 1845 lines as 'the recommendations of M. Nicolet,' who 'had pointed out the boundary of the future States according to the natural features of the country.' Mr. Douglass replied: 'He never was there… He only went up one river and down the other.'",
           "The act needed Iowa's consent. Iowa's voters rejected it twice, in 1845.",
-          "The 1846 compromise set the northern line at 43°30′, with the Missouri and Big Sioux rivers on the west.",
+          "In 1846 the House Committee on Territories proposed 43°30′, and Iowa's second convention wrote those boundaries into its constitution of May 18, 1846. In the House, Mr. Douglass called them 'all natural boundaries,' with 'the dividing ridge between the valley of the Des Moines river and the St. Peter's' on the north. Congress copied the constitution's words into the act of August 4, 1846.",
+          "From the Missouri line (about 40°35′ N along most of its length) to 43°30′, Iowa is about 2.9 degrees tall (measured on our map).",
           "The land north of the line became part of Minnesota Territory in 1849."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg742.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg743.pdf", "https://archive.org/details/sim_united-states-congress-congressional-globe_1845-02-11_14_17", "https://archive.org/details/sim_united-states-congress-congressional-globe_1845-02-14_14_18", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf", "https://archive.org/details/sim_united-states-congress-congressional-globe_1846-06-10_15_59", "https://archive.org/details/cu31924030494235", "https://archive.org/details/federalstatecons02thor", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg403.pdf"],
         "tags": ["graticule", "state-size"],
-        "verify": "The 'Lucas' and 'Nicollet' boundaries, and that the votes were in 1845."
+        "verify": "The name 'Lucas boundaries' (no source found; a Mr. Lucas defended the committee's line at the 1844 convention). The exact date and count of the August 1845 vote."
       }
     ]
   },
@@ -482,31 +489,36 @@
         "segment_id": "IA-MO-sullivan-line",
         "anchor": [-93.5, 40.58],
         "physical": { "type": "survey_line", "name": "Sullivan line (1816)" },
-        "agreements": ["missouri-statehood-1821", "sullivan-survey-1816", "missouri-v-iowa-1849"],
+        "agreements": ["missouri-statehood-1821", "sullivan-survey-1816", "missouri-v-iowa-1849", "missouri-compromise-1820", "platte-purchase-1837", "iowa-boundary-act-1846", "iowa-missouri-survey-act-1838", "missouri-v-iowa-1851", "missouri-v-iowa-1896"],
         "established": "1849",
-        "summary": "Missouri's constitution set its northern line on the parallel through 'the rapids of the river Des Moines', but there were two possible rapids. The 1839 'Honey War' ended with the Supreme Court choosing an older survey line.",
+        "summary": "Congress's 1820 act and Missouri's constitution set the northern line on the parallel through 'the rapids of the river Des Moines', but nobody agreed where those rapids were. After the 1839 'Honey War', the Supreme Court in 1849 chose the line John C. Sullivan had surveyed in 1816 as an Indian boundary.",
         "points": [
-          "Missouri's 1820 constitution drew its northern line on the latitude of 'the rapids of the river Des Moines'.",
-          "Missouri said that meant rapids on the Des Moines River itself, farther north. Iowa said it meant the Des Moines Rapids on the Mississippi.",
+          "Congress's 1820 enabling act, repeated in Missouri's constitution, drew the northern line on the latitude of 'the rapids of the river Des Moines', 'making the said line to correspond with the Indian boundary line'.",
+          "Missouri said that meant rapids on the Des Moines River itself, farther north. In 1837 its commissioners had their surveyor, Joseph C. Brown, run a line due west from rapids they chose on that river. 'Brown's line' lies 'about ten miles north of the old Indian boundary,' and Missouri declared it its boundary in 1839.",
+          "Iowa said it meant the Des Moines Rapids on the Mississippi, which would have put the line south of Sullivan's.",
           "In 1839 Missouri tax collectors in the disputed strip were driven out, and someone cut down three honey bee trees, which gave the dispute its name, the 'Honey War'. Militias gathered but there was no battle.",
-          "In Missouri v. Iowa (1849), the Supreme Court chose the line John Sullivan had surveyed in 1816 for an Osage treaty.",
-          "The Sullivan line isn't on a true parallel."
+          "In Missouri v. Iowa (1849), the Supreme Court found no rapids on the Des Moines notable enough: 'There is none such in the Des Moines River.' It held that 'the United States were committed to this line when Iowa came into the Union,' so 'Iowa must abide by the condition of her predecessor.'",
+          "Sullivan's line 'was intended to be run due east, on a parallel of latitude,' but 'by mistake, varied about two and one-half degrees towards the north.' West of his northwest corner the border is a true parallel, on land Missouri gained in the Platte Purchase (1836–37).",
+          "Commissioners marked the line in 1850 and set an iron pillar at the northwest corner, at 40°34′40″ N. The Court confirmed their line in 1851, and had lost markers replaced in 1896–97."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg545.pdf", "https://www.law.cornell.edu/supremecourt/text/48/660", "https://www.law.cornell.edu/supremecourt/text/51/1", "https://www.law.cornell.edu/supremecourt/text/160/688", "https://www.law.cornell.edu/supremecourt/text/165/118", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg248.pdf"],
         "tags": ["survey-error", "boundary-dispute", "supreme-court", "surveying"],
-        "verify": "The wording of Missouri's 1820 constitution; the bee-tree details; that the Sullivan line dates from 1816."
+        "verify": "The Honey War details (bee trees, tax collectors, militias): not in the court documents. Missouri's constitution date (the 1846 act says June 12, 1820; the court reporter says July 1820); check Stein's Missouri chapter."
       },
       {
         "segment_id": "IA-MO-des-moines",
         "anchor": [-91.55, 40.48],
         "physical": { "type": "river", "name": "Des Moines River" },
-        "agreements": ["missouri-statehood-1821", "missouri-v-iowa-1849"],
+        "agreements": ["missouri-statehood-1821", "missouri-v-iowa-1849", "missouri-compromise-1820", "iowa-boundary-act-1846"],
         "established": "1821-08-10",
         "summary": "In the far southeast, the border follows the Des Moines River from the Sullivan line down to the Mississippi at Keokuk.",
         "points": [
-          "Missouri's constitution used the Des Moines River as its northeastern edge.",
+          "Congress's 1820 act, repeated in Missouri's constitution, used the Des Moines River as Missouri's northeastern edge, with a line 'due east' from its mouth to the Mississippi's main channel.",
           "That leaves a small corner of Iowa, around Keokuk, between the Des Moines and the Mississippi.",
-          "Keokuk sits at the Mississippi's old Des Moines Rapids, one of the two 'rapids' in the Honey War dispute."
+          "In an 1824 treaty the Sac and Fox ceded their claims in Missouri, 'reserving to the half-breeds of said tribes the small tract in the fork between the Mississippi and Des Moines Rivers.' That corner became known as the Half-Breed Tract.",
+          "Keokuk sits at the Mississippi's old Des Moines Rapids, one of the two 'rapids' in the Honey War dispute. The Supreme Court said this rapid 'begins about three miles above the mouth of the Des Moines River, and extends up the Mississippi about fourteen miles.'"
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg545.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf", "https://www.law.cornell.edu/supremecourt/text/48/660"],
         "tags": ["river"],
         "verify": ""
       }

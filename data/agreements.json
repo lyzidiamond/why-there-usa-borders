@@ -1397,7 +1397,9 @@
     "date": "1836-04-20",
     "type": "act",
     "summary": "Created Wisconsin Territory from the land west of Michigan. The territory reached across the Mississippi, and its line with Michigan ran along the Montreal and Menominee rivers.",
-    "sources": [],
+    "sources": [
+      "https://en.wikisource.org/wiki/Page:United_States_Statutes_at_Large_Volume_5.djvu/47"
+    ],
     "reviewed": null
   },
   {
@@ -1437,7 +1439,10 @@
     "date": "1821-08-10",
     "type": "act",
     "summary": "Under the Missouri Compromise, Missouri was admitted as a slave state. Its 1820 constitution described the state's boundaries, including the disputed northern line.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg545.pdf",
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg645.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1446,11 +1451,13 @@
     "date": "1845-03-03",
     "type": "act",
     "summary": "Admitted Florida, defined as the East and West Florida that Spain ceded in 1819. It also offered Iowa statehood with a northern line through the mouth of the Mankato (Blue Earth) River and a western line at 17°30′ west of Washington, if Iowa's voters or legislature agreed. The House debated the size of states during the co-admission.",
-    "verify": "The House debate on state size: the Hansens describe it; find it in the Congressional Globe (28th Congress, 2nd session) before giving any reasons for state sizes.",
+    "verify": "Partly answered: the House debate of February 1845 is in the Congressional Globe (issues of Feb. 11 and 14, 1845); see the IA-MN segment.",
     "sources": [
       "https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_5/28th_Congress/2nd_Session/Chapter_48",
       "5 Stat. 742 (March 3, 1845), sections 2, 4 and 5",
-      "Tegan and Jerry Hansen, State Boundaries of America, p. ix"
+      "Tegan and Jerry Hansen, State Boundaries of America, p. ix",
+      "https://archive.org/details/sim_united-states-congress-congressional-globe_1845-02-11_14_17",
+      "https://archive.org/details/sim_united-states-congress-congressional-globe_1845-02-14_14_18"
     ],
     "reviewed": null
   },
@@ -1459,8 +1466,10 @@
     "name": "Iowa statehood",
     "date": "1846-12-28",
     "type": "act",
-    "summary": "Admitted Iowa with the Mississippi and Missouri rivers as its eastern and western edges and 43°30′ on the north, after its voters had twice rejected a smaller state.",
-    "sources": [],
+    "summary": "Admitted Iowa under its constitution of May 18, 1846. The boundaries were set by the separate act of August 4, 1846.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg117.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1468,9 +1477,10 @@
     "name": "Iowa v. Illinois",
     "date": "1893-01-03",
     "type": "court_case",
-    "summary": "Held that the Iowa–Illinois boundary 'is the middle of the main navigable channel of the Mississippi river,' not the middle of the river between its banks, and appointed a commission to mark it at nine bridges.",
+    "summary": "Held that the Iowa–Illinois boundary 'is the middle of the main navigable channel of the Mississippi river,' not the middle of the river between its banks, and appointed a commission to mark it at nine bridges. The two states disagreed over the line 'for the purpose of taxation and other purposes of government.'",
     "sources": [
-      "https://www.law.cornell.edu/supremecourt/text/147/1"
+      "https://www.law.cornell.edu/supremecourt/text/147/1",
+      "https://www.law.cornell.edu/supremecourt/text/151/238"
     ],
     "reviewed": null
   },
@@ -1480,7 +1490,9 @@
     "date": "1838-06-12",
     "type": "act",
     "summary": "Split the part of Wisconsin Territory west of the Mississippi off as Iowa Territory, effective July 4, 1838.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg235.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1509,7 +1521,9 @@
     "date": "1849-03-03",
     "type": "act",
     "summary": "Organized the land between Wisconsin and the Missouri River, north of Iowa, as Minnesota Territory.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg403.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1517,9 +1531,10 @@
     "name": "Sullivan survey",
     "date": "1816",
     "type": "survey",
-    "summary": "John C. Sullivan surveyed the northern edge of the 1808 Osage cession. The Supreme Court adopted his line in 1849 as the Missouri–Iowa boundary.",
-    "verify": "The date and purpose.",
-    "sources": [],
+    "summary": "John C. Sullivan surveyed the boundary of the 1808 Osage cession north of the Missouri. His eastward line 'was intended to be run due east, on a parallel of latitude' but 'by mistake, varied about two and one-half degrees towards the north.' The Supreme Court adopted it in 1849 as the Missouri–Iowa boundary.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/48/660"
+    ],
     "reviewed": null
   },
   {
@@ -1527,9 +1542,10 @@
     "name": "Missouri v. Iowa",
     "date": "1849-02-13",
     "type": "court_case",
-    "summary": "Ended the 'Honey War' by adopting the Sullivan line as the Missouri–Iowa boundary.",
-    "verify": "The date.",
-    "sources": [],
+    "summary": "Ended the 'Honey War' by adopting Sullivan's 1816 Indian boundary as the Missouri–Iowa line, extended due west from his northwest corner to the Missouri River. The Court found no notable rapids in the Des Moines River, and held that Iowa was bound by the United States' long recognition of Sullivan's line.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/48/660"
+    ],
     "reviewed": null
   },
   {
@@ -1793,8 +1809,11 @@
     "date": "1837-03-28",
     "type": "act",
     "summary": "After treaties with the Ioway, Sac and Fox and others in 1836, Missouri's northwest corner was extended west to the Missouri River. A presidential proclamation completed the addition in 1837.",
-    "verify": "The dates of the treaties and the proclamation.",
-    "sources": [],
+    "verify": "The dates of the 1836 treaties (the 1849 opinion names one of September 17, 1836 with the Iowas, Sacs and Foxes).",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg34.pdf",
+      "https://www.law.cornell.edu/supremecourt/text/48/660"
+    ],
     "reviewed": null
   },
   {
@@ -1846,19 +1865,23 @@
     "name": "Nebraska v. Iowa",
     "date": "1892-02-29",
     "type": "court_case",
-    "summary": "Held that a boundary river's gradual shifts (accretion) move the line, but a sudden change of course (avulsion) doesn't. Carter Lake stayed in Iowa as a result.",
-    "verify": "The date.",
-    "sources": [],
+    "summary": "Held that a boundary river's gradual shifts (accretion) move the line, but a sudden change of course (avulsion) doesn't, so the boundary stayed in the old channel the river cut off above Omaha in 1877, at today's Carter Lake. A decree of May 16, 1892 marked the line.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/143/359",
+      "https://www.law.cornell.edu/supremecourt/text/145/519"
+    ],
     "reviewed": null
   },
   {
     "id": "iowa-nebraska-compact-1943",
     "name": "Iowa–Nebraska Boundary Compact",
-    "date": "1943",
+    "date": "1943-07-12",
     "type": "compact",
-    "summary": "Fixed the Iowa–Nebraska line along the Missouri River's channel as stabilized by the Corps of Engineers.",
-    "verify": "The year and terms.",
-    "sources": [],
+    "summary": "Congress's consent (July 12, 1943) to Iowa's act of April 15 and Nebraska's of May 7, 1943. The compact fixed the line on the center of the Corps of Engineers' planned stabilized Missouri River channel, kept the 1892 line at Carter Lake, and ceded land on each side to the other state.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg494.pdf",
+      "https://www.law.cornell.edu/supremecourt/text/406/117"
+    ],
     "reviewed": null
   },
   {
@@ -1867,7 +1890,9 @@
     "date": "1857-02-26",
     "type": "act",
     "summary": "Set Minnesota's western line along the Red River, the Bois de Sioux, Lake Traverse and Big Stone Lake, then a line due south to Iowa. Minnesota became a state on May 11, 1858.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-11/pdf/STATUTE-11-Pg166.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1887,7 +1912,9 @@
     "date": "1861-03-02",
     "type": "act",
     "summary": "Organized Dakota Territory from the remains of Minnesota and Nebraska territories, with 43° N and the Keya Paha and Niobrara rivers as its line with Nebraska.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg239.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -2598,9 +2625,11 @@
     "name": "Act defining Iowa's boundaries",
     "date": "1846-08-04",
     "type": "act",
-    "summary": "Replaced the boundaries in the 1845 admission act with the present ones, beginning 'in the middle of the main channel of the Mississippi River' and running along the Des Moines and Missouri rivers.",
+    "summary": "Set Iowa's present boundaries in place of the 1845 ones: the Mississippi, the Des Moines River up to Missouri's line, Missouri's northern line extended to the Missouri River, the Missouri and the Big Sioux 'according to Nicollet's map', and 43°30′ north. In the House, Mr. Bowlin's amendment to use 'the precise terms or language used in the constitution formed by the convention of Iowa' (May 18, 1846) was agreed to. Section 2 referred the Missouri–Iowa boundary dispute to the Supreme Court.",
     "sources": [
-      "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf"
+      "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf",
+      "https://archive.org/details/sim_united-states-congress-congressional-globe_1846-06-10_15_59",
+      "https://archive.org/details/federalstatecons02thor"
     ],
     "reviewed": null
   },
@@ -2668,6 +2697,73 @@
     "summary": "Congress consented to an agreement between Indiana and Kentucky fixing the disputed line between the ends of the 1896 Green River Island decree line and the low-water mark on the Ohio's north side.",
     "sources": [
       "https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg248.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "iowa-eastern-boundary-1839",
+    "name": "Act defining the eastern boundary of Iowa Territory",
+    "date": "1839-03-03",
+    "type": "act",
+    "summary": "Declared 'the middle or centre of the main channel of the river Mississippi' to be Iowa Territory's eastern boundary, with concurrent jurisdiction on the river.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg357.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "michigan-territory-extension-1834",
+    "name": "Act attaching the land west of the Mississippi to Michigan Territory",
+    "date": "1834-06-28",
+    "type": "act",
+    "summary": "Attached the land west of the Mississippi, north of Missouri and a line due west from its northwest corner to the Missouri River, and east of the Missouri and White Earth rivers, to Michigan Territory 'for the purpose of temporary government'.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-4/pdf/STATUTE-4-Pg701.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "iowa-missouri-survey-act-1838",
+    "name": "Act to mark the southern boundary of Iowa Territory",
+    "date": "1838-06-18",
+    "type": "survey",
+    "summary": "Authorized the President to have the line between Iowa Territory and Missouri surveyed and marked, by a federal commissioner working with commissioners from Missouri and Iowa. The line wasn't final until Congress approved it.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg248.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "missouri-v-iowa-1851",
+    "name": "Missouri v. Iowa (decree on the commissioners' line)",
+    "date": "1851-01-03",
+    "type": "court_case",
+    "summary": "Confirmed the line that commissioners Hendershott and Minor ran and marked in 1850 under the 1849 decree. They placed Sullivan's northwest corner at 40°34′40″ N, set a cast-iron pillar there, and ran a parallel due west to the Missouri River.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/51/1"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "missouri-v-iowa-1896",
+    "name": "Missouri v. Iowa (re-marking the line)",
+    "date": "1896-02-03",
+    "type": "court_case",
+    "summary": "Declared the Missouri–Iowa boundary to be the Hendershott and Minor line of 1850, and appointed commissioners to re-mark parts that had become obliterated. Their report was confirmed on January 18, 1897.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/160/688",
+      "https://www.law.cornell.edu/supremecourt/text/165/118"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "nebraska-v-iowa-1972",
+    "name": "Nebraska v. Iowa (1972)",
+    "date": "1972-04-24",
+    "type": "court_case",
+    "summary": "Interpreted the 1943 compact: the line keeps the 1892 decree at Carter Lake and elsewhere follows the 'center line of the proposed stabilized channel of the Missouri river as established by the United States engineers' office, Omaha'.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/406/117"
     ],
     "reviewed": null
   }

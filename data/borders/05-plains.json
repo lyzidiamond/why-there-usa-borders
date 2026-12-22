@@ -132,18 +132,19 @@
         "segment_id": "IA-NE",
         "anchor": [-95.9, 41.3],
         "physical": { "type": "river", "name": "Missouri River" },
-        "agreements": ["iowa-statehood-1846", "nebraska-v-iowa-1892", "iowa-nebraska-compact-1943"],
+        "agreements": ["iowa-statehood-1846", "nebraska-v-iowa-1892", "iowa-nebraska-compact-1943", "iowa-boundary-act-1846", "kansas-nebraska-act-1854", "nebraska-statehood-1867", "nebraska-v-iowa-1972"],
         "established": "1846-12-28",
-        "summary": "The Missouri River separates Iowa from Nebraska. When the river jumped its banks in 1877, it left the town of Carter Lake, Iowa on the Nebraska side.",
+        "summary": "The Missouri River separates Iowa from Nebraska. When the river suddenly cut through an ox-bow above Omaha in 1877, it left a piece of Iowa, today's Carter Lake, on the Nebraska side.",
         "points": [
           "Iowa's 1846 boundaries used the Missouri River on the west.",
           "Lewis and Clark held their first council with Native leaders near here in 1804, at a place they called Council Bluff.",
-          "An 1877 flood cut off a loop of the river. In Nebraska v. Iowa (1892), the Supreme Court held that a sudden channel change (avulsion) doesn't move the boundary.",
+          "In 1877 the river 'suddenly cut through the neck of the bow and made for itself a new channel.' In Nebraska v. Iowa (1892), the Supreme Court held that gradual shifts (accretion) move the boundary, but a sudden change of channel (avulsion) doesn't.",
           "Carter Lake, Iowa is still surrounded by Nebraska on three sides, right next to Omaha's airport.",
-          "A 1943 compact between the states fixed the line along the river."
+          "A 1943 compact, approved by Congress on July 12, 1943, fixed the line on the center of the Corps of Engineers' planned stabilized channel, but kept the 1892 line at Carter Lake. By then, the Court later said, the river's shifts had made it 'practically impossible to locate the original boundary line.'"
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf", "https://www.law.cornell.edu/supremecourt/text/143/359", "https://www.law.cornell.edu/supremecourt/text/145/519", "https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg494.pdf", "https://www.law.cornell.edu/supremecourt/text/406/117"],
         "tags": ["river", "supreme-court", "boundary-dispute"],
-        "verify": "The year of the Carter Lake flood (1877); the 1943 compact."
+        "verify": "Council Bluff and Carter Lake's present-day geography (from memory). The court doesn't call the 1877 change a flood."
       }
     ]
   },
@@ -155,14 +156,18 @@
         "segment_id": "IA-SD",
         "anchor": [-96.55, 43.0],
         "physical": { "type": "river", "name": "Big Sioux River" },
-        "agreements": ["iowa-statehood-1846"],
+        "agreements": ["iowa-statehood-1846", "iowa-boundary-act-1846", "minnesota-territory-1849", "dakota-territory-1861"],
         "established": "1846-12-28",
         "summary": "Iowa's 1846 compromise boundaries used the Big Sioux River in the northwest, from 43°30′ down to the Missouri at Sioux City.",
         "points": [
-          "After Iowa's voters rejected smaller boundaries, Congress used the Big Sioux and the Missouri on the west.",
-          "The land west of the river became part of Dakota Territory in 1861.",
+          "The Big Sioux was in Iowa's own plan from the start. The boundary committee at the 1844 convention ran the line from the Missouri 'to the Big Sioux or Calumet river, up the same.' Congress's 1845 act replaced it with a meridian 17°30′ west of Washington.",
+          "After Iowa's voters rejected smaller boundaries, the 1846 act used the Missouri and, above Sioux City, the Big Sioux 'according to Nicollet's map'.",
+          "In the House, Mr. Dodge said Iowans 'had always been in the habit of connecting those rivers with the notion of their State boundary,' and that the 1845 act had given them 'mere arbitrary and artificial lines.'",
+          "The land west of the river was part of Minnesota Territory from 1849, and became part of Dakota Territory in 1861.",
+          "Above Sioux City the Missouri bends northwest. By 43° N, where it becomes the Nebraska–South Dakota line, it is about 100 miles west of the Big Sioux (measured on our map).",
           "Sioux City grew where the Big Sioux meets the Missouri."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf", "https://archive.org/details/sim_united-states-congress-congressional-globe_1846-06-10_15_59", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg403.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg239.pdf", "https://archive.org/details/cu31924030494235"],
         "tags": ["river", "congressional-equality"],
         "verify": ""
       }
