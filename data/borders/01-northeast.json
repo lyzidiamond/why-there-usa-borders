@@ -706,7 +706,8 @@
         },
         "agreements": [
           "nj-ny-compact-1834",
-          "new-jersey-v-new-york-1998"
+          "new-jersey-v-new-york-1998",
+          "berkeley-carteret-grant-1664"
         ],
         "established": "1834",
         "summary": "The 1834 compact put the boundary in the middle of the Hudson and the harbor, but gave New York the water and its islands. Ellis Island was later split.",
@@ -726,10 +727,7 @@
           "industry"
         ],
         "verify": "",
-        "sources": [
-          "https://en.wikipedia.org/wiki/New_Jersey_v._New_York",
-          "https://www.law.cornell.edu/supremecourt/text/523/767"
-        ]
+        "sources": ["https://en.wikipedia.org/wiki/New_Jersey_v._New_York", "https://www.law.cornell.edu/supremecourt/text/523/767", "https://avalon.law.yale.edu/17th_century/nj01.asp"]
       },
       {
         "segment_id": "NJ-NY-land-line",
@@ -742,7 +740,8 @@
           "name": "Straight line from the Hudson at 41° N to the Delaware at Tri-States Rock (1774)"
         },
         "agreements": [
-          "nj-ny-boundary-commission-1769"
+          "nj-ny-boundary-commission-1769",
+          "berkeley-carteret-grant-1664"
         ],
         "established": "1774",
         "summary": "A 1769 royal commission ended a long 'border war' with a straight diagonal line from the Hudson at 41° N to the Delaware at about 41°21′ N.",
@@ -760,11 +759,8 @@
           "boundary-dispute",
           "surveying"
         ],
-        "verify": "Unconfirmed: New Jersey's 41°40′ claim.",
-        "sources": [
-          "https://en.wikipedia.org/wiki/New_York-New_Jersey_Line_War",
-          "https://jerseyhistory.org/mg0237"
-        ]
+        "verify": "",
+        "sources": ["https://en.wikipedia.org/wiki/New_York-New_Jersey_Line_War", "https://jerseyhistory.org/mg0237", "https://avalon.law.yale.edu/17th_century/nj01.asp"]
       }
     ]
   },
@@ -905,7 +901,8 @@
         },
         "agreements": [
           "pennsylvania-charter-1681",
-          "nj-pa-compact-1783"
+          "nj-pa-compact-1783",
+          "berkeley-carteret-grant-1664"
         ],
         "established": "1783",
         "summary": "The Delaware River has divided New Jersey from Pennsylvania since the 1664 and 1681 grants. A 1783 compact settled who controlled the river and its islands.",
@@ -923,7 +920,7 @@
           "water-access"
         ],
         "verify": "Unconfirmed: the terms of the 1783 compact; Penn's role in West Jersey.",
-        "sources": []
+        "sources": ["https://avalon.law.yale.edu/17th_century/nj01.asp"]
       }
     ]
   },

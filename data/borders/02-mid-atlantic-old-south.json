@@ -8,49 +8,55 @@
         "segment_id": "DE-MD-north-line",
         "anchor": [-75.7886, 39.69],
         "physical": { "type": "meridian", "name": "Line due north from the tangent point to the Mason–Dixon line" },
-        "agreements": ["penn-v-baltimore-1750", "mason-dixon-1767"],
+        "agreements": ["penn-v-baltimore-1750", "mason-dixon-1767", "maryland-charter-1632", "duke-of-york-deeds-1682", "order-in-council-1685", "de-pa-boundary-1921", "penn-baltimore-agreement-1732", "penn-baltimore-agreement-1760"],
         "established": "1765",
         "summary": "A short line due north from where the Tangent Line touches the Twelve-Mile Circle, up to the Mason–Dixon line. It's the last piece of the Penn–Calvert compromise.",
         "points": [
           "The 1750 Chancery decree said that from the tangent point the line would run due north to the latitude 15 miles south of Philadelphia.",
+          "The 1760 agreement said that wherever this line cut into the circle, the part of the circle west of it would belong to Delaware. That's why the border follows a short piece of the arc between the Tangent Line and this line.",
           "Mason and Dixon surveyed it in the mid-1760s, after finishing the Tangent Line.",
           "Where this line, the circle and the Mason–Dixon line meet, they left a small sliver of land, 'the Wedge', that Delaware and Pennsylvania both claimed until 1921."
         ],
+        "sources": ["https://archive.org/details/reportonsurveyso00mead", "https://archive.org/details/delawarecurvesto00haye"],
         "tags": ["original-colony", "royal-charter", "surveying", "boundary-dispute"],
-        "verify": "The year Mason and Dixon ran the north line (1765?); that the Wedge was settled in 1921."
+        "verify": "The exact year Mason and Dixon ran this line (1764 or 1765)."
       },
       {
         "segment_id": "DE-MD-tangent-line",
         "anchor": [-75.74, 39.05],
         "physical": { "type": "survey_line", "name": "Tangent Line (Middle Point to the Twelve-Mile Circle)" },
-        "agreements": ["penn-v-baltimore-1750", "mason-dixon-1767"],
+        "agreements": ["penn-v-baltimore-1750", "mason-dixon-1767", "maryland-charter-1632", "duke-of-york-deeds-1682", "order-in-council-1685", "penn-baltimore-agreement-1732", "penn-baltimore-agreement-1760"],
         "established": "1764",
         "summary": "About 82 miles from the middle of the Delmarva Peninsula north to a point where it just touches the Twelve-Mile Circle around New Castle. Running it accurately was Mason and Dixon's first job.",
         "points": [
+          "Maryland's 1632 charter covered all of what is now Delaware. In 1685 the king's council ruled that it didn't count where Europeans had already settled, and split the peninsula in half.",
           "The 1732 agreement and the 1750 decree defined Delaware's western edge as a line from the midpoint of the Transpeninsular Line, drawn so it just touches the circle around New Castle.",
+          "In 1761, colonial surveyors found that a line run north from the middle of the peninsula passed only about 7.5 miles from New Castle, well inside the 12-mile circle.",
           "Colonial surveyors couldn't get the line to meet the circle accurately, which is why the Penns and Calverts hired Mason and Dixon.",
-          "Mason and Dixon re-ran the Tangent Line in 1763–64, before they started on the more famous east–west line.",
+          "Mason and Dixon re-ran the Tangent Line in 1764, before they started on the more famous east–west line.",
           "The Middle Point marker, where it begins, still stands near Delmar."
         ],
+        "sources": ["https://archive.org/details/reportonresurvey00maso", "https://avalon.law.yale.edu/17th_century/ma01.asp", "https://archive.org/details/addressonhistory00hous", "https://archive.org/details/reportonsurveyso00mead"],
         "tags": ["original-colony", "surveying", "boundary-dispute"],
-        "verify": "The 1763–64 dates; that the Middle Point marker survives and where it is. (Measured length on the map is about 82 mi / 133 km.)"
+        "verify": "Where the Middle Point marker is."
       },
       {
         "segment_id": "DE-MD-transpeninsular",
         "anchor": [-75.4, 38.452],
         "physical": { "type": "survey_line", "name": "Transpeninsular Line (from Fenwick Island west to the Middle Point)" },
-        "agreements": ["penn-v-baltimore-1750"],
+        "agreements": ["penn-v-baltimore-1750", "maryland-charter-1632", "duke-of-york-deeds-1682", "order-in-council-1685", "penn-baltimore-agreement-1732", "penn-baltimore-agreement-1760"],
         "established": "1751",
-        "summary": "An east–west line across the Delmarva Peninsula, surveyed in 1750–51. It begins at Fenwick Island because the map used in the 1732 agreement put 'Cape Henlopen' about 20 miles south of the real cape.",
+        "summary": "An east–west line across the Delmarva Peninsula, surveyed in 1750–51. It begins at Fenwick Island because the map attached to the 1732 agreement put 'Cape Henlopen' there, about 24 miles south of the cape that has the name today.",
         "points": [
           "The 1732 Penn–Calvert agreement started Delaware's southern line at 'Cape Henlopen'.",
-          "The map attached to it put the name on a point at what is now Fenwick Island, well south of the real Cape Henlopen, and that gave Delaware extra land.",
-          "Lord Baltimore later said he had been tricked, but the 1750 Chancery decree upheld the map.",
+          "The map attached to it put the name on a point at what is now Fenwick Island. Lord Baltimore later argued that the cape was the one his side called Cape Cornelius, which is today's Cape Henlopen. That would have given Maryland the land in between.",
+          "The 1750 Chancery decree found that 'the true situation of Cape Henlopen is as it is marked in the plan annexed to the articles of agreement, and not where Cape Cornelius is'.",
           "Surveyors from both colonies ran the line from Fenwick Island west to the Chesapeake in 1750–51. Its midpoint became the start of the Tangent Line.",
           "The Fenwick Island stone (1751) is one of the oldest boundary markers in the country."
         ],
-        "tags": ["original-colony", "royal-charter", "survey-error", "surveying", "boundary-dispute"],
-        "verify": "The size of the Cape Henlopen map error (about 20 mi); the survey dates (1750–51); that the Fenwick Island marker survives."
+        "sources": ["https://archive.org/details/addressonhistory00hous", "https://archive.org/details/reportonsurveyso00mead"],
+        "tags": ["original-colony", "royal-charter", "surveying", "boundary-dispute"],
+        "verify": "That the Fenwick Island marker survives. (The distance between the two capes measures about 24 miles on our map; a federal report says about 15.)"
       }
     ]
   },
@@ -62,17 +68,19 @@
         "segment_id": "DE-PA",
         "anchor": [-75.6, 39.83],
         "physical": { "type": "arc", "name": "Twelve-Mile Circle centered on New Castle" },
-        "agreements": ["duke-of-york-deeds-1682", "penn-v-baltimore-1750"],
+        "agreements": ["duke-of-york-deeds-1682", "penn-v-baltimore-1750", "pennsylvania-charter-1681", "de-pa-boundary-1921"],
         "established": "1701",
         "summary": "Delaware's rounded top is an arc of a circle with a 12-mile radius, centered on the town of New Castle. It's the only true arc among the borders between states.",
         "points": [
+          "Pennsylvania's 1681 charter used the circle first. It set the colony's southern edge 'at twelve miles distance from New Castle'.",
           "The Duke of York gave Penn the 'Three Lower Counties' (Delaware), including the land within 12 miles of New Castle, in 1682.",
-          "Surveyors marked the arc around 1701, measuring from New Castle's courthouse.",
+          "Isaac Taylor and Thomas Pierson surveyed the arc in 1701 and marked it with notches on trees. It wasn't marked permanently until 1892, and Congress approved it in 1921.",
           "Delaware stayed a separate colony under Penn, and it became its own state in 1776.",
           "Where the arc, Maryland's north line and the Mason–Dixon line meet, a small sliver, 'the Wedge', was disputed until 1921, when it went to Delaware."
         ],
+        "sources": ["https://avalon.law.yale.edu/17th_century/pa01.asp", "https://archive.org/details/delawarecurvesto00haye", "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/42/STATUTE-42-Pg104.pdf"],
         "tags": ["original-colony", "royal-charter", "surveying", "boundary-dispute"],
-        "verify": "The survey date of the arc (1701; Isaac Taylor and Thomas Pierson?); the center (the courthouse cupola?); the 1921 Wedge settlement."
+        "verify": ""
       }
     ]
   },
@@ -84,17 +92,19 @@
         "segment_id": "DE-NJ",
         "anchor": [-75.5, 39.7],
         "physical": { "type": "river", "name": "Delaware River (New Jersey's low-water mark within the Twelve-Mile Circle)" },
-        "agreements": ["duke-of-york-deeds-1682", "new-jersey-v-delaware-1934", "new-jersey-v-delaware-2008"],
+        "agreements": ["duke-of-york-deeds-1682", "new-jersey-v-delaware-1934", "new-jersey-v-delaware-2008", "berkeley-carteret-grant-1664"],
         "established": "1934",
         "summary": "Within the Twelve-Mile Circle, Delaware owns the river all the way to the New Jersey shore. That has led to two Supreme Court cases.",
         "points": [
+          "New Jersey's 1664 grant set its western edge at 'Delaware bay or river'.",
           "Because the 1682 grant included everything within 12 miles of New Castle, Delaware claimed the river up to the low-water mark on the New Jersey side.",
           "In New Jersey v. Delaware (1934), the Supreme Court agreed. Below the circle, the line runs down the middle of the channel.",
-          "The same rule left a few small pieces of New Jersey, such as Finns Point and Killcohook, on Delaware's side of the line, made from dredged fill and old channel changes.",
+          "Because Delaware's line runs to the New Jersey shore, a few small pieces of land on that shore, such as part of Finns Point, are in Delaware.",
           "In 2008 the Court ruled that Delaware could block a natural gas terminal pier that New Jersey had approved, because the pier would reach into Delaware's water."
         ],
+        "sources": ["https://www.law.cornell.edu/supremecourt/text/291/361", "https://avalon.law.yale.edu/17th_century/nj01.asp"],
         "tags": ["original-colony", "river", "supreme-court", "industry"],
-        "verify": "The 1934 holding; that Finns Point/Killcohook are NJ land on the DE side of the line; the 2008 BP Crown Landing case."
+        "verify": "Which pieces of land on the New Jersey shore are in Delaware, and how they formed (dredged fill or channel changes); the date and holding of the 2008 case."
       }
     ]
   },

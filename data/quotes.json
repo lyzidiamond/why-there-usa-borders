@@ -516,5 +516,68 @@
     "agreements": [
       "rhode-island-charter-1663"
     ]
+  },
+  {
+    "id": "stein-de-intro-dutch-claim",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "53",
+    "text": "Holland laid claim to the entire region between the Delaware River and Bay on the west and the Connecticut River on the east. England, on the other hand, laid claim to all of North America, which led to conflicts that, in 1674, were resolved when England ousted the Dutch from the last of their North American land.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-de-intro-maryland-claim",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "53",
+    "text": "… since Maryland's royal charter defined its boundaries as including all the land on the Atlantic coast from a point due east of Watkins Point up to the 40th parallel.",
+    "segments": [
+      "DE-MD-tangent-line",
+      "DE-MD-transpeninsular"
+    ],
+    "agreements": [
+      "maryland-charter-1632"
+    ]
+  },
+  {
+    "id": "stein-de-north-1682-deed",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "54",
+    "text": "England stipulated the borders of Delaware in the 1682 deed from King Charles II to his brother, the future King James II. Charles defined Delaware's northern border as a 12-mile radius surrounding the Dutch settlement at New Castle. The rest of Delaware, he stated, comprised the land south of that circle as far as Cape Henlopen.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-de-1685-order",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "55",
+    "text": "… for avoiding further differences, the tract of land lying between the River and Bay of Delaware and the Eastern Sea on the one side and Chesapeake Bay on the other, be divided into two equal parts by a line from the latitude of Cape Henlopen to the 40th degree of northern latitude.",
+    "segments": [
+      "DE-MD-tangent-line",
+      "DE-MD-transpeninsular"
+    ],
+    "agreements": [
+      "order-in-council-1685"
+    ]
+  },
+  {
+    "id": "stein-de-1685-contradiction",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "55–56",
+    "text": "As those involved were soon to discover, the point where the Delaware River crosses 40 degrees north latitude is the Philadelphia docks. They would also discover that a line bisecting the land between the east coast and the Chesapeake from the latitude of Cape Henlopen to the 40th parallel slices through the 12-mile radius around New Castle.",
+    "segments": [
+      "DE-MD-tangent-line",
+      "DE-MD-north-line"
+    ],
+    "agreements": [
+      "order-in-council-1685"
+    ]
+  },
+  {
+    "id": "stein-de-1750-center",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "56",
+    "text": "To eliminate this problem, the center point of the arc was relocated in 1750 from the steeple of the old Dutch church to the courthouse and the smaller \"wedge\" that resulted was given to Delaware.",
+    "segments": [],
+    "agreements": []
   }
 ]

@@ -172,7 +172,7 @@
         "segment_id": "NJ-coast",
         "anchor": [-74.1, 39.7],
         "physical": { "type": "coast", "name": "Atlantic Ocean (the Jersey Shore) and Delaware Bay" },
-        "agreements": ["new-jersey-v-delaware-1934", "new-jersey-v-delaware-2008", "submerged-lands-act-1953"],
+        "agreements": ["new-jersey-v-delaware-1934", "new-jersey-v-delaware-2008", "submerged-lands-act-1953", "berkeley-carteret-grant-1664"],
         "established": "1934-02-05",
         "summary": "The Jersey Shore faces the Atlantic, and the Delaware Bay shore faces Delaware. Up the river, inside the Twelve-Mile Circle, Delaware owns the water right up to New Jersey's shore.",
         "points": [
@@ -181,6 +181,7 @@
           "In 2008 Delaware used that ownership to block a gas terminal pier from New Jersey's shore, and the Court agreed.",
           "On the ocean side, state waters end 3 nautical miles out."
         ],
+        "sources": ["https://avalon.law.yale.edu/17th_century/nj01.asp"],
         "tags": ["supreme-court", "boundary-dispute", "seaward-boundary", "industry"],
         "verify": "The 1934 rule for the bay (thalweg?)."
       }
@@ -194,7 +195,7 @@
         "segment_id": "DE-coast",
         "anchor": [-75.2, 38.8],
         "physical": { "type": "coast", "name": "Delaware Bay and the Atlantic Ocean" },
-        "agreements": ["duke-of-york-deeds-1682", "new-jersey-v-delaware-1934", "submerged-lands-act-1953"],
+        "agreements": ["duke-of-york-deeds-1682", "new-jersey-v-delaware-1934", "submerged-lands-act-1953", "treaty-of-westminster-1674"],
         "established": "1682-08-24",
         "summary": "Delaware sits on the west shore of Delaware Bay and turns the corner at Cape Henlopen onto a short Atlantic coast.",
         "points": [
@@ -203,6 +204,7 @@
           "Below the circle, the 1934 ruling split the bay with New Jersey.",
           "The Delaware Breakwater at Cape Henlopen (begun in 1828) was one of the first such harbors in the Western Hemisphere."
         ],
+        "sources": ["https://www.law.cornell.edu/supremecourt/text/291/361"],
         "tags": ["original-colony", "supreme-court", "seaward-boundary", "boundary-dispute"],
         "verify": "The Delaware Breakwater's date and its 'first' claim."
       }
