@@ -635,17 +635,20 @@
         "segment_id": "HI-coast",
         "anchor": [-157.8, 21.3],
         "physical": { "type": "coast", "name": "Pacific Ocean (the Hawaiian Islands)" },
-        "agreements": ["newlands-resolution-1898", "hawaii-admission-act-1959", "submerged-lands-act-1953"],
+        "agreements": ["guano-islands-act-1856", "newlands-resolution-1898", "hawaii-organic-act-1900", "hawaii-admission-act-1959", "submerged-lands-act-1953"],
         "established": "1959-08-21",
-        "summary": "Hawaii is the only state made up entirely of islands, and its only borders are its coastlines. The Admission Act defined the state as the islands of the former Territory, minus a few remote ones.",
+        "summary": "Hawaii is the only state made up entirely of islands, and its only borders are its coastlines. The Admission Act defined the state as the islands of the Territory, minus a few remote ones.",
         "points": [
-          "American businessmen overthrew the Kingdom of Hawaii in 1893, and the United States annexed the islands by joint resolution in 1898.",
-          "The 1959 Admission Act left Midway, Palmyra and Johnston Atoll out of the state.",
+          "On January 17, 1893, a Committee of Safety representing 'American and European sugar planters, descendents of missionaries, and financiers' deposed the Hawaiian monarchy, with US naval forces landed nearby. Congress formally apologized for the overthrow in 1993.",
+          "The United States annexed the islands by joint resolution in 1898, and named them the Territory of Hawaii in 1900.",
+          "The Guano Islands Act of 1856 let US citizens claim unclaimed islands with guano deposits for the United States. Some of the small islands near Hawaii were claimed that way.",
+          "The 1959 Admission Act left Palmyra out of the state, and said the state doesn't include Midway, Johnston Island, Sand Island or Kingman Reef.",
           "Each island has its own 3-mile limit. The deep channels between the islands are not state water.",
           "The Northwestern Hawaiian Islands are protected as Papahānaumokuākea, one of the largest marine protected areas in the world."
         ],
+        "sources": ["https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/30/STATUTE-30-Pg750.pdf", "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/31/STATUTE-31-Pg141.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-73/pdf/STATUTE-73-Pg4.pdf", "https://www.presidency.ucsb.edu/documents/proclamation-3309-admission-the-state-hawaii-into-the-union", "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-67/pdf/STATUTE-67-Pg29.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-11/pdf/STATUTE-11-Pg119.pdf"],
         "tags": ["seaward-boundary", "geography", "boundary-dispute"],
-        "verify": "Which islands were excluded in 1959; whether the inter-island channels are federal (archipelagic waters)."
+        "verify": "Whether the channels between the islands are state or federal water; which small islands were claimed under the Guano Islands Act."
       }
     ]
   },

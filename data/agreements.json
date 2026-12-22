@@ -2060,9 +2060,10 @@
     "name": "Submerged Lands Act",
     "date": "1953-05-22",
     "type": "act",
-    "summary": "Gave coastal states the seabed out to 3 geographical (nautical) miles from the coast, or up to 3 marine leagues in the Gulf where a state's boundary already reached that far when it joined the Union. Great Lakes states got the lake bed out to the international boundary. It reversed the 1947 tidelands ruling.",
-    "verify": "The Great Lakes provision, and the standard for the 3-league claims.",
-    "sources": [],
+    "summary": "Gave states the seabed out to their boundaries as they stood when they joined the Union or as Congress had approved, but no more than 3 geographical miles into the Atlantic or Pacific or 3 marine leagues into the Gulf of Mexico. It confirmed the original coastal states' boundaries at 3 miles, or at the international boundary in the Great Lakes, and let later states extend theirs the same way. It reversed the 1947 tidelands ruling.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-67/pdf/STATUTE-67-Pg29.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -2281,12 +2282,39 @@
     "reviewed": null
   },
   {
+    "id": "guano-islands-act-1856",
+    "name": "Guano Islands Act",
+    "date": "1856-08-18",
+    "type": "act",
+    "summary": "Let the President treat an island, rock or key with guano deposits as 'appertaining to the United States' if a US citizen found it, took 'peaceable possession' and notified the State Department, and no other government held it.",
+    "verify": "Which of the islands left out of Hawaii in 1959 were claimed under this act (Johnston, from memory).",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-11/pdf/STATUTE-11-Pg119.pdf"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "newlands-resolution-1898",
     "name": "Newlands Resolution",
     "date": "1898-07-07",
     "type": "act",
-    "summary": "Annexed the Republic of Hawaii to the United States by joint resolution of Congress, five years after the overthrow of the Hawaiian Kingdom.",
-    "sources": [],
+    "summary": "Annexed 'the Hawaiian Islands and their dependencies' by joint resolution of Congress, after the government of the Republic of Hawaii agreed to cede them. The Kingdom of Hawaii had been overthrown five years earlier.",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/30/STATUTE-30-Pg750.pdf",
+      "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "hawaii-organic-act-1900",
+    "name": "Hawaiian Organic Act",
+    "date": "1900-04-30",
+    "type": "act",
+    "summary": "Named the islands annexed in 1898 'the Territory of Hawaii' and set up its government, with the capital at Honolulu.",
+    "verify": "The date (April 30, 1900, from memory).",
+    "sources": [
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/31/STATUTE-31-Pg141.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -2294,9 +2322,12 @@
     "name": "Hawaii Admission Act",
     "date": "1959-03-18",
     "type": "act",
-    "summary": "Admitted Hawaii as a state (August 21, 1959), made up of the islands of the territory except Midway, Palmyra and Johnston Atoll.",
-    "verify": "The list of excluded islands.",
-    "sources": [],
+    "summary": "Made the State of Hawaii out of all the islands of the Territory, with their reefs and territorial waters, except Palmyra. It also said the state doesn't include Midway, Johnston Island, Sand Island or Kingman Reef. The Submerged Lands Act applies to Hawaii as to other states. Eisenhower proclaimed statehood on August 21, 1959.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-73/pdf/STATUTE-73-Pg4.pdf",
+      "https://en.wikisource.org/wiki/Hawaii_Admission_Act",
+      "https://www.presidency.ucsb.edu/documents/proclamation-3309-admission-the-state-hawaii-into-the-union"
+    ],
     "reviewed": null
   },
   {
