@@ -4,3 +4,6 @@ data/raw/
 dist/
 web/public/data/
 SUMMARY-*.md
+
+# Pre-chapter check reports (backup copies, not published)
+prechecks/

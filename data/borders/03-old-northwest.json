@@ -32,20 +32,23 @@
         "segment_id": "IN-KY",
         "anchor": [-86.5, 37.95],
         "physical": { "type": "river", "name": "Ohio River (1792 low-water mark on the north shore)" },
-        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "kentucky-statehood-1792", "indiana-v-kentucky-1890"],
+        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "kentucky-statehood-1792", "indiana-v-kentucky-1890", "indiana-enabling-act-1816", "handlys-lessee-v-anthony-1820", "indiana-v-kentucky-1896", "indiana-kentucky-compact-1943"],
         "established": "1792-06-01",
         "summary": "The same Ohio River line, with a quirk: land that was Kentucky's in 1792 is still Kentucky's even where the river has moved.",
         "points": [
           "At the end of the French and Indian War (1763), France gave Britain its land east of the Mississippi. The treaty's line was the Mississippi, not the Ohio. The Ohio became a boundary when Virginia ceded its lands 'northwest of the river Ohio' in 1784, and Congress organized the 'Territory of the United States northwest of the River Ohio' in 1787.",
-          "Kentucky's line is the Ohio's north bank as it was when Kentucky became a state.",
+          "Indiana's 1816 enabling act bounded it 'on the South, by the river Ohio, from the mouth of the Great Miami river, to the mouth of the river Wabash.'",
+          "In Handly's Lessee v. Anthony (1820), the Supreme Court held that Kentucky reaches only to the low-water mark on the river's northwest side: 'it is not the bank of the river, but the river itself, at which the cession of Virginia commences.' The Court added that 'this is a natural boundary, and in establishing it, Virginia must have had in view the convenience of the future population of the country.'",
+          "Kentucky's line is the low-water mark on the Ohio's north side, as the river ran when Kentucky became a state in 1792.",
           "Green River Island, near Evansville, was an island in Kentucky's part of the river. The channel north of it later filled in, joining it to the Indiana shore.",
-          "In Indiana v. Kentucky (1890), the Supreme Court ruled that the land is still Kentucky's.",
+          "In Indiana v. Kentucky (1890), the Supreme Court ruled that the land is still Kentucky's. It found that the river ran north of the island in 1792, and pointed to Indiana's 'long acquiescence' in Kentucky's rule there. Commissioners marked the line with cedar posts, and the Court confirmed it in 1896.",
+          "Neither end of the 1896 line reached the low-water mark, and a dispute arose over how to connect them. The two states settled it by a compact that Congress approved in 1943.",
           "The Ellis Park racetrack sits there today, a piece of Kentucky on the Indiana side of the river."
         ],
         "commentary": "",
-        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.law.cornell.edu/supremecourt/text/500/380"],
+        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.law.cornell.edu/supremecourt/text/500/380", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg289.pdf", "https://www.law.cornell.edu/supremecourt/text/18/374", "https://www.law.cornell.edu/supremecourt/text/136/479", "https://www.law.cornell.edu/supremecourt/text/163/520", "https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg248.pdf"],
         "tags": ["river", "supreme-court", "slavery"],
-        "verify": "The 1890 decision and the Green River Island / Ellis Park details."
+        "verify": "Ellis Park (not in the court documents)."
       }
     ]
   },
@@ -82,15 +85,18 @@
         "segment_id": "IN-OH",
         "anchor": [-84.81, 40.3],
         "physical": { "type": "meridian", "name": "Line due north from the mouth of the Great Miami River" },
-        "agreements": ["northwest-ordinance-1787", "ohio-enabling-act-1802"],
+        "agreements": ["northwest-ordinance-1787", "ohio-enabling-act-1802", "indiana-territory-1800", "indiana-enabling-act-1816", "toledo-war-1836"],
         "established": "1802-04-30",
         "summary": "Ohio's western edge is a line drawn due north from the mouth of the Great Miami River, as the Northwest Ordinance's plan for dividing the territory called for.",
         "points": [
-          "The 1787 Ordinance called for three to five states north of the Ohio, divided by north–south lines.",
-          "The Ohio Enabling Act (1802) put Ohio's western line due north from the mouth of the Great Miami River.",
+          "The 1787 Ordinance laid out three states north of the Ohio, divided by two lines run due north, one of them 'drawn due north from the mouth of the Great Miami,' and let Congress make one or two more north of an east–west line through Lake Michigan's southern bend.",
+          "In 1800, when Congress split off Indiana Territory, it said the line due north from the mouth of the Great Miami would 'become and remain permanently the boundary line' once the eastern part became a state.",
+          "The Ohio Enabling Act (1802) put Ohio's western line 'due north from the mouth of the Great Miami.' Indiana's 1816 act used the same line as its eastern edge.",
           "When the line was surveyed it angled slightly off true north.",
+          "Indiana's eastern border uses about the southern third of the Ordinance's line: about 179 of the roughly 507 miles from the Ohio due north to the Canadian line at the St. Marys River (measured on our map).",
           "The line meets Michigan at the Harris Line, where the Toledo War was fought."
         ],
+        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg58.pdf", "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg59.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg173.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg289.pdf"],
         "tags": ["graticule", "surveying"],
         "verify": "That the surveyed line is off true north, and by how much."
       }
@@ -104,17 +110,19 @@
         "segment_id": "IN-MI",
         "anchor": [-85.8, 41.76],
         "physical": { "type": "survey_line", "name": "Line ten miles north of the southern tip of Lake Michigan" },
-        "agreements": ["northwest-ordinance-1787", "indiana-enabling-act-1816"],
+        "agreements": ["northwest-ordinance-1787", "indiana-enabling-act-1816", "michigan-territory-1805", "toledo-war-1836", "indiana-north-boundary-survey-1827"],
         "established": "1816-04-19",
-        "summary": "Indiana moved its northern line 10 miles north of the Northwest Ordinance's line, through the southern tip of Lake Michigan, to get a shoreline on the lake.",
+        "summary": "Congress put Indiana's northern line ten miles north of the east–west line through the southern tip of Lake Michigan, giving Indiana a shore on the lake.",
         "points": [
-          "The Ordinance's dividing line ran through the southern tip of Lake Michigan, which would have left Indiana without a lake shore.",
-          "Indiana's 1816 enabling act moved the line 10 miles north.",
+          "The Ordinance let Congress form one or two states north of an east–west line through the southern tip of Lake Michigan. In 1805 Congress used that line as the southern edge of Michigan Territory, which left Indiana Territory with no lake shore.",
+          "Indiana's 1816 enabling act ran its northern line through 'a point ten miles north of the southern extreme of lake Michigan.' Indiana's 1816 constitution repeated it. An 1827 act ordered the line surveyed and marked.",
           "That strip gave Indiana about 40 miles of Lake Michigan shore, where Michigan City and later Gary and Hammond grew.",
-          "Michigan Territory objected, but it had no vote in Congress. Michigan accepted the line as part of the Toledo settlement of 1836."
+          "Michigan Territory objected, but it had no vote in Congress.",
+          "Michigan accepted the line as a condition of statehood in 1836. Its act runs Michigan's boundary to 'the northern boundary of the State of Indiana, as that line was established' in 1816."
         ],
+        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg309.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg289.pdf", "https://en.wikisource.org/wiki/Indiana_Constitution_of_1816", "https://www.govinfo.gov/content/pkg/STATUTE-4/pdf/STATUTE-4-Pg236.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg49.pdf"],
         "tags": ["lake-access", "congressional-equality", "graticule"],
-        "verify": "The length of Indiana's shoreline (about 40–45 mi); that the 1836 settlement covered the Indiana line."
+        "verify": "The length of Indiana's shoreline (about 40–45 mi); Michigan Territory's objection (from memory); any recorded reason for the ten-mile shift (look in the Annals of Congress for 1816 and the committee report)."
       }
     ]
   },
@@ -147,7 +155,7 @@
         "physical": { "type": "meridian", "name": "Line due north from the Wabash to Lake Michigan (the Vincennes meridian)" },
         "agreements": ["northwest-ordinance-1787", "indiana-enabling-act-1816", "illinois-territory-1809", "illinois-enabling-act-1818"],
         "established": "1816-04-19",
-        "summary": "North of the Wabash, the border is the meridian of Vincennes, run due north to Lake Michigan.",
+        "summary": "North of the Wabash, the border is a line due north from Vincennes. It runs into Lake Michigan as far as Indiana's northern line, ten miles north of the lake's southern tip.",
         "points": [
           "The Ordinance drew 'a direct line drawn from the Wabash and Post Vincents, due North, to the territorial line between the United States and Canada.'",
           "Congress used the same line in 1809 to split Illinois Territory from Indiana Territory.",

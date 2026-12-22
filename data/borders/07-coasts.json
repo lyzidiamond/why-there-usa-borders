@@ -811,7 +811,7 @@
         "segment_id": "IN-coast",
         "anchor": [-87.1, 41.65],
         "physical": { "type": "lake_shore", "name": "Lake Michigan (the Indiana Dunes)" },
-        "agreements": ["indiana-enabling-act-1816", "submerged-lands-act-1953"],
+        "agreements": ["indiana-enabling-act-1816", "submerged-lands-act-1953", "indiana-north-boundary-survey-1827"],
         "established": "1816-04-19",
         "summary": "Indiana's short Lake Michigan shore exists because Congress moved its northern line 10 miles north. It's both steel country and dune country.",
         "points": [
@@ -820,8 +820,9 @@
           "Henry Cowles's studies of the dunes around 1900 helped found the science of ecology.",
           "Indiana Dunes became a National Lakeshore in 1966 and a national park in 2019."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg289.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-4/pdf/STATUTE-4-Pg236.pdf"],
         "tags": ["lake-access", "industry", "congressional-equality"],
-        "verify": ""
+        "verify": "Gary 1906, Henry Cowles's dune studies around 1900, National Lakeshore 1966, national park 2019 (all from memory)."
       }
     ]
   },

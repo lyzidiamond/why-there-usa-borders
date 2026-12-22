@@ -72,7 +72,7 @@
     "name": "Northwest Ordinance",
     "date": "1787-07-13",
     "type": "ordinance",
-    "summary": "Organized the territory north of the Ohio River and called for three to five states to be carved from it. It let Congress form one or two more states north of an east–west line through the southern tip of Lake Michigan, the source of the Toledo War, and it banned slavery north of the Ohio.",
+    "summary": "Organized the 'Territory of the United States northwest of the River Ohio.' It laid out three states, divided by the Wabash and a line due north from Vincennes, and by a line due north from the mouth of the Great Miami. It let Congress form one or two more states north of an east–west line through the southern bend of Lake Michigan, the line behind the Toledo War. It banned slavery in the territory.",
     "sources": [
       "https://avalon.law.yale.edu/18th_century/nworder.asp"
     ],
@@ -84,7 +84,9 @@
     "date": "1836-06-15",
     "type": "act",
     "summary": "Congress gave the disputed Toledo Strip to Ohio. Michigan got the western Upper Peninsula in exchange, as a condition of becoming a state.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg49.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1080,7 +1082,8 @@
     "type": "act",
     "summary": "Virginia gave the United States its claims northwest of the Ohio River, keeping the river itself. The land became the Northwest Territory.",
     "sources": [
-      "https://www.law.cornell.edu/supremecourt/text/500/380"
+      "https://www.law.cornell.edu/supremecourt/text/500/380",
+      "https://www.law.cornell.edu/supremecourt/text/18/374"
     ],
     "reviewed": null
   },
@@ -1089,7 +1092,7 @@
     "name": "Kentucky statehood",
     "date": "1792-06-01",
     "type": "act",
-    "summary": "Kentucky, separated from Virginia under Virginia's 1789 act, became the 15th state, with the old Kentucky County boundaries.",
+    "summary": "Kentucky, separated from Virginia under Virginia's act of December 18, 1789, became the 15th state on June 1, 1792. Congress consented on February 4, 1791 to 'the district of Kentucky … according to its actual boundaries' when Virginia's act passed.",
     "sources": [
       "https://www.govinfo.gov/content/pkg/STATUTE-1/pdf/STATUTE-1-Pg189.pdf"
     ],
@@ -1334,9 +1337,10 @@
     "name": "Indiana v. Kentucky",
     "date": "1890-05-19",
     "type": "court_case",
-    "summary": "Held that Green River Island stayed part of Kentucky after the river channel north of it filled in and joined it to Indiana's shore.",
-    "verify": "The date and holding.",
-    "sources": [],
+    "summary": "Held that Green River Island stayed part of Kentucky after the river channel north of it filled in and joined it to Indiana's shore. The Court found that the river ran north of the island in 1792, and relied on Indiana's long acquiescence in Kentucky's rule there.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/136/479"
+    ],
     "reviewed": null
   },
   {
@@ -1356,7 +1360,9 @@
     "date": "1802-04-30",
     "type": "act",
     "summary": "Set Ohio's boundaries, including the western line due north from the mouth of the Great Miami River.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg173.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1364,9 +1370,11 @@
     "name": "Indiana Enabling Act",
     "date": "1816-04-19",
     "type": "act",
-    "summary": "Set Indiana's boundaries, including moving the northern line 10 miles north of Lake Michigan's southern tip and running the western line up the Wabash, then due north.",
+    "summary": "Let Indiana form a state. Set its boundaries: the Ohio meridian on the east, the Ohio River on the south, the middle of the Wabash and then a line due north from Vincennes on the west, and on the north an east–west line through a point ten miles north of Lake Michigan's southern tip. The convention had to ratify the boundaries, or the Ordinance lines would stand. It gave concurrent jurisdiction on the Wabash. Indiana was admitted by resolution on December 11, 1816.",
     "sources": [
-      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg289.pdf"
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg289.pdf",
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg399.pdf",
+      "https://en.wikisource.org/wiki/Indiana_Constitution_of_1816"
     ],
     "reviewed": null
   },
@@ -2593,6 +2601,73 @@
     "summary": "Replaced the boundaries in the 1845 admission act with the present ones, beginning 'in the middle of the main channel of the Mississippi River' and running along the Des Moines and Missouri rivers.",
     "sources": [
       "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg52.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "indiana-territory-1800",
+    "name": "Act dividing the Northwest Territory (Indiana Territory)",
+    "date": "1800-05-07",
+    "type": "act",
+    "summary": "Split the Northwest Territory, creating Indiana Territory in the western part. It said that once the eastern part became a state, a line due north from the mouth of the Great Miami would 'become and remain permanently the boundary line' between that state and Indiana Territory.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg58.pdf",
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg59.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "michigan-territory-1805",
+    "name": "Act creating Michigan Territory",
+    "date": "1805-01-11",
+    "type": "act",
+    "summary": "From June 30, 1805, made the part of Indiana Territory 'north of a line drawn east from the southerly bend or extreme of Lake Michigan, until it shall intersect Lake Erie,' and east of a line through the middle of the lake, a separate territory called Michigan.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg309.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "handlys-lessee-v-anthony-1820",
+    "name": "Handly's Lessee v. Anthony",
+    "date": "1820-03-14",
+    "type": "court_case",
+    "summary": "Held that Kentucky's boundary on the Ohio stops at the low-water mark on the northwest side. Virginia ceded the land 'to the northwest of the river Ohio' and kept the river itself, so the states north of it reach the river but not into it.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/18/374"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "indiana-v-kentucky-1896",
+    "name": "Indiana v. Kentucky (boundary decree)",
+    "date": "1896-05-18",
+    "type": "court_case",
+    "summary": "Confirmed the commissioners' survey of the Indiana–Kentucky line north of Green River Island, then marked by cedar posts, and ordered it permanently marked.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/163/520"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "indiana-north-boundary-survey-1827",
+    "name": "Act to survey Indiana's northern boundary",
+    "date": "1827-03-02",
+    "type": "survey",
+    "summary": "Directed the surveyor general to survey and mark Indiana's northern line, the boundary with Michigan Territory set in 1816, and to return a plat 'particularly noting the place where the boundary line intersects or touches the margin of Lake Michigan.'",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-4/pdf/STATUTE-4-Pg236.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "indiana-kentucky-compact-1943",
+    "name": "Indiana–Kentucky boundary compact",
+    "date": "1943-06-29",
+    "type": "compact",
+    "summary": "Congress consented to an agreement between Indiana and Kentucky fixing the disputed line between the ends of the 1896 Green River Island decree line and the low-water mark on the Ohio's north side.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg248.pdf"
     ],
     "reviewed": null
   }
