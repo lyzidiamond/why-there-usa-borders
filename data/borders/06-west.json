@@ -46,31 +46,34 @@
         "segment_id": "ID-OR-snake",
         "anchor": [-116.7, 45.2],
         "physical": { "type": "river", "name": "Snake River (Hells Canyon)" },
-        "agreements": ["oregon-statehood-1859"],
+        "agreements": ["oregon-statehood-1859", "idaho-statehood-1890"],
         "established": "1859-02-14",
         "summary": "Oregon's eastern edge follows the Snake River through Hells Canyon, the deepest gorge in North America.",
         "points": [
           "When Oregon became a state in 1859, it took the Snake River as its eastern line, from the mouth of the Owyhee north to 46°.",
           "Hells Canyon reaches about 7,900 feet deep, deeper than the Grand Canyon.",
-          "The Oregon Trail followed the Snake through southern Idaho and crossed it near Farewell Bend.",
+          "The Oregon Trail followed the Snake through southern Idaho and left it near Farewell Bend.",
           "Three Hells Canyon dams generate power on the line."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-11/pdf/STATUTE-11-Pg383.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg215.pdf"],
         "tags": ["river", "geography"],
-        "verify": "The depth of Hells Canyon."
+        "verify": "The depth of Hells Canyon; the Oregon Trail and Farewell Bend; the three dams (all from memory)."
       },
       {
         "segment_id": "ID-OR-meridian",
         "anchor": [-117.026, 42.9],
         "physical": { "type": "meridian", "name": "Line due south from the mouth of the Owyhee River" },
-        "agreements": ["oregon-statehood-1859"],
+        "agreements": ["oregon-statehood-1859", "idaho-oregon-survey-1867", "idaho-statehood-1890"],
         "established": "1859-02-14",
         "summary": "Where the Snake leaves the line, Oregon's border runs due south from the mouth of the Owyhee River to the 42nd parallel.",
         "points": [
           "The 1859 act ran the line due south from the meeting of the Owyhee and the Snake to 42° N.",
+          "The line was surveyed and marked in 1867 under the General Land Office.",
           "The country on both sides is sagebrush desert."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-11/pdf/STATUTE-11-Pg383.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg215.pdf", "https://archive.org/details/boundariesofunit03gann"],
         "tags": ["graticule"],
-        "verify": ""
+        "verify": "The 1867 survey date is from Gannett (USGS, 1904), a secondary source."
       }
     ]
   },
@@ -83,32 +86,36 @@
         "segment_id": "ID-WA-snake",
         "anchor": [-116.96, 46.2],
         "physical": { "type": "river", "name": "Snake River (to Lewiston)" },
-        "agreements": ["idaho-territory-1863"],
+        "agreements": ["idaho-territory-1863", "oregon-statehood-1859", "enabling-act-1889", "idaho-statehood-1890"],
         "established": "1863-03-03",
         "summary": "Idaho's short stretch of the Snake ends at Lewiston, where the Clearwater joins it. Lewiston was Idaho's first territorial capital.",
         "points": [
-          "Idaho Territory was created in 1863 after gold strikes near the Clearwater River.",
-          "The line runs up the Snake to the mouth of the Clearwater.",
+          "Idaho Territory was created on March 3, 1863.",
+          "In the Senate's last-day debate on the bill (Congressional Globe, March 4, 1863), Senator Doolittle described the new territory as 'embracing fine gold mines and a large population'.",
+          "The 1863 act ran the line from where Oregon's northern boundary crosses the Snake, 'down said channel of Snake River to a point opposite the mouth of the Kooskooskia, or Clear Water River'.",
           "Lewiston was the capital until 1864, when it moved to Boise, reportedly carrying away the seal and archives."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg808.pdf", "https://archive.org/details/federalstatecons02thor", "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg215.pdf", "https://archive.org/details/sim_united-states-congress-congressional-globe_1863-03-04_74"],
         "tags": ["river", "gold-rush"],
-        "verify": "The story of how the capital and seal were moved."
+        "verify": "The story of how the capital and seal were moved (the organic act names no capital; Sec. 12 leaves it to the governor and legislature)."
       },
       {
         "segment_id": "ID-WA-meridian",
         "anchor": [-117.039, 47.5],
         "physical": { "type": "meridian", "name": "Meridian through the mouth of the Clearwater (about 117°02′ W)" },
-        "agreements": ["washington-territory-1853", "idaho-territory-1863"],
+        "agreements": ["washington-territory-1853", "idaho-territory-1863", "oregon-statehood-1859", "enabling-act-1889", "idaho-statehood-1890", "idaho-washington-survey-1873"],
         "established": "1863-03-03",
         "summary": "From Lewiston, a straight line runs north to Canada. It left Washington the farmland of the Palouse and Idaho the narrow, mountainous Panhandle.",
         "points": [
-          "Washington Territory had reached the Rockies after Oregon became a state in 1859.",
+          "Washington Territory reached the Rockies when Oregon became a state in 1859: the act put 'the residue of the Territory of Oregon' into Washington Territory.",
           "Idaho Territory took the land east of the meridian through Lewiston.",
           "This gave Washington the Spokane area. The Idaho Panhandle's mining towns were cut off from southern Idaho by mountains.",
-          "People in the Panhandle have argued for joining Washington, or a new state, ever since."
+          "People in the Panhandle have argued for joining Washington, or a new state, ever since.",
+          "Congress paid for a survey on March 3, 1873, and the line was marked in 1873–74."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-11/pdf/STATUTE-11-Pg383.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg808.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-17/pdf/STATUTE-17-Pg510.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg215.pdf", "https://archive.org/details/boundariesofunit03gann"],
         "tags": ["graticule", "industry", "mountains"],
-        "verify": ""
+        "verify": "Panhandle separatism (from memory). The 1873–74 survey dates are from Gannett (USGS, 1904)."
       }
     ]
   },
@@ -121,31 +128,35 @@
         "segment_id": "ID-MT-meridian",
         "anchor": [-116.049, 48.5],
         "physical": { "type": "meridian", "name": "39th meridian west of Washington (about 116°03′ W)" },
-        "agreements": ["montana-territory-1864"],
+        "agreements": ["montana-territory-1864", "enabling-act-1889", "idaho-statehood-1890", "idaho-montana-survey-1897"],
         "established": "1864-05-26",
         "summary": "At its northern end, the Idaho–Montana border leaves the Bitterroot crest and follows a meridian straight north to Canada.",
         "points": [
           "The 1864 act ran the line along the mountains to 39° west of Washington, then north to 49° N.",
-          "The straight piece crosses the Clark Fork and the Kootenai valley."
+          "The straight piece crosses the Clark Fork and the Kootenai valley.",
+          "Congress paid for a survey on June 4, 1897. USGS crews marked the meridian at 116°03′02.30″ W in 1897–99."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-13/pdf/STATUTE-13-Pg85.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg215.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg11.pdf", "https://archive.org/details/surveyofboundary01good"],
         "tags": ["graticule"],
-        "verify": ""
+        "verify": "That the line crosses the Clark Fork (from memory; the Kootenai is confirmed by the 1900 survey report)."
       },
       {
         "segment_id": "ID-MT-bitterroot",
         "anchor": [-114.4, 46.2],
         "physical": { "type": "ridge", "name": "Bitterroot Range and Continental Divide" },
-        "agreements": ["montana-territory-1864"],
+        "agreements": ["montana-territory-1864", "dakota-boundary-1873", "enabling-act-1889", "idaho-statehood-1890", "wyoming-west-boundary-survey-1874"],
         "established": "1864-05-26",
-        "summary": "Congress meant to use the Continental Divide to separate Montana from Idaho, but the line follows the Bitterroot Range, west of the divide, for its northern half. That left Montana the Bitterroot Valley.",
+        "summary": "The 1864 Montana act ran the line along 'the crest of the Rocky Mountains' to the Bitter Root Mountains, then 'along the crest of said Bitter Root Mountains' to 39° west of Washington. That left Montana the Bitterroot Valley.",
         "points": [
           "Idaho Territory (1863) at first covered present-day Montana and Wyoming too.",
           "Montana's mining camps, at Bannack and Virginia City, were far from the capital at Lewiston. Their delegate, Sidney Edgerton, lobbied Congress for a new territory.",
-          "According to a popular story, the line follows the Bitterroot because surveyors mistook it for the main divide. Historians say it was a deliberate choice that gave Montana more land.",
-          "Farther south, the line follows the Continental Divide through the Beaverhead Mountains."
+          "A popular story says surveyors mistook the Bitterroot for the main divide. But the 1864 act itself names the Bitter Root Mountains, and the crest was never surveyed: in 1900 the USGS called it 'adequately determined, since it follows a watershed'.",
+          "Farther south, the line follows the Continental Divide through the Beaverhead Mountains.",
+          "The 1864 act had a jog at the south end, along 44°30′ N from 34° W to the Rocky Mountain crest. An 1873 act gave Montana a 'detached' piece of Dakota west of the 111th meridian, and the line was later run from 34° W along the divide."
         ],
-        "tags": ["mountains", "gold-rush", "survey-error"],
-        "verify": "Whether the Bitterroot was mistaken for the divide or chosen on purpose; Edgerton's role."
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-13/pdf/STATUTE-13-Pg85.pdf", "https://archive.org/details/federalstatecons04thor", "https://www.govinfo.gov/content/pkg/STATUTE-17/pdf/STATUTE-17-Pg464.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg215.pdf", "https://archive.org/details/surveyofboundary01good", "https://archive.org/details/boundariesofunit03gann"],
+        "tags": ["mountains", "gold-rush"],
+        "verify": "Why Congress chose the Bitterroot (the act names it; the 1864 debates haven't been checked). Edgerton's role and the Beaverhead name (from memory). How the 1873 act changed the 44°30′ jog (Gannett only)."
       }
     ]
   },
@@ -178,16 +189,18 @@
         "segment_id": "ID-WY",
         "anchor": [-111.046, 43.3],
         "physical": { "type": "meridian", "name": "34th meridian west of Washington (about 111°03′ W)" },
-        "agreements": ["wyoming-territory-1868"],
+        "agreements": ["wyoming-territory-1868", "montana-territory-1864", "wyoming-statehood-1890", "idaho-statehood-1890", "wyoming-west-boundary-survey-1874"],
         "established": "1868-07-25",
         "summary": "The western edge of Wyoming's rectangle cut Idaho back to the shape it has today.",
         "points": [
-          "Idaho Territory had already lost Montana in 1864.",
+          "In 1864 Idaho lost Montana, and Sec. 18 of the same act moved most of present Wyoming into Dakota Territory.",
           "Wyoming took the remaining land east of 34° west of Washington in 1868.",
+          "Congress paid for a survey of the line on March 3, 1873, and Alonzo V. Richards ran it.",
           "The Tetons are just east of the line, in Wyoming. The Idaho side looks across at their 'back side'."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-13/pdf/STATUTE-13-Pg85.pdf", "https://archive.org/details/sim_united-states-united-states-statutes-at-large_1863-1865_13", "https://www.govinfo.gov/content/pkg/STATUTE-15/pdf/STATUTE-15-Pg178.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-17/pdf/STATUTE-17-Pg510.pdf", "https://archive.org/details/surveyofboundary01good", "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg215.pdf"],
         "tags": ["graticule", "mountains"],
-        "verify": ""
+        "verify": "The survey year: Goode (1900) says 1874, Gannett (1904) says 1873."
       }
     ]
   },
@@ -373,14 +386,16 @@
         "segment_id": "ID-UT",
         "anchor": [-112.5, 42.0],
         "physical": { "type": "parallel", "name": "42nd parallel north" },
-        "agreements": ["adams-onis-1819", "treaty-of-limits-1828"],
+        "agreements": ["adams-onis-1819", "treaty-of-limits-1828", "compromise-1850", "oregon-territory-1848", "idaho-territory-1863", "nevada-expansion-1866", "wyoming-territory-1868", "utah-north-boundary-survey-1871", "utah-enabling-act-1894", "idaho-statehood-1890"],
         "established": "1819-02-22",
         "summary": "The 42nd parallel was the old Spanish–American line from the Adams–Onís Treaty of 1819. It still divides the Great Basin from the Snake River country.",
         "points": [
           "In 1819 Spain agreed to 42° N as the northern edge of its claims to the Pacific.",
           "The parallel later separated the Mexican Cession (1848) from the Oregon Country (1846).",
+          "Idaho's 1863 act used the parallel from 33° west of Washington to Oregon. Nevada's 1866 enlargement and Wyoming's 1868 creation cut it back to today's length, 34° to 37° W.",
           "Mormon settlers moved north across it and founded Franklin, Idaho, in 1860, believing they were still in Utah."
         ],
+        "sources": ["https://avalon.law.yale.edu/19th_century/sp1819.asp", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg323.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg453.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg808.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-14/pdf/STATUTE-14-Pg43.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-15/pdf/STATUTE-15-Pg178.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-28/pdf/STATUTE-28-Pg107.pdf", "https://archive.org/details/boundariesofunit03gann"],
         "tags": ["graticule", "treaty-with-spain", "mormon"],
         "verify": "That the Franklin settlers believed they were in Utah."
       }
@@ -545,7 +560,7 @@
         "segment_id": "ID-CAN",
         "anchor": [-116.5, 49.0],
         "physical": { "type": "parallel", "name": "49th parallel north" },
-        "agreements": ["oregon-treaty-1846"],
+        "agreements": ["oregon-treaty-1846", "convention-1818", "idaho-statehood-1890"],
         "established": "1846-06-15",
         "summary": "The Idaho Panhandle meets Canada on the 49th parallel, which the 1846 Oregon Treaty extended west of the Rockies.",
         "points": [
@@ -553,8 +568,9 @@
           "The 1846 treaty divided it at 49° N.",
           "The Panhandle is about 45 miles wide where it meets Canada."
         ],
+        "sources": ["https://avalon.law.yale.edu/19th_century/conv1818.asp", "https://avalon.law.yale.edu/19th_century/br-1846.asp", "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg215.pdf"],
         "tags": ["treaty-with-britain", "graticule"],
-        "verify": "The Panhandle's width at the border (about 45 mi)."
+        "verify": "The Panhandle's width at the border (about 45 mi; about 44.6 mi computed from the two statutory meridians)."
       }
     ]
   },

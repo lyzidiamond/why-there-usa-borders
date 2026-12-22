@@ -659,5 +659,60 @@
     "text": "In the mid-19th century, both the U.S. and Hawaii periodically hoisted their respective flags on the island, which was valued for the guano it contained. In 1926, President Calvin Coolidge declared Johnston Island to be a bird sanctuary, to be maintained by the Department of Agriculture. … Why then, when Hawaii became a state in 1959, was Johnston Island not included in its borders? The answer has to do with a series of atomic bomb tests the United States conducted in the area of Johnston Island.",
     "segments": [],
     "agreements": []
+  },
+  {
+    "id": "stein-id-west-1859",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "80",
+    "text": "Oregon's new eastern border was the Snake River south to the point where the Snake was joined by the Owyhee River, at which point a straight line due south formed the border.",
+    "segments": [
+      "ID-OR-snake",
+      "ID-OR-meridian"
+    ],
+    "agreements": [
+      "oregon-statehood-1859"
+    ]
+  },
+  {
+    "id": "stein-id-west-1863",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "81",
+    "text": "Four years later, the Washington Territory similarly shed its eastern half, and its discarded land then became part of the Idaho Territory.",
+    "segments": [
+      "ID-WA-snake",
+      "ID-WA-meridian"
+    ],
+    "agreements": [
+      "idaho-territory-1863"
+    ]
+  },
+  {
+    "id": "stein-id-west-117",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "81",
+    "text": "Mirroring Oregon, Washington also divided itself along the Snake River, in its case northward to the juncture of the Snake and Clearwater rivers. From this point, a line due north took over. That line turns out to be the same longitude as that used by Oregon, 117 degrees.",
+    "segments": [
+      "ID-WA-snake",
+      "ID-WA-meridian"
+    ],
+    "agreements": [
+      "idaho-territory-1863"
+    ]
+  },
+  {
+    "id": "stein-id-east-mountains",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "82",
+    "text": "The mountains in Idaho presented so formidable a barrier that those who lived on one side had little, if any, interaction with those who lived on the other. One year after Congress created the Idaho Territory, it divided it into Idaho and Montana. Since the enormous mountain barrier was the key difficulty, Congress created a border along the mountain crests.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-id-east-edgerton",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "84",
+    "text": "The following year, when Idaho proposed dividing its territory, the residents east of the mountains chose Judge Edgerton to represent them in the creation of what became Montana. Not only was he a former congressman, he was personally acquainted with President Abraham Lincoln. Edgerton went to Washington with $2,000 in gold packed away. Somehow, he derailed Idaho's proposed Continental Divide boundary, pushing the line back to the crest of the Bitterroot Mountains.",
+    "segments": [],
+    "agreements": []
   }
 ]

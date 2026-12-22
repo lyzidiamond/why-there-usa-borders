@@ -169,6 +169,104 @@
     "reviewed": null
   },
   {
+    "id": "idaho-washington-survey-1873",
+    "name": "Idaho–Washington boundary survey",
+    "date": "1873",
+    "type": "survey",
+    "summary": "Congress paid for a survey of the line between Idaho and Washington territories on March 3, 1873, an estimated 180 miles. The meridian north of the Clearwater was marked in 1873–74.",
+    "verify": "The survey years are from Gannett (USGS, 1904) only.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-17/pdf/STATUTE-17-Pg510.pdf",
+      "https://archive.org/details/boundariesofunit03gann"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "nevada-north-boundary-survey-1873",
+    "name": "Survey of Nevada's northern boundary",
+    "date": "1873",
+    "type": "survey",
+    "summary": "The 42nd parallel along Nevada's northern edge was surveyed and marked under the General Land Office. Its mileposts were used to describe the Duck Valley Reservation in 1877.",
+    "verify": "The year is from Gannett (USGS, 1904). The mileposts are confirmed by the 1877 order.",
+    "sources": [
+      "https://archive.org/details/boundariesofunit03gann",
+      "https://archive.org/details/indianaffairsla00kappgoog"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "dakota-boundary-1873",
+    "name": "Act to readjust the western boundary of Dakota Territory",
+    "date": "1873-02-17",
+    "type": "act",
+    "summary": "Attached to Montana the part of Dakota west of the 111th meridian that, 'by an erroneous definition of the boundaries', remained 'detached and distant from Dakota proper some two hundred miles'.",
+    "verify": "How this changed the Idaho–Montana line near 34° W (Gannett says the Revised Statutes then ran Montana's line along the divide).",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-17/pdf/STATUTE-17-Pg464.pdf",
+      "https://archive.org/details/boundariesofunit03gann"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "wyoming-west-boundary-survey-1874",
+    "name": "Survey of Wyoming's western boundary",
+    "date": "1874",
+    "type": "survey",
+    "summary": "Paid for on March 3, 1873. Alonzo V. Richards ran the 34th meridian west of Washington from 41° N to the Rocky Mountain crest, and set the Idaho–Montana–Wyoming corner.",
+    "verify": "Gannett (1904) dates it 1873; Goode (1900) quotes 1874 field notes.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-17/pdf/STATUTE-17-Pg510.pdf",
+      "https://archive.org/details/surveyofboundary01good"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "idaho-statehood-1890",
+    "name": "Idaho Admission Act",
+    "date": "1890-07-03",
+    "type": "act",
+    "summary": "Admitted Idaho and described all its boundaries: 39° west of Washington from Canada to the Bitter Root summit, the Bitter Root range and the continental divide to 34° W, south to 42° N, west to a meridian through the Owyhee's mouth, north to the Owyhee, down the Snake to the Clearwater, and north on the Clearwater meridian to Canada.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg215.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "wyoming-statehood-1890",
+    "name": "Wyoming Admission Act",
+    "date": "1890-07-10",
+    "type": "act",
+    "summary": "Admitted Wyoming with the territory's rectangle: 41°–45° N and 27°–34° west of Washington.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg222.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "utah-enabling-act-1894",
+    "name": "Utah Enabling Act",
+    "date": "1894-07-16",
+    "type": "act",
+    "summary": "Let the people of Utah Territory, 'as at present described', form a state. Utah was admitted on January 4, 1896.",
+    "verify": "The admission date is from Gannett, not the proclamation.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-28/pdf/STATUTE-28-Pg107.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "idaho-montana-survey-1897",
+    "name": "Idaho–Montana boundary survey",
+    "date": "1897-06-04",
+    "type": "survey",
+    "summary": "Congress paid for a survey of the 39th meridian from Canada to the Bitter Root summit. USGS crews marked it in 1897–99 at 116°03′02.30″ W, about 72 miles. The mountain crest was left unmarked, being 'adequately determined, since it follows a watershed'.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg11.pdf",
+      "https://archive.org/details/surveyofboundary01good"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "oklahoma-statehood-1907",
     "name": "Oklahoma statehood",
     "date": "1907-11-16",
@@ -191,8 +289,10 @@
     "name": "Oregon statehood",
     "date": "1859-02-14",
     "type": "act",
-    "summary": "Admitted Oregon with the 42nd parallel as its southern border. That was the old Adams–Onís line, kept after the Mexican Cession made it an internal border.",
-    "sources": [],
+    "summary": "Admitted Oregon with the 42nd parallel as its southern border. That was the old Adams–Onís line, kept after the Mexican Cession made it an internal border. Its eastern line ran up the Snake from 46° N to the mouth of the Owyhee, then due south to 42°. Sec. 5 added the rest of Oregon Territory to Washington Territory.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-11/pdf/STATUTE-11-Pg383.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -207,12 +307,37 @@
     "reviewed": null
   },
   {
+    "id": "oregon-territory-1848",
+    "name": "Oregon Territory Organic Act",
+    "date": "1848-08-14",
+    "type": "act",
+    "summary": "Organized all the land west of the summit of the Rocky Mountains and north of 42° N as Oregon Territory.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg323.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "nevada-territory-expansion-1862",
+    "name": "Act extending Nevada Territory",
+    "date": "1862-07-14",
+    "type": "act",
+    "summary": "Moved Nevada Territory's eastern line from 39° to 38° west of Washington, between 42° N and New Mexico's northern line.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg575.pdf"
+    ],
+    "reviewed": null
+  },
+  {
     "id": "idaho-territory-1863",
     "name": "Idaho Territory organic act",
-    "date": "1863-03-04",
+    "date": "1863-03-03",
     "type": "act",
-    "summary": "Created Idaho Territory out of the leftover lands east of Oregon and Washington, with the 42nd parallel as its southern limit.",
-    "sources": [],
+    "summary": "Created Idaho Territory from parts of Washington, Dakota and Nebraska territories. It began where Oregon's northern line crosses the Snake, ran down the Snake to opposite the Clearwater's mouth, north to 49°, east to 27° west of Washington, south to Colorado's northern line, west to 33° W, north to 42°, and west to Oregon. It covered present Idaho, Montana and most of Wyoming.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg808.pdf",
+      "https://archive.org/details/federalstatecons02thor"
+    ],
     "reviewed": null
   },
   {
@@ -1756,8 +1881,24 @@
     "name": "Montana Territory Organic Act",
     "date": "1864-05-26",
     "type": "act",
-    "summary": "Split Montana from Idaho Territory along the Bitterroot Range and the Continental Divide, then 39° west of Washington, with 27° west of Washington as its eastern line.",
-    "sources": [],
+    "summary": "Split Montana from Idaho Territory. Its line ran along 34° west of Washington to 44°30′ N, west to the crest of the Rocky Mountains, along that crest to the Bitter Root Mountains, 'along the crest of said Bitter Root Mountains' to 39° W, then north to Canada. Its eastern line was 27° W. Sec. 18 moved most of present Wyoming from Idaho into Dakota Territory.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-13/pdf/STATUTE-13-Pg85.pdf",
+      "https://archive.org/details/sim_united-states-united-states-statutes-at-large_1863-1865_13",
+      "https://archive.org/details/federalstatecons04thor"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "idaho-oregon-survey-1867",
+    "name": "Idaho–Oregon boundary survey (Owyhee meridian)",
+    "date": "1867",
+    "type": "survey",
+    "summary": "The line due south from the mouth of the Owyhee to 42° N was surveyed and marked under the General Land Office.",
+    "verify": "From Gannett (USGS, 1904) only. Find the survey record.",
+    "sources": [
+      "https://archive.org/details/boundariesofunit03gann"
+    ],
     "reviewed": null
   },
   {
@@ -1768,6 +1909,19 @@
     "summary": "Created Wyoming as a rectangle: 41°–45° N, and 27°–34° west of Washington.",
     "sources": [
       "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/15/STATUTE-15-Pg178.pdf"
+    ],
+    "reviewed": null,
+    "verify": "When the act took effect: Sec. 17 says only once its officers were 'duly appointed and qualified'."
+  },
+  {
+    "id": "utah-north-boundary-survey-1871",
+    "name": "Survey of Utah's northern boundary",
+    "date": "1871",
+    "type": "survey",
+    "summary": "Utah's northern line on 42° N, from 34° to 37° west of Washington, was surveyed and marked under the General Land Office.",
+    "verify": "From Gannett (USGS, 1904) only.",
+    "sources": [
+      "https://archive.org/details/boundariesofunit03gann"
     ],
     "reviewed": null
   },
@@ -1851,7 +2005,9 @@
     "date": "1861-03-02",
     "type": "act",
     "summary": "Created Nevada Territory from western Utah Territory, with its eastern line at 39° west of Washington.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg209.pdf"
+    ],
     "reviewed": null
   },
   {

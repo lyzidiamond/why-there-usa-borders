@@ -280,15 +280,22 @@
         "agreements": [
           "adams-onis-1819",
           "idaho-territory-1863",
-          "nevada-statehood-1864", "treaty-of-limits-1828"
+          "nevada-statehood-1864",
+          "treaty-of-limits-1828",
+          "nevada-territory-1861",
+          "nevada-territory-expansion-1862",
+          "nevada-expansion-1866",
+          "nevada-north-boundary-survey-1873",
+          "idaho-statehood-1890"
         ],
         "established": "1819-02-22",
         "summary": "Another piece of the Adams–Onís 42nd parallel, reused when Congress created Idaho Territory (1863) and admitted Nevada (1864).",
         "points": [
           "The 1819 treaty line once divided Spanish lands from the Oregon Country.",
-          "After 1848 it separated Oregon Territory from Utah Territory, and Congress kept it as it carved out new territories.",
-          "Nevada was rushed into statehood in 1864 to add Union votes. Its constitution was telegraphed to Washington: 16,543 words at a cost of $4,303.27.",
-          "The Duck Valley Indian Reservation (1877) straddles the line, half in Idaho and half in Nevada."
+          "Oregon Territory (1848) lay north of it, and Utah Territory (1850) south of it. Congress kept it as it carved out new territories.",
+          "Nevada became a state in 1864. Its constitution was telegraphed to Washington: 16,543 words at a cost of $4,303.27.",
+          "The Duck Valley Indian Reservation straddles the line. The order creating it on April 16, 1877 described it as 'partly in the Territory of Idaho and partly in the State of Nevada'.",
+          "The line grew east in steps: Nevada's northern edge reached 39° west of Washington in 1861, 38° in 1862 and 37° in 1866."
         ],
         "narrative": "This ruler-straight line across sagebrush desert is another piece of the 42nd parallel from the Adams–Onís Treaty, the line that once divided Spanish lands from the Oregon Country. When Mexico gave up the Southwest in 1848, the treaty line became internal: Oregon Territory lay to the north, and to the south was the huge Utah Territory created in 1850.\n\nCongress cut new territories out of that land in the 1860s, and it kept the 42nd parallel each time. Idaho Territory, created in 1863, at first covered all of present-day Idaho, Montana and most of Wyoming, and its southern edge was the old treaty line. Nevada Territory, split from Utah in 1861 after the Comstock silver strike, had the same parallel on the north. The Civil War moved Nevada along fast. The Lincoln administration wanted another reliable Republican state to ratify the Thirteenth Amendment and to vote in the 1864 election. Nevada's constitution was telegraphed to Washington in full, 16,543 words at a cost of $4,303.27, the longest and most expensive telegram on record at the time. The state was admitted on October 31, 1864, only a week before the election.\n\nOn the ground the parallel runs through some of the emptiest country in the lower 48. One of the few communities on it is the Duck Valley Indian Reservation, established by President Hayes's executive order in April 1877 for the Western Shoshone and later the Northern Paiute as well. The reservation straddles the line, so the tribes deal with both Idaho and Nevada.",
         "tags": [
@@ -297,10 +304,15 @@
           "civil-war",
           "congressional-equality"
         ],
-        "verify": "",
+        "verify": "The reason Nevada became a state in 1864 (often said to be to add Union votes) and the telegram figures come from secondary sources, not the acts.",
         "sources": [
           "https://nsla.nv.gov/blog/History-of-the-Nevada-Constitution",
-          "https://en.wikipedia.org/wiki/Duck_Valley_Indian_Reservation"
+          "https://en.wikipedia.org/wiki/Duck_Valley_Indian_Reservation",
+          "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg209.pdf",
+          "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg575.pdf",
+          "https://www.govinfo.gov/content/pkg/STATUTE-14/pdf/STATUTE-14-Pg43.pdf",
+          "https://archive.org/details/indianaffairsla00kappgoog",
+          "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg215.pdf"
         ]
       }
     ]
