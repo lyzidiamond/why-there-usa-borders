@@ -8,7 +8,7 @@ records decisions and working context written down while building.
 | Question | Decision |
 |---|---|
 | Custom UI | Added after the squidmaps MVP, and kept alongside it: both are built from the same research files. MapLibre GL JS + Vite + plain TypeScript, in `web/`. It covers the full brief: hover highlight, click-to-open story panel, treaty dropdown, filters by line type and theme, search, and shareable links. |
-| Custom UI basemap | Simplest for now: our own land polygons (`land.geojson`), with no outside tile service. All basemap code is in `web/src/basemap.ts`, so switching to vector tiles means changing `BASEMAP` there. |
+| Custom UI basemap | Simplest for now: our own land polygons (`land.geojson`), with no outside tile service. All basemap code is in `web/src/basemap.ts`, so switching to vector tiles means changing `BASEMAP` there. Plans for context layers, more detailed borders and zoom-dependent detail are in `MAP-PLAN.md`. |
 | Map tool | [squidmaps.io](https://squidmaps.io): a browser map maker with a remote MCP server (`claude mcp add --transport http squidmaps https://squidmaps.io/api/mcp`). The user has an account, so maps are saved rather than expiring after an hour. |
 | Geometry | Built from US Census cartographic boundaries (`cb_2023_us_state_5m`). Shared edges are split into one line per state pair. |
 | Scope | Every state-to-state border (DC included), the Canada and Mexico borders, and every coastline (ocean and Great Lakes shores). Coastlines are full borders with ids like `FL-coast`, split by water body; their stories are about seaward boundaries (the Submerged Lands Act, the tidelands cases, lake lines). |
