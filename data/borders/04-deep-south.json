@@ -252,23 +252,24 @@
         "segment_id": "LA-MS-pearl",
         "anchor": [-89.7, 30.6],
         "physical": { "type": "river", "name": "Pearl River" },
-        "agreements": ["west-florida-annexation-1812", "louisiana-statehood-1812", "west-florida-proclamation-1810", "louisiana-enlargement-1812"],
+        "agreements": ["west-florida-annexation-1812", "louisiana-statehood-1812", "west-florida-proclamation-1810", "louisiana-enlargement-1812", "mississippi-enabling-act-1817", "louisiana-v-mississippi-1906"],
         "established": "1812-04-30",
         "summary": "Louisiana's 'Florida Parishes', the land between the Mississippi and the Pearl River, came from Spanish West Florida after a short-lived revolt in 1810.",
         "points": [
           "The land east of the Mississippi and south of 31° was part of Spanish West Florida after 1783.",
           "In 1810, American settlers near Baton Rouge rebelled and declared the Republic of West Florida, which lasted about 74 days.",
-          "The United States annexed the area, and in 1812 Congress added the land up to the Pearl River to the new state of Louisiana.",
-          "The Pearl, from 31° to the Gulf, became the line with Mississippi."
+          "On October 27, 1810, President Madison proclaimed the area part of the United States. An act of April 14, 1812 added the land between the Mississippi and the Pearl, south of 31°, to Louisiana 'in case the legislature of the state of Louisiana shall consent thereto.' The legislature agreed on August 4, 1812 (Newberry atlas).",
+          "The line follows 'the eastern branch of Pearl river' from 31° to Lake Borgne. In 1906 the Supreme Court carried it through Lake Borgne and Mississippi Sound along 'the deep-water channel sailing line' to the Gulf."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg708.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg348.pdf", "https://www.law.cornell.edu/supremecourt/text/202/58", "https://publications.newberry.org/ahcb/documents/LA_Consolidated_Chronology.htm"],
         "tags": ["treaty-with-spain", "river", "boundary-dispute"],
-        "verify": "How long the Republic of West Florida lasted (74 days?); how the Pearl River area was added in 1812."
+        "verify": "How long the Republic of West Florida lasted (74 days?); a primary source for the 1810 revolt and the name 'Republic of West Florida.'"
       },
       {
         "segment_id": "LA-MS-31st-parallel",
         "anchor": [-90.6, 31.0],
         "physical": { "type": "parallel", "name": "31st parallel north" },
-        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800", "royal-proclamation-1763", "mississippi-territory-1798", "treaty-of-paris-1783"],
+        "agreements": ["pinckneys-treaty-1795", "ellicott-survey-1800", "royal-proclamation-1763", "mississippi-territory-1798", "treaty-of-paris-1783", "louisiana-enlargement-1812", "mississippi-enabling-act-1817"],
         "established": "1795-10-27",
         "summary": "From the Mississippi to the Pearl, the border is the 31st parallel, the 1795 US–Spanish line.",
         "points": [
@@ -276,7 +277,7 @@
           "Andrew Ellicott began his survey on the Mississippi in 1798.",
           "The land north of the line was the Natchez District, the heart of the early Mississippi Territory."
         ],
-        "sources": ["https://avalon.law.yale.edu/18th_century/paris.asp"],
+        "sources": ["https://avalon.law.yale.edu/18th_century/paris.asp", "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg708.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg348.pdf"],
         "tags": ["treaty-with-spain", "graticule", "surveying"],
         "verify": ""
       },
@@ -284,17 +285,19 @@
         "segment_id": "LA-MS-mississippi",
         "anchor": [-91.2, 32.2],
         "physical": { "type": "river", "name": "Mississippi River" },
-        "agreements": ["louisiana-statehood-1812", "mississippi-enabling-act-1817", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803"],
+        "agreements": ["louisiana-statehood-1812", "mississippi-enabling-act-1817", "treaty-of-paris-1763", "treaty-of-paris-1783", "louisiana-purchase-1803", "orleans-territory-1804", "louisiana-v-mississippi-1931", "louisiana-v-mississippi-1966", "louisiana-v-mississippi-1984", "louisiana-v-mississippi-1995"],
         "established": "1817-12-10",
         "summary": "North of 31°, the Mississippi River separates Louisiana from Mississippi. The river's channel changes have created disputes over land and islands.",
         "points": [
           "Louisiana's eastern edge north of 31° was the river.",
           "Mississippi became a state in 1817 with the same river line.",
           "Natchez and Vicksburg sit on the Mississippi side. Vicksburg's surrender in 1863 gave the Union control of the river.",
-          "Shifting meanders and cutoffs have left pieces of each state on the wrong side of the river."
+          "Shifting meanders and cutoffs have left pieces of each state on the wrong side of the river.",
+          "Supreme Court cases in 1931 (Albemarle Bend), 1966 (Deadman's Bend), 1984 and 1995 (Stack Island) hold that the line is the river's 'live thalweg,' which moves as the channel gradually shifts. The 1995 case applied the 'island exception': 'a boundary once established on one side of the island remains there, even though the main downstream navigation channel shifts to the island's other side.'"
         ],
+        "sources": ["https://www.law.cornell.edu/supremecourt/text/282/458", "https://www.law.cornell.edu/supremecourt/text/384/24", "https://www.law.cornell.edu/supremecourt/text/466/96", "https://www.law.cornell.edu/supremecourt/text/516/22"],
         "tags": ["river", "civil-war", "boundary-dispute"],
-        "verify": "Which Louisiana v. Mississippi cases dealt with river islands (1906? 1995?)."
+        "verify": ""
       }
     ]
   },

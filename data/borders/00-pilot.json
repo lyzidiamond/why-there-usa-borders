@@ -156,20 +156,15 @@
           "type": "river",
           "name": "Sabine River, Sabine Lake and Sabine Pass"
         },
-        "agreements": [
-          "neutral-ground-1806",
-          "louisiana-statehood-1812",
-          "adams-onis-1819",
-          "texas-v-louisiana-1973", "treaty-of-limits-1828"
-        ],
+        "agreements": ["neutral-ground-1806", "louisiana-statehood-1812", "adams-onis-1819", "texas-v-louisiana-1973", "treaty-of-limits-1828", "texas-sabine-act-1848", "us-texas-boundary-convention-1838"],
         "established": "1819-02-22",
         "summary": "The Sabine River became the western edge of the Louisiana Purchase in the 1819 Adams–Onís Treaty, after years when the land beside it was a lawless 'Neutral Ground'.",
         "points": [
           "After 1803 the United States claimed land to the Rio Grande, while Spain said Louisiana ended near the Arroyo Hondo, close to Natchitoches.",
           "In 1806 the American and Spanish commanders agreed to keep troops out of the land between the Arroyo Hondo and the Sabine, the 'Neutral Ground'.",
-          "Louisiana's 1812 statehood act and the 1819 Adams–Onís Treaty both used the Sabine. The treaty put the line on the river's west bank.",
-          "In 1848 Congress let Texas extend its boundary to the middle of the river.",
-          "In Texas v. Louisiana (1973), the Supreme Court set the line at the middle of the Sabine River, Sabine Lake and Sabine Pass."
+          "Louisiana's 1811–12 statehood acts put its line 'along the middle of the said river.' The 1819 Adams–Onís Treaty put the US–Spain line 'along the western bank of that river' and gave all the river's islands to the United States.",
+          "In 1848 Congress let Texas take in 'one half of Sabine Pass, one half of Sabine Lake, also one half of Sabine River, from its mouth as far north as the thirty-second degree.'",
+          "In Texas v. Louisiana (1973), the Supreme Court set the line at 'the geographical middle of the Sabine River, not its western bank or the middle of its main channel,' and likewise for Sabine Lake and Sabine Pass."
         ],
         "narrative": "When the United States bought Louisiana from France in 1803, nobody could say where it ended on the west. The United States said it ran all the way to the Rio Grande. Spain said it ended near the Arroyo Hondo, a small creek just west of the old French post at Natchitoches. In 1806 American and Spanish troops faced each other across the disputed land. Rather than fight, General James Wilkinson and Lieutenant Colonel Simón de Herrera agreed that neither side would send soldiers into the land between the Arroyo Hondo and the Sabine River. This 'Neutral Ground', also called the Sabine Free State, lasted until 1821. It filled up with fugitives, smugglers and outlaws, because no government had any authority there.\n\nWhen Louisiana became a state in 1812, Congress used the Sabine as its western edge, even though the United States didn't control the land east of it. The Adams–Onís Treaty of 1819 settled the question. The boundary would run from the Gulf of Mexico up the west bank of the Sabine to the 32nd parallel. Spain kept Texas, and the United States got Florida and a firm western edge for Louisiana.\n\nThe border stayed when Texas became an independent republic in 1836, and again when it joined the United States in 1845. Because the treaty put the line on the west bank, the river at first belonged entirely to Louisiana. In 1848 Congress allowed Texas to extend its boundary to the middle of the Sabine. Louisiana refused to accept it. The question of exactly where the line runs, through the river, Sabine Lake and the pass to the Gulf, went to the Supreme Court in Texas v. Louisiana (1973). The court ruled that the boundary follows the middle of the waterway, now one of the busiest petrochemical shipping channels in the country.",
         "tags": [
@@ -179,8 +174,8 @@
           "supreme-court",
           "industry"
         ],
-        "verify": "Unconfirmed: the 1806 Neutral Ground date and the 1848 act of Congress; the scope of the 1973 decision.",
-        "sources": []
+        "verify": "The positions in point 1 (Rio Grande, Arroyo Hondo) are from memory. The Neutral Ground's 1806 date comes only from the Newberry atlas, a secondary source.",
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg641.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg245.pdf", "https://www.law.cornell.edu/supremecourt/text/410/702"]
       },
       {
         "segment_id": "LA-TX-meridian",
@@ -192,10 +187,7 @@
           "type": "meridian",
           "name": "Line due north from the Sabine at 32° N to the Red River (about 94°03′ W)"
         },
-        "agreements": [
-          "adams-onis-1819",
-          "texas-annexation-1845", "treaty-of-limits-1828"
-        ],
+        "agreements": ["adams-onis-1819", "texas-annexation-1845", "treaty-of-limits-1828", "louisiana-statehood-1812", "us-texas-boundary-convention-1838"],
         "established": "1841",
         "summary": "Where the Sabine River bends west at 32° N, the Adams–Onís Treaty switched to a straight line due north to the Red River.",
         "points": [
@@ -203,7 +195,9 @@
           "A joint commission of the United States and the Republic of Texas finally surveyed the line in 1840–41.",
           "Their surviving granite marker, dated 1840 and set in 1841, stands near Logansport, Louisiana and Deadwood, Texas. It's listed on the National Register of Historic Places.",
           "When Texas joined the Union in 1845, the international line became a state line without moving.",
-          "North of the Red River, the same meridian line goes on as the Arkansas–Texas border."
+          "North of the Red River, the same meridian line goes on as the Arkansas–Texas border.",
+          "Louisiana's 1811 enabling act already had this line: 'to the thirty-second degree of latitude; thence due north, to the northernmost part of the thirty-third degree.' The 1819 treaty used the same turn and carried the line on to the Red River.",
+          "The 1840–41 survey was made under an 1838 convention in which the United States and Texas agreed to 'run and mark' the line from the mouth of the Sabine to the Red River."
         ],
         "narrative": "At the 32nd parallel the Sabine River bends west, away from where the treaty negotiators wanted the line to go. So the Adams–Onís Treaty told surveyors to leave the river there and run a line due north to the Red River. North of the Red River, the same line goes on as the Arkansas–Texas border.\n\nSpain, then Mexico, and then the Republic of Texas never got around to marking the line, and the land along it was thinly settled for decades. In 1840–1841 a joint commission of the United States and the Republic of Texas surveyed it at last. They set a granite marker on the Sabine and counted mile markers north from it to the Red River. The Sabine marker later fell into the river, but a second granite marker, dated 1840 and set in 1841, still stands on the meridian line between Logansport, Louisiana and Deadwood, Texas. It's listed on the National Register of Historic Places and is often called the only marker of an international boundary inside the continental United States.\n\nTexas joined the Union four years later, and the international line became a state line without being moved. The straight north–south section is a good example of a common pattern in American borders: where a river stops being convenient, surveyors switch to a line of longitude or latitude.",
         "tags": [
@@ -212,10 +206,7 @@
           "surveying"
         ],
         "verify": "",
-        "sources": [
-          "https://en.wikipedia.org/wiki/International_Boundary_Marker",
-          "https://atlas.thc.texas.gov/NR/pdfs/77001463/77001463.pdf"
-        ]
+        "sources": ["https://en.wikipedia.org/wiki/International_Boundary_Marker", "https://atlas.thc.texas.gov/NR/pdfs/77001463/77001463.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg641.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-8/pdf/STATUTE-8-Pg511.pdf"]
       }
     ]
   },

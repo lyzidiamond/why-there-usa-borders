@@ -143,12 +143,13 @@
   },
   {
     "id": "louisiana-statehood-1812",
-    "name": "Louisiana Enabling Act and statehood",
+    "name": "Louisiana enabling act (1811) and admission act (1812)",
     "date": "1812-04-30",
     "type": "act",
-    "summary": "Admitted Louisiana with its western limit on the Sabine River. Until the Adams–Onís Treaty, the land between the Sabine and the Arroyo Hondo had been a 'Neutral Ground' claimed by both the United States and Spain.",
+    "summary": "The 1811 enabling act and the April 8, 1812 admission act (in force April 30) bounded Louisiana by 'the middle of the said river' Sabine to 32°, then due north to 33°, east along 33° to the Mississippi, down the river to the Iberville, and through the Iberville and Lakes Maurepas and Pontchartrain to the Gulf, 'including all islands within three leagues of the coast.'",
     "sources": [
-      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg641.pdf"
+      "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg641.pdf",
+      "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg701.pdf"
     ],
     "reviewed": null
   },
@@ -386,8 +387,10 @@
     "name": "Texas v. Louisiana",
     "date": "1973-03-05",
     "type": "court_case",
-    "summary": "The Supreme Court set the Texas–Louisiana boundary at the middle of the Sabine River, Sabine Lake and Sabine Pass, rejecting Louisiana's claim to the whole waterway.",
-    "sources": [],
+    "summary": "Held that the Texas–Louisiana boundary is the geographic middle of Sabine Pass, Sabine Lake and the Sabine River, rejecting both Louisiana's claim to the west bank and the middle of the main channel. Louisiana got the islands in the east half.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/410/702"
+    ],
     "reviewed": null
   },
   {
@@ -1628,9 +1631,10 @@
     "name": "Act enlarging Louisiana",
     "date": "1812-04-14",
     "type": "act",
-    "summary": "Added the West Florida land from the Mississippi east to the Pearl River to Louisiana, if its legislature agreed.",
+    "summary": "Added the West Florida land between the Mississippi and the eastern branch of the Pearl River, south of 31°, to Louisiana if its legislature agreed. The legislature agreed on August 4, 1812 (Newberry atlas).",
     "sources": [
-      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg708.pdf"
+      "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg708.pdf",
+      "https://publications.newberry.org/ahcb/documents/LA_Consolidated_Chronology.htm"
     ],
     "reviewed": null
   },
@@ -1697,7 +1701,7 @@
     "type": "act",
     "summary": "Divided the Mississippi Territory and set the new state's eastern line from the mouth of Bear Creek to Washington County, then due south to the Gulf. Mississippi became a state on December 10, 1817.",
     "sources": [
-      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/3/STATUTE-3-Pg348.pdf"
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg348.pdf"
     ],
     "reviewed": null
   },
@@ -1730,7 +1734,7 @@
     "type": "act",
     "summary": "Split the Purchase into the Territory of Orleans, south of 33° N, and the District of Louisiana to the north.",
     "sources": [
-      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/2/STATUTE-2-Pg283.pdf"
+      "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg283.pdf"
     ],
     "reviewed": null
   },
@@ -2323,10 +2327,11 @@
     "name": "United States v. Louisiana (Gulf states)",
     "date": "1960-05-31",
     "type": "court_case",
-    "summary": "Under the Submerged Lands Act, gave Texas and Florida's Gulf coast 3 marine leagues, and Louisiana, Mississippi and Alabama 3 nautical miles.",
-    "verify": "The date, and whether Florida's case was decided separately the same day (United States v. Florida, 363 U.S. 121).",
+    "summary": "Under the Submerged Lands Act, held that Texas has 3 marine leagues of the Gulf, and Louisiana, Mississippi and Alabama 3 geographical miles. Florida's claim was decided in a separate opinion the same day (363 U.S. 121).",
     "sources": [
-      "https://www.law.cornell.edu/supremecourt/text/363/1"
+      "https://www.law.cornell.edu/supremecourt/text/363/1",
+      "https://en.wikisource.org/wiki/United_States_v._Louisiana_(363_U.S._1)",
+      "https://tile.loc.gov/storage-services/service/ll/usrep/usrep363/usrep363121/usrep363121.pdf"
     ],
     "reviewed": null
   },
@@ -2376,8 +2381,9 @@
     "date": "1985-02-26",
     "type": "court_case",
     "summary": "Held that Mississippi Sound is historic inland water, so Mississippi's and Alabama's 3-mile limit is measured from the barrier islands.",
-    "verify": "The date and holding.",
-    "sources": [],
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/470/93"
+    ],
     "reviewed": null
   },
   {
@@ -2906,6 +2912,131 @@
     "summary": "Fixed the Ohio–Kentucky line 'as geodetically described in Joint Exhibit 30' to the Special Master's report, and gave both states concurrent jurisdiction over the Ohio River.",
     "sources": [
       "https://www.law.cornell.edu/supremecourt/text/471/153"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "texas-sabine-act-1848",
+    "name": "Act letting Texas extend its boundary into the Sabine",
+    "date": "1848-07-05",
+    "type": "act",
+    "summary": "Congress consented that Texas could take in 'one half of Sabine Pass, one half of Sabine Lake, also one half of Sabine River, from its mouth as far north as the thirty-second degree.' Until then the US boundary ran along the west bank, while Louisiana's line ran down the middle.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg245.pdf",
+      "https://www.law.cornell.edu/supremecourt/text/410/702"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "us-texas-boundary-convention-1838",
+    "name": "US–Texas boundary convention",
+    "date": "1838-04-25",
+    "type": "treaty",
+    "summary": "The United States and the Republic of Texas agreed that part of the boundary 'should be run and marked without unnecessary delay,' from the mouth of the Sabine to the Red River, by commissioners and surveyors from each side.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-8/pdf/STATUTE-8-Pg511.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "louisiana-v-mississippi-1906",
+    "name": "Louisiana v. Mississippi (Lake Borgne and Mississippi Sound)",
+    "date": "1906-03-05",
+    "type": "court_case",
+    "summary": "In a dispute that grew out of oyster fishing, set the boundary in Lake Borgne and Mississippi Sound at 'the deep-water channel sailing line' from the most eastern mouth of the Pearl River, north of Half Moon (Grand) Island, through Mississippi Sound and South Pass between Cat Island and Isle au Pitre, to the Gulf.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/202/1",
+      "https://www.law.cornell.edu/supremecourt/text/202/58"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "louisiana-v-mississippi-1931",
+    "name": "Louisiana v. Mississippi (Albemarle Bend)",
+    "date": "1931-02-02",
+    "type": "court_case",
+    "summary": "Settled the Mississippi River boundary at Albemarle Bend, near Willow Point and the former Tullos Island.",
+    "verify": "The exact holding (accretion or avulsion); only the start of the opinion was read.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/282/458"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "louisiana-v-mississippi-1966",
+    "name": "Louisiana v. Mississippi (Deadman's Bend)",
+    "date": "1966-04-18",
+    "type": "court_case",
+    "summary": "Held that in Deadman's Bend of the Mississippi River 'at all times the live thalweg has been the true boundary,' and located it for 1952–1964.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/384/24"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "louisiana-v-mississippi-1984",
+    "name": "Louisiana v. Mississippi (oil well)",
+    "date": "1984-04-02",
+    "type": "court_case",
+    "summary": "Reaffirmed that the live thalweg of the Mississippi River is the boundary and moves with gradual erosion and accretion, in a dispute over the bottom hole of a well drilled directionally under the river.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/466/96"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "louisiana-v-mississippi-1995",
+    "name": "Louisiana v. Mississippi (Stack Island)",
+    "date": "1995-10-31",
+    "type": "court_case",
+    "summary": "Applied the 'island exception' to the thalweg rule: 'a boundary once established on one side of the island remains there, even though the main downstream navigation channel shifts to the island's other side.' The Stack Island area stayed in Mississippi.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/516/22"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-louisiana-1950",
+    "name": "United States v. Louisiana (1950)",
+    "date": "1950-06-05",
+    "type": "court_case",
+    "summary": "Following United States v. California (1947), held that the United States, not Louisiana, has paramount rights in the seabed off Louisiana's coast.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/339/699"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-louisiana-1969",
+    "name": "United States v. Louisiana (Louisiana Boundary Case)",
+    "date": "1969-03-03",
+    "type": "court_case",
+    "summary": "Held that Louisiana's coastline under the Submerged Lands Act is found using the definitions of the Convention on the Territorial Sea and the Contiguous Zone.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/394/11"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-louisiana-1975",
+    "name": "United States v. Louisiana (coastline decree)",
+    "date": "1975-06-16",
+    "type": "court_case",
+    "summary": "Supplemental decree fixing the coastline along Louisiana's whole coast, from which its 3-mile belt is measured. Ordered by the Court on March 17, 1975 (420 U.S. 529).",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/422/13",
+      "https://www.law.cornell.edu/supremecourt/text/420/529"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "us-v-louisiana-1981",
+    "name": "United States v. Louisiana (final decree)",
+    "date": "1981-06-22",
+    "type": "court_case",
+    "summary": "Final decree fixing a line 3 geographic miles seaward of the coastline, to 'remain in effect for all purposes relevant to the Submerged Lands Act' until superseded by a later decree or agreement.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/452/726"
     ],
     "reviewed": null
   }

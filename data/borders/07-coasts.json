@@ -452,17 +452,18 @@
         "segment_id": "LA-coast",
         "anchor": [-90.5, 29.1],
         "physical": { "type": "coast", "name": "Gulf of Mexico and the Mississippi River Delta" },
-        "agreements": ["louisiana-statehood-1812", "submerged-lands-act-1953", "us-v-louisiana-1960", "texas-v-louisiana-1973"],
+        "agreements": ["louisiana-statehood-1812", "submerged-lands-act-1953", "us-v-louisiana-1960", "us-v-louisiana-1950", "us-v-louisiana-1969", "us-v-louisiana-1975", "us-v-louisiana-1981"],
         "established": "1960-05-31",
         "summary": "In the marshy Mississippi Delta, it's hard even to say where the land ends. Louisiana's seaward boundary was argued over for decades because of offshore oil.",
         "points": [
           "The river has built the delta out into the Gulf over thousands of years, so the shoreline is marsh, bays and shifting islands.",
           "Offshore drilling began here in the 1940s. The first well out of sight of land was drilled off Louisiana in 1947.",
-          "Louisiana claimed 3 leagues, but in 1960 the Court held it to 3 miles. Later decrees fixed the line along the delta.",
+          "Louisiana argued that its 1812 statehood act, which took in 'all islands within three leagues of the coast,' gave it 3 leagues of sea. In 1960 the Court held it to 'no greater than three geographical miles.' Decrees in 1975 and 1981 fixed the coastline and the 3-mile line, which 'shall remain in effect … until and unless superseded.'",
           "Today Louisiana loses coastal land quickly, to sinking ground, rising seas and canals cut through the marsh."
         ],
+        "sources": ["https://www.law.cornell.edu/supremecourt/text/339/699", "https://www.law.cornell.edu/supremecourt/text/394/11", "https://www.law.cornell.edu/supremecourt/text/422/13", "https://www.law.cornell.edu/supremecourt/text/452/726", "https://en.wikisource.org/wiki/United_States_v._Louisiana_(363_U.S._1)"],
         "tags": ["seaward-boundary", "offshore-oil", "supreme-court", "geography", "industry"],
-        "verify": "The 1947 well (Kerr-McGee, Ship Shoal Block 32); whether the seaward line is now fixed despite land loss."
+        "verify": "The 1947 well (Kerr-McGee, Ship Shoal Block 32); sources for points 1 and 4."
       }
     ]
   },
