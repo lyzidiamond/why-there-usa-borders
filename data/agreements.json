@@ -156,7 +156,8 @@
     "type": "act",
     "summary": "Texas joined the Union and took over the Republic of Texas's border with the United States, which ran along the Sabine and Red rivers as defined in Adams–Onís.",
     "sources": [
-      "https://avalon.law.yale.edu/19th_century/texan01.asp"
+      "https://avalon.law.yale.edu/19th_century/texan01.asp",
+      "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg797.pdf"
     ],
     "reviewed": null
   },
@@ -168,7 +169,8 @@
     "summary": "A package of laws that admitted California as a free state, created the New Mexico and Utah territories, and paid Texas $10 million to give up its claims to the upper Rio Grande. The payment fixed Texas's western and northern borders.",
     "sources": [
       "https://www.archives.gov/milestone-documents/compromise-of-1850",
-      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/9/STATUTE-9-Pg453.pdf"
+      "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/9/STATUTE-9-Pg453.pdf",
+      "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg446.pdf"
     ],
     "reviewed": null
   },
@@ -276,7 +278,9 @@
     "date": "1907-11-16",
     "type": "act",
     "summary": "Combined Oklahoma Territory and Indian Territory into one state, which took over the Red River boundary with Texas.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-34/pdf/STATUTE-34-Pg267.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1808,11 +1812,15 @@
     "name": "Platte Purchase",
     "date": "1837-03-28",
     "type": "act",
-    "summary": "After treaties with the Ioway, Sac and Fox and others in 1836, Missouri's northwest corner was extended west to the Missouri River. A presidential proclamation completed the addition in 1837.",
-    "verify": "The dates of the 1836 treaties (the 1849 opinion names one of September 17, 1836 with the Iowas, Sacs and Foxes).",
+    "summary": "An act of June 7, 1836 extended Missouri's western boundary to the Missouri River once the Indian title was extinguished and Missouri assented. Four treaties in September–November 1836 ceded the land, Missouri assented on December 16, 1836, and President Van Buren's proclamation of March 28, 1837 put the act into effect.",
     "sources": [
       "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg34.pdf",
-      "https://www.law.cornell.edu/supremecourt/text/48/660"
+      "https://www.law.cornell.edu/supremecourt/text/48/660",
+      "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg802.pdf",
+      "https://www.govinfo.gov/content/pkg/STATUTE-7/pdf/STATUTE-7-Pg511.pdf",
+      "https://www.govinfo.gov/content/pkg/STATUTE-7/pdf/STATUTE-7-Pg516.pdf",
+      "https://www.govinfo.gov/content/pkg/STATUTE-7/pdf/STATUTE-7-Pg524.pdf",
+      "https://www.govinfo.gov/content/pkg/STATUTE-7/pdf/STATUTE-7-Pg527.pdf"
     ],
     "reviewed": null
   },
@@ -1834,7 +1842,8 @@
     "type": "act",
     "summary": "Organized Kansas and Nebraska territories, divided at 40° N, and repealed the Missouri Compromise's ban on slavery, leaving it to settlers to decide.",
     "sources": [
-      "https://avalon.law.yale.edu/19th_century/kanneb.asp"
+      "https://avalon.law.yale.edu/19th_century/kanneb.asp",
+      "https://www.govinfo.gov/content/pkg/STATUTE-10/pdf/STATUTE-10-Pg277.pdf"
     ],
     "reviewed": null
   },
@@ -1856,6 +1865,7 @@
     "type": "act",
     "summary": "Admitted Kansas as a free state, with its western line cut back from the Rockies to 25° west of Washington.",
     "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg126.pdf",
       "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/12/STATUTE-12-Pg126.pdf"
     ],
     "reviewed": null
@@ -1993,6 +2003,7 @@
     "type": "act",
     "summary": "Created Colorado as a rectangle: 37°–41° N, and 25°–32° west of Washington.",
     "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg172.pdf",
       "https://govtrackus.s3.amazonaws.com/legislink/pdf/stat/12/STATUTE-12-Pg172.pdf"
     ],
     "reviewed": null
@@ -2764,6 +2775,30 @@
     "summary": "Interpreted the 1943 compact: the line keeps the 1892 decree at Carter Lake and elsewhere follows the 'center line of the proposed stabilized channel of the Missouri river as established by the United States engineers' office, Omaha'.",
     "sources": [
       "https://www.law.cornell.edu/supremecourt/text/406/117"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "missouri-v-kansas-1909",
+    "name": "Missouri v. Kansas",
+    "date": "1909-03-22",
+    "type": "court_case",
+    "summary": "Held that the 1836 act made the Missouri River the boundary down to a point 'in the middle of the Missouri opposite the middle of the mouth of the Kaw,' and decided for Kansas in a dispute over land near Kansas City.",
+    "verify": "The size of the land at issue (about 400 acres, from the report) and that it was an island.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/213/78"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "kansas-v-missouri-1944",
+    "name": "Kansas v. Missouri",
+    "date": "1944-05-08",
+    "type": "court_case",
+    "summary": "Kept the disputed land at Forbes Bend, between Doniphan County, Kansas and Holt County, Missouri, in Missouri, finding no sudden (avulsive) change in the river's channel. The states had settled their other differences along the river while the suit was pending.",
+    "verify": "The size of the Forbes Bend land (about 2,000 acres, from the report).",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/322/213"
     ],
     "reviewed": null
   }

@@ -50,33 +50,37 @@
         "segment_id": "KS-MO-meridian",
         "anchor": [-94.615, 38.0],
         "physical": { "type": "meridian", "name": "Missouri's western meridian (through the mouth of the Kansas River)" },
-        "agreements": ["missouri-statehood-1821", "kansas-nebraska-act-1854", "missouri-compromise-1820"],
+        "agreements": ["missouri-statehood-1821", "kansas-nebraska-act-1854", "missouri-compromise-1820", "kansas-statehood-1861"],
         "established": "1821-08-10",
         "summary": "Missouri's 1820 western line, a meridian through the mouth of the Kansas River, became the front line of 'Bleeding Kansas' in the fight over slavery.",
         "points": [
-          "Missouri's boundary was a meridian through the point where the Kansas River meets the Missouri.",
+          "Missouri's 1820 act set its western line on 'a meridian line passing through the middle of the mouth of the Kansas river, where the same empties into the Missouri river.'",
           "The 1854 Kansas–Nebraska Act let settlers vote on slavery. Proslavery Missourians, the 'Border Ruffians', crossed the line to vote in the 1855 Kansas elections.",
           "Raids went both ways. The worst was Quantrill's raid on Lawrence, Kansas in 1863.",
           "In 1863 the Union army's General Order No. 11 emptied several Missouri counties along the line."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg545.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg126.pdf"],
         "tags": ["slavery", "civil-war", "graticule"],
-        "verify": ""
+        "verify": "The Border Ruffians and the 1855 elections, Quantrill's raid (1863) and General Order No. 11 (1863) are from memory; they're not in the boundary documents. Who surveyed the meridian, and when (from memory: 1823)."
       },
       {
         "segment_id": "KS-MO-missouri-river",
         "anchor": [-94.95, 39.55],
         "physical": { "type": "river", "name": "Missouri River (Platte Purchase)" },
-        "agreements": ["platte-purchase-1837", "kansas-statehood-1861"],
+        "agreements": ["platte-purchase-1837", "kansas-statehood-1861", "missouri-v-kansas-1909", "kansas-v-missouri-1944"],
         "established": "1837-03-28",
         "summary": "North of Kansas City, Missouri reaches west to the Missouri River because of the Platte Purchase, which took the area from Native nations in 1836–37.",
         "points": [
           "Missouri's original line ran straight north from the mouth of the Kansas River.",
-          "The triangle between that line and the Missouri River had been promised to the Ioway, Sac and Fox and other nations.",
-          "Missouri lobbied for it, and treaties in 1836 led to its being added to the state in 1837.",
-          "The addition, about 3,100 square miles, was settled mostly by slaveholders, which added to Missouri's pro-slavery majority near the Kansas line."
+          "The triangle between that line and the Missouri River had been promised to the Ioway, Sac and Fox and other nations. They gave up their claims to it in four treaties in 1836.",
+          "Missouri's legislature asked Congress for it in 1831, wanting 'some visible boundary and natural barrier between the Indians and the whites.' In one of the 1836 treaties, the Ioway and the Sac and Fox agreed that the extension 'would have a happy effect, by presenting a natural boundary between the whites and Indians.'",
+          "Congress passed the act on June 7, 1836. Missouri assented that December, and Van Buren's proclamation of March 28, 1837 put it into effect.",
+          "The addition, about 3,100 square miles, was settled mostly by slaveholders, which added to Missouri's pro-slavery majority near the Kansas line.",
+          "In 1909 the Supreme Court held that the river is the boundary, moving as it slowly shifts, down to a point 'opposite the middle of the mouth of the Kaw.' In 1944 it kept about 2,000 acres at Forbes Bend in Missouri, finding no sudden change in the channel."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg34.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-7/pdf/STATUTE-7-Pg511.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg802.pdf", "https://www.law.cornell.edu/supremecourt/text/213/78", "https://www.law.cornell.edu/supremecourt/text/322/213"],
         "tags": ["river", "indian-removal", "slavery"],
-        "verify": "The size of the Platte Purchase (about 3,149 sq mi); the treaties and dates."
+        "verify": "The size of the Platte Purchase (about 3,100 or 3,149 sq mi?) and that it was settled mostly by slaveholders: both from memory, not in the documents."
       }
     ]
   },
@@ -88,17 +92,21 @@
         "segment_id": "KS-NE",
         "anchor": [-98.5, 40.0],
         "physical": { "type": "parallel", "name": "40th parallel north" },
-        "agreements": ["kansas-nebraska-act-1854"],
+        "agreements": ["kansas-nebraska-act-1854", "kansas-statehood-1861", "nebraska-statehood-1867"],
         "established": "1854-05-30",
         "summary": "The Kansas–Nebraska Act split the land west of Missouri along the 40th parallel, creating two territories that would decide the slavery question for themselves.",
         "points": [
           "The 1854 act repealed the Missouri Compromise's ban on slavery north of 36°30′ and left the question to settlers ('popular sovereignty').",
           "Splitting the land at 40° was widely understood to set up Kansas as a possible slave state and Nebraska as a free one.",
+          "In the 1854 House debate, Mr. English, a member of the Committee on Territories, called Kansas 'the lower and more southern of the two Territories, and the one in which slavery will exist, if it exist in either.'",
+          "In 1859, delegates from the part of Nebraska south of the Platte River asked Kansas's Wyandotte convention to make the Platte its northern line. The convention kept 40°.",
+          "In the debate, one delegate said 'the Republicans of Kansas stand as a unit to oppose this measure,' because of 'the treatment we have received from this Democratic party.' Another, Blunt, argued that the Platte country's river towns would hold 'the preponderance of political power.' The Nebraska delegates said their people were 'unmistakably Republican.'",
           "The 40th parallel was later used as the baseline of the public land survey for Kansas and Nebraska, with the 6th Principal Meridian starting on it.",
           "The fight over Kansas helped lead to the founding of the Republican Party and to the Civil War."
         ],
+        "sources": ["https://avalon.law.yale.edu/19th_century/kanneb.asp", "https://archive.org/details/sim_united-states-congress-congressional-globe_1854-02-01_28_19", "https://archive.org/details/kansasconstituti00kans", "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg126.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-13/pdf/STATUTE-13-Pg47.pdf"],
         "tags": ["slavery", "graticule", "surveying", "civil-war"],
-        "verify": "That the 6th Principal Meridian's initial point is on the 40th parallel (1856)."
+        "verify": "That the 6th Principal Meridian's initial point is on the 40th parallel (1856); no primary source found yet. 'Widely understood' is from memory; the English quote is the only documented statement found."
       }
     ]
   },
@@ -110,15 +118,17 @@
         "segment_id": "KS-OK",
         "anchor": [-98.0, 37.0],
         "physical": { "type": "parallel", "name": "37th parallel north" },
-        "agreements": ["kansas-nebraska-act-1854", "kansas-statehood-1861"],
+        "agreements": ["kansas-nebraska-act-1854", "kansas-statehood-1861", "compromise-1850", "texas-annexation-1845"],
         "established": "1854-05-30",
         "summary": "Kansas's southern line at 37° separated it from Indian Territory. It was chosen to follow the northern edge of the Cherokee lands.",
         "points": [
           "The Kansas–Nebraska Act set Kansas Territory's southern edge at 37°.",
+          "Texas once claimed part of today's Kansas. Its 1845 annexation resolution barred slavery in any state formed from Texas 'north of said Missouri compromise line' (36°30′). In 1850 Texas accepted a northern boundary at 36°30′ and gave up 'all her claim to territory exterior' to it. Kansas's line was later set at 37°, leaving a half-degree strip that became the Oklahoma panhandle.",
           "South of the line was the Cherokee Outlet, a hunting corridor promised to the Cherokee.",
           "A survey error left a thin 'Cherokee Strip' inside Kansas, which led to disputes and later land sales.",
           "In 1893 the Cherokee Outlet land run, just south of the line, was the largest of Oklahoma's land runs."
         ],
+        "sources": ["https://www.govinfo.gov/content/pkg/STATUTE-5/pdf/STATUTE-5-Pg797.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-9/pdf/STATUTE-9-Pg446.pdf", "https://publications.newberry.org/ahcb/documents/KS_Consolidated_Chronology.htm"],
         "tags": ["graticule", "indian-removal", "survey-error"],
         "verify": "The thin 'Cherokee Strip' in Kansas (about 2.5 mi) and how it arose."
       }
@@ -428,16 +438,17 @@
         "established": "1861-01-29",
         "summary": "Kansas Territory once reached the Rockies, and Denver began as a Kansas town. When Kansas became a state in 1861, it was cut back to this meridian.",
         "points": [
-          "Kansas Territory (1854) reached west to the Continental Divide.",
+          "Kansas Territory (1854) reached west to 'the summit of the Rocky Mountains,' the eastern edge of Utah Territory.",
           "Denver was founded in 1858 in what was then Arapahoe County, Kansas Territory.",
           "Kansas chose this line itself, at its 1859 constitutional convention. A delegate said it followed a sandy divide where no one who wanted to be in Kansas would be cut off.",
           "Some delegates wanted to keep everything out to the Rockies. Another argued that the gold miners had different needs and could end up controlling the state.",
+          "That delegate, McDowell, said a new territory for the mining region was 'a proposition emanating from those people who desire it, and received favorably at Washington,' and that he did not 'propose to embrace that population within our boundaries.'",
           "When Kansas was admitted in January 1861, its western line was set at 25° west of Washington.",
           "A month later, Congress organized Colorado Territory west of the line."
         ],
-        "sources": ["https://archive.org/details/kansasconstituti00kans", "https://www.kshs.org/p/kansas-historical-quarterly-kansas-territory-and-its-boundary-question/13180"],
+        "sources": ["https://archive.org/details/kansasconstituti00kans", "https://www.kshs.org/p/kansas-historical-quarterly-kansas-territory-and-its-boundary-question/13180", "https://publications.newberry.org/ahcb/documents/KS_Consolidated_Chronology.htm"],
         "tags": ["graticule", "gold-rush", "slavery"],
-        "verify": "That Denver was in Arapahoe County when it was founded."
+        "verify": "Denver's founding date (1858, from memory). The Newberry atlas has Arapahoe County, Kansas Territory, created Aug. 25, 1855, so Denver's site was in it in 1858."
       }
     ]
   },

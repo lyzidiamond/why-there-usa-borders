@@ -782,5 +782,25 @@
     "text": "Terminating this line at the Des Moines River, at which point the Des Moines River becomes Iowa's southern border down to the Mississippi River, made sense because it prevented Missouri from having an \"island\" of jurisdiction separated from the state by a rather wide river. Hence the nib in Iowa's southeast corner. It is also a historic nib, known as the Half-Breed Tract. (Over the years, this region between the juncture of the Des Moines and Mississippi rivers had come into the possession of mixed-race offspring of Indians and whites.)",
     "segments": [],
     "agreements": []
+  },
+  {
+    "id": "stein-ks-north-platte",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "104",
+    "text": "Those Nebraskans who did not oppose slavery tended to live in the southern end of the territory below the Platte River. Because of this, a movement commenced in Kansas among its pro-slavery citizens to make the Platte River the northern border of Kansas. The added population this border would bring into Kansas would have given the pro-slavery faction the majority it needed under 'popular sovereignty.'",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-ks-east-first-border",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "103",
+    "text": "When Congress created Missouri in 1821, the future state of Kansas acquired its first border. This eastern boundary of Kansas is the Missouri River down to its confluence with the Kansas River, at what is today the site of Kansas City. From this point the border continues in a straight line due south to the southern end of the state.",
+    "segments": [
+      "KS-MO-meridian"
+    ],
+    "agreements": [
+      "missouri-statehood-1821"
+    ]
   }
 ]
