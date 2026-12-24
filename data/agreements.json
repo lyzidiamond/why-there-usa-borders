@@ -95,8 +95,11 @@
     "date": "1863-06-20",
     "type": "act",
     "summary": "Unionist counties in northwestern Virginia broke away from the Confederate state. A 'Restored Government' of Virginia approved the split, and Congress admitted West Virginia as a state.",
-    "sources": [],
-    "reviewed": null
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg633.pdf"
+    ],
+    "reviewed": null,
+    "verify": "The act is dated December 31, 1862; June 20, 1863 is when statehood took effect."
   },
   {
     "id": "virginia-v-west-virginia-1871",
@@ -1087,7 +1090,8 @@
     "summary": "Virginia gave the United States its claims northwest of the Ohio River, keeping the river itself. The land became the Northwest Territory.",
     "sources": [
       "https://www.law.cornell.edu/supremecourt/text/500/380",
-      "https://www.law.cornell.edu/supremecourt/text/18/374"
+      "https://www.law.cornell.edu/supremecourt/text/18/374",
+      "https://www.law.cornell.edu/supremecourt/text/444/335"
     ],
     "reviewed": null
   },
@@ -1140,9 +1144,11 @@
     "name": "Walker Line",
     "date": "1780",
     "type": "survey",
-    "summary": "Thomas Walker's 1779–80 extension of 36°30′ to the west. It drifted north and became the Kentucky–Tennessee line east of the Tennessee River.",
-    "verify": "The amount of drift.",
-    "sources": [],
+    "summary": "Thomas Walker's 1779–80 survey for Virginia, ordered to run due west on 36°30′. It ran north of the parallel and became the Kentucky–Tennessee line east of the Tennessee River. North Carolina's commissioners ran a separate line, and Walker's party skipped about 109 miles between the Clear Fork and the Cumberland River.",
+    "verify": "The cause of the drift (no primary source found).",
+    "sources": [
+      "https://archive.org/details/statutesatlargeb09virg"
+    ],
     "reviewed": null
   },
   {
@@ -1150,9 +1156,10 @@
     "name": "Virginia v. Tennessee",
     "date": "1893-04-03",
     "type": "court_case",
-    "summary": "Upheld the boundary line agreed to in 1803, even though it doesn't follow 36°30′.",
-    "verify": "The case caption (Virginia v. Tennessee, 148 U.S. 503) and holding.",
-    "sources": [],
+    "summary": "Upheld the Virginia–Tennessee line agreed by commissioners on December 8, 1802 and ratified by both states in 1803, a due-west line 'equally distant' from Walker's and Henderson's lines, as re-marked in 1859.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/148/503"
+    ],
     "reviewed": null
   },
   {
@@ -1160,9 +1167,12 @@
     "name": "Kentucky–Tennessee boundary settlement",
     "date": "1820-02-02",
     "type": "compact",
-    "summary": "Kentucky accepted the Walker Line east of the Tennessee River, and the two states used the true 36°30′ west of the river.",
-    "verify": "The date and terms.",
-    "sources": [],
+    "summary": "Signed at Frankfort on February 2, 1820; Congress consented on May 12, 1820. Kentucky accepted Walker's line 'as the same is reputed, understood, and acted upon' from its southeast corner to the Tennessee River, then the river up to Alexander and Munsell's line, then that line to the Mississippi 'near to and below New Madrid.'",
+    "verify": "Articles 2–10 (land titles) not read.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg609.pdf",
+      "https://archive.org/details/reportofcommissi00joi"
+    ],
     "reviewed": null
   },
   {
@@ -1171,7 +1181,9 @@
     "date": "1818-10-19",
     "type": "treaty",
     "summary": "Andrew Jackson and Isaac Shelby negotiated the Chickasaw cession of land between the Tennessee and Mississippi rivers, now western Kentucky and western Tennessee.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-7/pdf/STATUTE-7-Pg192.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -1329,11 +1341,12 @@
   {
     "id": "ohio-v-kentucky-1980",
     "name": "Ohio v. Kentucky",
-    "date": "1980-03-03",
+    "date": "1980-01-21",
     "type": "court_case",
     "summary": "Held that the Ohio–Kentucky boundary is the low-water mark on the Ohio River's north shore as it was in 1792, not the modern one.",
-    "verify": "The date and holding.",
-    "sources": [],
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/444/335"
+    ],
     "reviewed": null
   },
   {
@@ -1557,9 +1570,11 @@
     "name": "Missouri v. Kentucky",
     "date": "1871",
     "type": "court_case",
-    "summary": "Held that Wolf Island in the Mississippi belongs to Kentucky.",
-    "verify": "The date and holding.",
-    "sources": [],
+    "summary": "Held that Wolf Island in the Mississippi, about 20 miles below the mouth of the Ohio, belongs to Kentucky. The Court traced the mid-river line to the 1763 treaty, which Kentucky inherited from Virginia in 1792.",
+    "verify": "Exact decision day (December Term 1870).",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/78/395"
+    ],
     "reviewed": null
   },
   {
@@ -2799,6 +2814,98 @@
     "verify": "The size of the Forbes Bend land (about 2,000 acres, from the report).",
     "sources": [
       "https://www.law.cornell.edu/supremecourt/text/322/213"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "kentucky-county-1776",
+    "name": "Virginia act creating Kentucky County",
+    "date": "1776-12-31",
+    "type": "act",
+    "summary": "Divided Fincastle County into three counties, effective after December 31, 1776. Kentucky County was the land south and west of a line from the mouth of the Great Sandy up 'the main or north easterly branch thereof' to 'the Great Laurel Ridge or Cumberland Mountain,' then southwest along the mountain to the North Carolina line.",
+    "verify": "Date: the act takes effect 'from and after the last day of December next.'",
+    "sources": [
+      "https://archive.org/details/statutesatlargeb09virg"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "virginia-kentucky-compact-1789",
+    "name": "Virginia act for the separation of Kentucky",
+    "date": "1789-12-18",
+    "type": "compact",
+    "summary": "Virginia's terms for Kentucky statehood. The boundary 'shall remain the same as at present separates the district from the residue of this Commonwealth.'",
+    "sources": [
+      "https://archive.org/details/statutesatlargeb13virg"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "ky-va-boundary-1799",
+    "name": "Kentucky–Virginia boundary agreement",
+    "date": "1799-10-14",
+    "type": "compact",
+    "summary": "Commissioners from both states fixed the line: the top of Cumberland Mountain from near the Cumberland Gap northeast to Russell Fork, then a straight line north 45° east to the Tug Fork ('the north-eastwardly branch' of Sandy), then down it and the Big Sandy to the Ohio. They acted because 'doubts have heretofore prevailed which of the main branches of Sandy' the 1776 act meant. Kentucky ratified it on December 12, 1799 and Virginia on January 13, 1800.",
+    "sources": [
+      "https://archive.org/details/LittellsStatutesVol2",
+      "https://archive.org/details/statutesatlargeo02virg"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "virginia-walker-line-act-1791",
+    "name": "Virginia act adopting Walker's line",
+    "date": "1791-12-07",
+    "type": "act",
+    "summary": "Declared 'the line commonly called and known by the name of Walker's line' the southern boundary of Virginia.",
+    "sources": [
+      "https://archive.org/details/statutesatlargeb13virg"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "alexander-munsell-survey-1819",
+    "name": "Alexander and Munsell survey",
+    "date": "1819",
+    "type": "survey",
+    "summary": "Kentucky's survey of a line 'intended, and believed to be, on the parallel of 36° 30′' from the Tennessee River to the Mississippi. It started about 600 feet south of the parallel, ran about 3,000 feet north of it near Reelfoot Lake, and left the lake unmarked. The 1820 compact adopted it as the boundary.",
+    "verify": "First names (not in the documents read); exact months.",
+    "sources": [
+      "https://archive.org/details/reportofcommissi00joi"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "ky-tn-survey-1859",
+    "name": "Kentucky–Tennessee boundary resurvey",
+    "date": "1859",
+    "type": "survey",
+    "summary": "A joint commission re-ran the whole Kentucky–Tennessee line from the Mississippi to the Cumberland Gap, following Walker's line 'as the same is reputed, understood, and acted upon,' and marked it across Reelfoot Lake for the first time.",
+    "verify": "The report date (November 11, 1859) and the 1860 confirmation dates (Kentucky February 28, Tennessee March 21) are from Garrett's 1884 history, not the acts.",
+    "sources": [
+      "https://archive.org/details/reportofcommissi00joi"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "ohio-v-kentucky-1973",
+    "name": "Ohio v. Kentucky (1973)",
+    "date": "1973-03-05",
+    "type": "court_case",
+    "summary": "Refused Ohio's claim to the middle of the Ohio River: 'Ohio's long acquiescence in the location of the Ohio-Kentucky line at the northern edge of the Ohio River bars Ohio's present claim.'",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/410/641"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "ohio-v-kentucky-1985",
+    "name": "Ohio v. Kentucky decree",
+    "date": "1985-04-15",
+    "type": "court_case",
+    "summary": "Fixed the Ohio–Kentucky line 'as geodetically described in Joint Exhibit 30' to the Special Master's report, and gave both states concurrent jurisdiction over the Ohio River.",
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/471/153"
     ],
     "reviewed": null
   }

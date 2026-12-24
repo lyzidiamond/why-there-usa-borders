@@ -7,7 +7,7 @@
         "segment_id": "KY-OH",
         "anchor": [-83.7, 38.7],
         "physical": { "type": "river", "name": "Ohio River (1792 low-water mark on the north shore)" },
-        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "kentucky-statehood-1792", "ohio-v-kentucky-1980"],
+        "agreements": ["virginia-cession-1784", "northwest-ordinance-1787", "kentucky-statehood-1792", "ohio-v-kentucky-1980", "ohio-v-kentucky-1973", "ohio-v-kentucky-1985"],
         "established": "1792-06-01",
         "summary": "Virginia kept the Ohio River when it gave up the land north of it, and Kentucky inherited the river. The line is the river's north bank as it was in 1792.",
         "points": [
@@ -15,12 +15,13 @@
           "Virginia's 1784 cession gave up the land northwest of the Ohio River, but not the river itself.",
           "Kentucky separated from Virginia in 1792 with the whole river inside its borders.",
           "The river was the line between slave and free states. Cincinnati, across from Kentucky, was a major Underground Railroad crossing.",
-          "In Ohio v. Kentucky (1980), the Supreme Court held that the boundary is the low-water mark on the north shore as it was in 1792, not where it is now after dams raised the water."
+          "In Ohio v. Kentucky (1980), the Supreme Court held that the boundary is the low-water mark on the north shore as it was in 1792, not where it is now after dams raised the water.",
+          "In 1973 the Court had refused Ohio's claim to the middle of the river, because of 'Ohio's long acquiescence in the location of the Ohio-Kentucky line at the northern edge.' A 1985 decree fixed the surveyed line and gave both states concurrent jurisdiction over the river."
         ],
         "commentary": "",
-        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.law.cornell.edu/supremecourt/text/500/380"],
+        "sources": ["https://avalon.law.yale.edu/18th_century/nworder.asp", "https://www.law.cornell.edu/supremecourt/text/500/380", "https://www.law.cornell.edu/supremecourt/text/444/335", "https://www.law.cornell.edu/supremecourt/text/410/641", "https://www.law.cornell.edu/supremecourt/text/471/153"],
         "tags": ["river", "slavery", "supreme-court"],
-        "verify": "The 1980 holding (the 1792 low-water mark)."
+        "verify": "The Cincinnati and Underground Railroad point is from memory."
       }
     ]
   },
@@ -539,10 +540,12 @@
           "The Mississippi became the line when the Louisiana Purchase and Missouri statehood brought in the land to the west.",
           "Where 36°30′ crosses the New Madrid Bend twice, it leaves the Kentucky Bend, reachable by land only through Tennessee.",
           "The 1811–12 New Madrid earthquakes changed this stretch of the river.",
-          "In Missouri v. Kentucky (1871), the Supreme Court ruled that Wolf Island belongs to Kentucky, although the channel had moved."
+          "In Missouri v. Kentucky (1871), the Supreme Court ruled that Wolf Island, about 20 miles below the mouth of the Ohio, belongs to Kentucky: 'the State of Missouri has no just claim to the possession of Wolf Island.'",
+          "The Court traced the mid-river line to the 1763 treaty: Kentucky 'succeeded, in 1792, to the ancient right and possession of Virginia, which extended, by virtue of these treaties, to the middle of the bed of the Mississippi River.'"
         ],
+        "sources": ["https://www.law.cornell.edu/supremecourt/text/78/395"],
         "tags": ["river", "supreme-court", "geography"],
-        "verify": "The holding in the 1871 Wolf Island case."
+        "verify": "The exact decision day of Missouri v. Kentucky (December Term 1870). The New Madrid earthquake point is from memory. Our earlier 'although the channel had moved' isn't in the opinion."
       }
     ]
   },

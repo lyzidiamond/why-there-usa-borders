@@ -330,18 +330,20 @@
         "segment_id": "KY-WV",
         "anchor": [-82.4, 37.85],
         "physical": { "type": "river", "name": "Big Sandy River and Tug Fork" },
-        "agreements": ["kentucky-statehood-1792", "west-virginia-statehood-1863"],
+        "agreements": ["kentucky-statehood-1792", "west-virginia-statehood-1863", "kentucky-county-1776", "virginia-kentucky-compact-1789", "ky-va-boundary-1799"],
         "established": "1792-06-01",
-        "summary": "When Virginia let Kentucky go in 1792, the Big Sandy and Tug Fork became the line. Later the river was home to the Hatfield–McCoy feud.",
+        "summary": "The Big Sandy and its northeastern branch, the Tug Fork, had been Kentucky County's edge since 1776. Kentucky and Virginia settled which branch was meant in 1799, and West Virginia inherited the Virginia side in 1863. Later the river was home to the Hatfield–McCoy feud.",
         "points": [
-          "In 1776 Virginia created Kentucky County, with the Big Sandy as its eastern edge.",
-          "Virginia's 1789 act allowing Kentucky's separation kept the old county boundaries, and Kentucky became a state in 1792.",
-          "When West Virginia split from Virginia in 1863, it got the land on the other side.",
+          "Virginia's 1776 act began Kentucky County's line 'on the Ohio, at the mouth of Great Sandy creek, and running up the same and the main or north easterly branch thereof.'",
+          "Virginia's 1789 act said the boundary 'shall remain the same as at present separates the district from the residue of this Commonwealth.' Kentucky became a state in 1792.",
+          "In 1799 commissioners from both states wrote that 'doubts have heretofore prevailed which of the main branches of Sandy' the 1776 act meant. They chose 'the north-eastwardly branch' (the Tug Fork), 'and down main Sandy to its confluence with the Ohio.'",
+          "When West Virginia split from Virginia in 1863, it got the land on the other side. The 1862 act defined the new state only by its list of counties.",
           "From the 1860s to the 1890s the Hatfields (West Virginia) and McCoys (Kentucky) feuded across the Tug Fork.",
           "Coal mining and railroads later developed both sides of the valley."
         ],
+        "sources": ["https://archive.org/details/statutesatlargeb09virg", "https://archive.org/details/statutesatlargeb13virg", "https://archive.org/details/statutesatlargeo02virg", "https://archive.org/details/LittellsStatutesVol2", "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg633.pdf"],
         "tags": ["river", "civil-war", "industry"],
-        "verify": "That Kentucky County's eastern edge was the Big Sandy (1776)."
+        "verify": "The Hatfield–McCoy dates and the coal and railroad point are from memory."
       }
     ]
   },
@@ -352,18 +354,19 @@
       {
         "segment_id": "KY-VA",
         "anchor": [-82.7, 37.05],
-        "physical": { "type": "ridge", "name": "Cumberland Mountain and Pine Mountain ridgelines" },
-        "agreements": ["kentucky-statehood-1792"],
+        "physical": { "type": "ridge", "name": "Crest of Cumberland Mountain, then a straight line N45°E to the Tug Fork" },
+        "agreements": ["kentucky-statehood-1792", "kentucky-county-1776", "virginia-kentucky-compact-1789", "ky-va-boundary-1799"],
         "established": "1792-06-01",
-        "summary": "Kentucky was separated from Virginia along the crest of the Cumberland Mountains, the ridge settlers crossed at the Cumberland Gap.",
+        "summary": "Kentucky's line with Virginia follows the top of Cumberland Mountain northeast from the Cumberland Gap to Russell Fork, then a straight line to the Tug Fork. Commissioners from both states agreed on it in 1799.",
         "points": [
-          "Virginia's Kentucky County (1776) was bounded on the southeast by the Cumberland Mountains.",
-          "The 1789 separation act kept that line when Kentucky became a state in 1792.",
+          "Virginia's 1776 act creating Kentucky County ran its line up the Big Sandy to 'the Great Laurel Ridge or Cumberland Mountain, thence south westerly along the said mountain to the line of North Carolina.'",
+          "Virginia's 1789 separation act said the boundary 'shall remain the same as at present separates the district from the residue of this Commonwealth.' Kentucky became a state in 1792.",
           "Daniel Boone's Wilderness Road (1775) crossed the ridge at the Cumberland Gap, near where Kentucky, Virginia and Tennessee meet.",
-          "Joint commissions surveyed the ridge line in the early 1800s."
+          "On October 14, 1799, commissioners from both states agreed on the line: 'along the top or highest part of the said Cumberland mountain' to Russell Fork, 'thence with a line to be run north forty-five degrees east' to the Tug Fork. Kentucky ratified it on December 12, 1799 and Virginia on January 13, 1800."
         ],
+        "sources": ["https://archive.org/details/statutesatlargeb09virg", "https://archive.org/details/statutesatlargeb13virg", "https://archive.org/details/statutesatlargeo02virg", "https://archive.org/details/LittellsStatutesVol2"],
         "tags": ["mountains", "geography"],
-        "verify": "Which ridges the line actually follows (Cumberland Mountain vs. Pine Mountain); when it was surveyed."
+        "verify": "The 1799 text says only 'Cumberland mountain'; whether maps now call its northeast end Pine Mountain is from memory (check a topo map). Boone and the Wilderness Road (1775) are from memory."
       }
     ]
   },
@@ -404,12 +407,13 @@
         "points": [
           "Thomas Walker (Virginia) and Richard Henderson (North Carolina) were sent to extend 36°30′ west.",
           "Their astronomical readings disagreed, and they ended up running two lines a couple of miles apart.",
-          "Virginia and Tennessee settled on a compromise line in 1803.",
+          "In 1802 commissioners from Virginia and Tennessee, 'not uniting, from the general result of their astronomical observations,' agreed 'to run a due west line equally distant from both' lines. Both states ratified it in 1803.",
           "The city of Bristol is split down State Street, with one half in Tennessee and the other in Virginia.",
-          "In Tennessee v. Virginia (1893), the Supreme Court confirmed the 1803 line even though it isn't on the true parallel."
+          "In 1856 Virginia asked for the line to be re-marked, saying it had become 'indistinct, uncertain, and to some extent unknown.' It was re-marked in 1859. In Virginia v. Tennessee (1893), the Supreme Court upheld the 1802 line as the true boundary."
         ],
+        "sources": ["https://www.law.cornell.edu/supremecourt/text/148/503", "https://archive.org/details/historyofsouthca00garr"],
         "tags": ["graticule", "surveying", "survey-error", "boundary-dispute", "supreme-court"],
-        "verify": "The distance between the Walker and Henderson lines; the 1803 compromise; the holding of Tennessee v. Virginia (1893)."
+        "verify": "The distance between the Walker and Henderson lines (Garrett's 1884 history says the compromise line is 'about one mile from each'). That the 1893 line 'isn't on the true parallel' is from memory. The Bristol point is from memory."
       }
     ]
   },
@@ -422,48 +426,54 @@
         "segment_id": "KY-TN-walker-line",
         "anchor": [-86.0, 36.63],
         "physical": { "type": "survey_line", "name": "Walker Line (intended 36°30′, drifting north)" },
-        "agreements": ["walker-line-1780", "ky-tn-compact-1820"],
+        "agreements": ["walker-line-1780", "ky-tn-compact-1820", "virginia-walker-line-act-1791", "ky-tn-survey-1859"],
         "established": "1780",
-        "summary": "Thomas Walker's 1779–80 survey was supposed to follow 36°30′, but it drifted north. By the time it reached the Tennessee River it was miles off. Tennessee kept the extra land.",
+        "summary": "Thomas Walker's 1779–80 survey for Virginia was supposed to follow 36°30′, but it ran north of it: by more than five miles at Cumberland Mountain and more than eight at the Cumberland River. In 1820 Kentucky accepted Walker's line 'as the same is reputed, understood, and acted upon,' so Tennessee kept the strip.",
         "points": [
           "Walker's line was meant to be the Virginia–North Carolina boundary, later Kentucky–Tennessee, at 36°30′.",
-          "Errors added up as the survey went west, and the line ended up north of the true parallel.",
+          "Virginia's 1778 act told the commissioners to run due west on 36°30′, 'correcting the said course at due intervals by astronomical observations.' North Carolina's commissioners disagreed about the latitude and ran their own line, 'protesting against our line.'",
+          "Walker's party did not run the line continuously. They stopped at the Clear Fork in November 1779, went by water to a point 'one hundred and nine miles West of the Clear fork,' and began again on the Cumberland River on February 25, 1780.",
+          "Later surveyors found the line at 36°34′53″ at Cumberland Mountain, 'more than five and a half miles north of the latitudinal line.' The documents read give no cause for the difference.",
+          "Virginia declared 'the line commonly called and known by the name of Walker's line' its southern boundary on December 7, 1791.",
           "Kentucky protested, but Tennessee had already issued land grants under the Walker line.",
-          "In the 1820 settlement, Kentucky accepted the Walker line east of the Tennessee River."
+          "Under a compact signed at Frankfort on February 2, 1820, Kentucky accepted Walker's line 'from the southeastern corner of Kentucky to the Tennessee river.' Congress consented on May 12, 1820. A joint commission re-ran and marked the whole line in 1859."
         ],
+        "sources": ["https://archive.org/details/statutesatlargeb09virg", "https://archive.org/details/statutesatlargeb13virg", "https://archive.org/details/reportofcommissi00joi", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg609.pdf"],
         "tags": ["graticule", "survey-error", "surveying", "boundary-dispute"],
-        "verify": "How far north the Walker line is at the Tennessee River (about 10–12 mi?); the 1820 compact."
+        "verify": "How far north the line is at the Tennessee River (about 12 mi, per Garrett's 1884 history; the 1860 report gives figures only at Cumberland Mountain and the Cumberland River). 'Tennessee had already issued land grants' has no source; the 1820 compact's land-title articles (2–10) haven't been read. Secondary sources disagree on the cause of the drift (magnetic variation, or accommodating landowners)."
       },
       {
         "segment_id": "KY-TN-tennessee-river",
         "anchor": [-88.0, 36.62],
-        "physical": { "type": "mixed", "name": "Tennessee River and connecting lines (now under Kentucky Lake)" },
+        "physical": { "type": "mixed", "name": "Tennessee River (now under Kentucky Lake)" },
         "agreements": ["ky-tn-compact-1820"],
         "established": "1820",
-        "summary": "The small jog where the drifted Walker Line meets the true 36°30′ used west of the Tennessee River.",
+        "summary": "Where Walker's line meets the Tennessee River, the 1820 compact runs the boundary up the river to where Alexander and Munsell's 1819 line, intended to be 36°30′, leaves it.",
         "points": [
-          "The 1820 agreement used two different lines, the Walker Line to the east and 36°30′ to the west, so a connector was needed at the river.",
-          "The connector follows the Tennessee River for a short distance, then runs along surveyed lines.",
+          "The 1820 compact uses Walker's line east of the Tennessee River and Alexander and Munsell's line west of it. Walker's line reaches the river north of where the other line leaves it, and the compact runs the boundary between them along the river: 'thence up the said river to the point where the line of Alexander and Munsell, run by them the last year, would leave said river.'",
           "Since the 1940s the area has been under Kentucky Lake, a TVA reservoir."
         ],
+        "sources": ["https://archive.org/details/reportofcommissi00joi"],
         "tags": ["surveying", "river"],
-        "verify": "Exactly how the connector runs (along the river, then a short line west, then south?)."
+        "verify": "Distance along the river (about 17 mi, per Garrett's 1884 history). Kentucky Lake (1940s) is from memory."
       },
       {
         "segment_id": "KY-TN-mississippi-section",
         "anchor": [-88.8, 36.5],
         "physical": { "type": "parallel", "name": "36°30′ north (Alexander–Munsell survey) and the Kentucky Bend" },
-        "agreements": ["jackson-purchase-1818", "ky-tn-compact-1820"],
+        "agreements": ["jackson-purchase-1818", "ky-tn-compact-1820", "alexander-munsell-survey-1819", "ky-tn-survey-1859"],
         "established": "1820",
-        "summary": "West of the Tennessee River the line follows the true 36°30′, surveyed after the 1818 Jackson Purchase. Where it meets the looping Mississippi, it leaves the Kentucky Bend as an exclave.",
+        "summary": "West of the Tennessee River the line follows an 1819 survey meant to be 36°30′, which wanders from about 600 to 3,000 feet off it. Where it meets the looping Mississippi, it leaves the Kentucky Bend as an exclave.",
         "points": [
           "The Chickasaw gave up their land between the Tennessee and the Mississippi in the 1818 Jackson Purchase.",
-          "In 1819 Robert Alexander and Luke Munsell surveyed the true 36°30′ across it.",
+          "In 1819 Alexander and Munsell ran a line 'intended, and believed to be, on the parallel of 36° 30′.' Their starting point was 'too far south by some 600 feet,' and by Reelfoot Lake they were 'of the latitudinal line about 3,000 feet' north. They never marked it across the lake.",
+          "In 1859 a joint commission re-ran the line and marked it across Reelfoot Lake, 'a work never performed before.'",
           "The parallel crosses the Mississippi twice around a sharp meander, the New Madrid Bend.",
           "That leaves the 'Kentucky Bend', a piece of Kentucky reachable by land only through Tennessee."
         ],
+        "sources": ["https://archive.org/details/reportofcommissi00joi", "https://www.govinfo.gov/content/pkg/STATUTE-7/pdf/STATUTE-7-Pg192.pdf"],
         "tags": ["graticule", "surveying", "indian-removal", "river"],
-        "verify": "Who did the 1819 survey and when (Alexander and Munsell); the Jackson Purchase date (October 1818)."
+        "verify": "The surveyors' first names (Robert and Luke) aren't in the documents read. The Jackson Purchase treaty is dated October 19, 1818, 'east of Old Town' (7 Stat. 192)."
       }
     ]
   },

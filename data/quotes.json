@@ -802,5 +802,45 @@
     "agreements": [
       "missouri-statehood-1821"
     ]
+  },
+  {
+    "id": "stein-ky-east-irregular",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "109",
+    "text": "But in some areas, the mountains that make up the Appalachians are oriented in such a way that a line connecting their crests would have resulted in a boundary so irregular that the land would have been difficult to govern.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-ky-east-straight-line",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "110",
+    "text": "The boundary followed the crest of the Appalachians northeastward until arriving at a point where the mountaintops cease to be oriented in a northeasterly way. Here a straight line continues northeastward until reaching Tug Fork.",
+    "segments": [
+      "KY-VA"
+    ],
+    "agreements": [
+      "ky-va-boundary-1799"
+    ]
+  },
+  {
+    "id": "stein-ky-east-gap",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "109–110",
+    "text": "At its southeast corner, the Cumberland Gap provided a natural gateway to Kentucky.",
+    "segments": [
+      "KY-VA"
+    ],
+    "agreements": [
+      "ky-va-boundary-1799"
+    ]
+  },
+  {
+    "id": "stein-ky-south-chickasaw",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "112",
+    "text": "Chickasaw Indians lands bounded on the west by the Mississippi River, on the north and east by the Tennessee River, and on the south by the Mississippi state line",
+    "segments": [],
+    "agreements": []
   }
 ]
