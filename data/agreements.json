@@ -454,8 +454,11 @@
     "date": "1629-11-07",
     "type": "charter",
     "summary": "John Mason and Ferdinando Gorges split their joint grant at the Piscataqua River. Mason's half became New Hampshire, and Gorges's half became the Province of Maine.",
-    "sources": [],
-    "reviewed": null
+    "sources": [
+      "https://publications.newberry.org/ahcb/documents/ME_Consolidated_Chronology.htm"
+    ],
+    "reviewed": null,
+    "verify": "Secondary only (Newberry atlas): the 1629 act was the Council for New England's grant to Mason, made after Mason and Gorges divided their land."
   },
   {
     "id": "nh-maine-line-1740",
@@ -463,8 +466,12 @@
     "date": "1740-04-09",
     "type": "court_case",
     "summary": "George II's Privy Council settled New Hampshire's boundaries with Massachusetts, which then governed Maine. In the south it set a line three miles north of the Merrimack, then due west. In the east it confirmed the Piscataqua and Salmon Falls rivers, then a line running north, two degrees westerly. New Hampshire got far more land than it had asked for.",
-    "sources": [],
-    "reviewed": null
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/USREPORTS-434/pdf/USREPORTS-434-1.pdf",
+      "https://www.law.cornell.edu/supremecourt/text/426/363"
+    ],
+    "reviewed": null,
+    "verify": "'New Hampshire got far more land than it had asked for' has no source here. The Newberry atlas dates the decision to August 5, 1740; the Supreme Court decree says April 9, 1740."
   },
   {
     "id": "new-hampshire-v-maine-1976",
@@ -472,7 +479,10 @@
     "date": "1977-10-03",
     "type": "court_case",
     "summary": "Over the 1976–77 cases, the Supreme Court entered a consent decree, based on the 1740 royal order, that set the boundary in Portsmouth Harbor and offshore. In 2001, when New Hampshire tried to claim the Portsmouth Naval Shipyard, the court held that judicial estoppel barred the claim.",
-    "sources": [],
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/426/363",
+      "https://www.govinfo.gov/content/pkg/USREPORTS-434/pdf/USREPORTS-434-1.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -481,7 +491,9 @@
     "date": "1820-03-15",
     "type": "act",
     "summary": "Maine split from Massachusetts and was admitted as a free state, paired with Missouri as a slave state, which kept the balance in the Senate.",
-    "sources": [],
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg544.pdf"
+    ],
     "reviewed": null
   },
   {
@@ -817,8 +829,10 @@
     "name": "Webster–Ashburton Treaty",
     "date": "1842-08-09",
     "type": "treaty",
-    "summary": "Settled the Maine–New Brunswick dispute that had led to the Aroostook War. It kept the old, inaccurate survey of the 45th parallel and fixed the boundary from Lake Superior to Lake of the Woods.",
-    "sources": [],
+    "summary": "Settled the Maine–New Brunswick dispute that had led to the Aroostook War. It kept the old, inaccurate survey of the 45th parallel and fixed the boundary from Lake Superior to Lake of the Woods. Maine and Massachusetts were paid $300,000 'in equal moieties, on account of their assent to the line of boundary.'",
+    "sources": [
+      "https://avalon.law.yale.edu/19th_century/br-1842.asp"
+    ],
     "reviewed": null
   },
   {
@@ -826,8 +840,10 @@
     "name": "King of the Netherlands' award",
     "date": "1831-01-10",
     "type": "court_case",
-    "summary": "King William I, acting as arbitrator, said the 1783 'highlands' couldn't be found on the ground and proposed splitting the land. The United States rejected the award.",
-    "sources": [],
+    "summary": "King William I of the Netherlands, as arbitrator, found that 'the vague and not sufficiently determinate stipulations of the Treaty of 1783' did not let him award either side's line, and that the facts 'could not be further elucidated by means of fresh topographical investigation.' He proposed a compromise line. The US minister protested, and in June 1832 the Senate resolved that the award was not obligatory.",
+    "sources": [
+      "https://archive.org/details/historyanddiges02statgoog"
+    ],
     "reviewed": null
   },
   {
@@ -836,7 +852,9 @@
     "date": "1794-11-19",
     "type": "treaty",
     "summary": "Set up joint commissions to settle disputes left by the 1783 treaty. In 1798 the St. Croix commission identified the Schoodic as the true St. Croix by finding the remains of Champlain's 1604 settlement.",
-    "sources": [],
+    "sources": [
+      "https://avalon.law.yale.edu/18th_century/jay.asp"
+    ],
     "reviewed": null
   },
   {
@@ -865,7 +883,9 @@
     "date": "1814-12-24",
     "type": "treaty",
     "summary": "Ended the War of 1812, restored the borders from before the war, and set up commissions to settle the boundary through the St. Lawrence, the Great Lakes and Maine.",
-    "sources": [],
+    "sources": [
+      "https://avalon.law.yale.edu/19th_century/ghent.asp"
+    ],
     "reviewed": null
   },
   {
@@ -2341,7 +2361,9 @@
     "date": "1975-03-17",
     "type": "court_case",
     "summary": "Rejected the Atlantic states' claims, based on colonial charters, to the seabed beyond 3 miles.",
-    "sources": [],
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/420/515"
+    ],
     "reviewed": null
   },
   {
@@ -2424,7 +2446,9 @@
     "date": "2001-05-29",
     "type": "court_case",
     "summary": "Under judicial estoppel, New Hampshire couldn't claim the Portsmouth Naval Shipyard island after taking the opposite position in 1976.",
-    "sources": [],
+    "sources": [
+      "https://www.law.cornell.edu/supremecourt/text/532/742"
+    ],
     "reviewed": null
   },
   {
@@ -2433,8 +2457,9 @@
     "date": "1984-10-12",
     "type": "court_case",
     "summary": "A chamber of the International Court of Justice drew the US–Canada maritime boundary in the Gulf of Maine, splitting Georges Bank.",
-    "verify": "The date.",
-    "sources": [],
+    "sources": [
+      "https://www.icj-cij.org/case/67"
+    ],
     "reviewed": null
   },
   {
@@ -3037,6 +3062,64 @@
     "summary": "Final decree fixing a line 3 geographic miles seaward of the coastline, to 'remain in effect for all purposes relevant to the Submerged Lands Act' until superseded by a later decree or agreement.",
     "sources": [
       "https://www.law.cornell.edu/supremecourt/text/452/726"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "st-croix-declaration-1798",
+    "name": "St. Croix River declaration",
+    "date": "1798-10-25",
+    "type": "court_case",
+    "summary": "The three commissioners appointed under Article 5 of the Jay Treaty (Thomas Barclay, David Howell and Egbert Benson) declared, at Providence, the Schoodiac to be the river 'truly intended under the name of the River Saint Croix.' They put its mouth at Joe's Point in Passamaquoddy Bay and its source at the head of the northern branch, the Chiputnaticook, by a yellow birch hooped with iron.",
+    "sources": [
+      "https://archive.org/details/historyanddiges02statgoog"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "passamaquoddy-islands-1817",
+    "name": "Passamaquoddy Bay islands decision",
+    "date": "1817-11-24",
+    "type": "court_case",
+    "summary": "The two commissioners appointed under Article 4 of the Treaty of Ghent decided that Moose, Dudley and Frederick islands belong to the United States, and that all the other islands in Passamaquoddy Bay, and Grand Menan, belong to Britain.",
+    "verify": "The date and the commissioners' names (Thomas Barclay and John Holmes) are from the report; the decision text read doesn't show them.",
+    "sources": [
+      "https://archive.org/details/historyanddiges02statgoog"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "boundary-treaty-1908",
+    "name": "Canadian boundary treaty of 1908",
+    "date": "1908-04-11",
+    "type": "treaty",
+    "summary": "Provided for more completely defining and marking the US–Canada boundary, section by section. For Maine, commissioners were to mark the line through Passamaquoddy Bay, chart the St. Croix, and repair and add monuments on the 1842 line; for the St. John, it notes the 1842 commissioners' joint report of June 28, 1847.",
+    "verify": "Proclaimed July 1, 1908. The Michigan, Minnesota and Montana checks also cite it; their articles (IV–VII) aren't summarized here yet.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-35/pdf/STATUTE-35-Pg2003.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "passamaquoddy-treaty-1910",
+    "name": "Passamaquoddy Bay boundary treaty",
+    "date": "1910-05-21",
+    "type": "treaty",
+    "summary": "Fixed the US–Canada line 'in Passamaquoddy Bay and to the middle of Grand Manan Channel,' the part the 1908 commissioners had left unsettled.",
+    "verify": "Proclaimed September 3, 1910.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/STATUTE-36/pdf/STATUTE-36-Pg2477.pdf"
+    ],
+    "reviewed": null
+  },
+  {
+    "id": "province-of-maine-1639",
+    "name": "Royal grant of the Province of Maine to Ferdinando Gorges",
+    "date": "1639-04-03",
+    "type": "charter",
+    "summary": "Charles I granted Gorges the land from the entrance of Piscataqua Harbor up the Piscataqua and the Newichewanocke (Salmon Falls) to its head, then northwest 120 miles; and along the coast to the Sagadahoc and up the Kennebec to its head, then northwest 120 miles from the Sagadahoc's mouth, with a line across land joining the two 120-mile ends.",
+    "sources": [
+      "https://avalon.law.yale.edu/17th_century/me02.asp"
     ],
     "reviewed": null
   }

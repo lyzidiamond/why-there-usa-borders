@@ -874,5 +874,59 @@
     "text": "At the time, there were a few areas of recent settlement by Americans on the Louisiana side of the Mississippi River opposite present-day Natchez and extending up to present-day Vicksburg. Farther down the Mississippi and in the bayous feeding the Gulf of Mexico, there were the French residents who constituted the bulk of the population. Newer French settlements extended up the Mississippi River to Baton Rouge and up the Red River. In addition, some Irish and German settlements had sprouted in the region of the Ouachita River. Taken together, these settlements extended to about 32°30′. By locating the northern border of Louisiana at the 33rd parallel, Congress was acting in accord with Jefferson's philosophy on the boundaries of states. At 33 degrees, Louisiana's northern border provided a bit of room for growth, while at the same time keeping the state small enough to secure the autonomy of the primarily French population.",
     "segments": [],
     "agreements": []
+  },
+  {
+    "id": "stein-me-west-piscataqua",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "120",
+    "text": "As dividing lines go, the Piscataqua doesn't extend very far inland, but in 1629 Europeans didn't either, so the boundary served its purpose.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-me-west-1737",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "122",
+    "text": "In 1737, the king's Privy Council ruled in favor of New Hampshire's claim that its boundary with Maine was (as before) the Piscataqua River to the Salmon Falls River, but that now the line from the headwaters of the Salmon Falls River was to run 'north two degrees west til 120 miles were finished.'",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-me-west-not-north",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "123",
+    "text": "Why not just north? The problem with 'just north' is that the earth is not flat. If this boundary were truly due north, its line would appear curved on a flat map. To compensate, boundaries were often stipulated as some few number of degrees east or west of north.",
+    "segments": [],
+    "agreements": []
+  },
+  {
+    "id": "stein-me-1639-kennebec",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "121",
+    "text": "Maine's eastern border was the Kennebec River from the point where it empties into the sea to a point 120 miles upstream. Maine's northern border was then formed by connecting the two inland points of these eastern and western lines.",
+    "segments": [],
+    "agreements": [
+      "province-of-maine-1639"
+    ]
+  },
+  {
+    "id": "stein-me-north-highlands",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "123",
+    "text": "over which highlands divide the rivers flowing to the St. Lawrence from those flowing to the Atlantic",
+    "segments": [
+      "ME-CAN-highlands"
+    ],
+    "agreements": [
+      "webster-ashburton-1842"
+    ]
+  },
+  {
+    "id": "stein-me-1842-access",
+    "source": "Mark Stein, How the States Got Their Shapes",
+    "page": "124–125",
+    "text": "The compromised boundary calmed British and Canadian fears by providing sufficient overland access to Quebec and Montreal. And Maine acquired access to the upper reaches of the St. John River.",
+    "segments": [],
+    "agreements": []
   }
 ]

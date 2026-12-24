@@ -22,18 +22,15 @@
           "type": "river",
           "name": "Piscataqua and Salmon Falls rivers"
         },
-        "agreements": [
-          "mason-gorges-division-1629",
-          "nh-maine-line-1740",
-          "new-hampshire-v-maine-1976"
-        ],
+        "agreements": ["mason-gorges-division-1629", "nh-maine-line-1740", "new-hampshire-v-maine-1976", "new-hampshire-v-maine-2001", "province-of-maine-1639"],
         "established": "1740",
-        "summary": "The Piscataqua and Salmon Falls rivers have divided New Hampshire from Maine since John Mason and Ferdinando Gorges split their grant in 1629.",
+        "summary": "The Piscataqua and Salmon Falls rivers divide New Hampshire from Maine. The Piscataqua was the line between John Mason's and Ferdinando Gorges's lands from 1629, and a 1740 royal order fixed the full river line.",
         "points": [
           "Mason took the land southwest of the Piscataqua (New Hampshire), and Gorges took the land to the northeast (Maine).",
           "Massachusetts absorbed Maine and for decades governed New Hampshire too, until New Hampshire became a royal province in 1679.",
-          "The king in council confirmed the river line on April 9, 1740.",
-          "In the 1970s a consent decree settled the harbor and offshore line. In 2001 the Supreme Court rejected New Hampshire's claim to the Portsmouth Naval Shipyard on Seavey's Island."
+          "On April 9, 1740 the King in Council adopted a 1737 commission's decision without change. It ran the line 'up the Middle of the River into the River of Newichwannock (part of which is now called Salmon Falls) and thro the Middle of the same to the furthest Head thereof.'",
+          "A 1977 consent decree fixed the line in Portsmouth Harbor and out to the Isles of Shoals, reading 'Middle of the River' as 'the middle of the main channel of navigation.' In 2001 the Supreme Court barred New Hampshire's claim to the whole river, including the Portsmouth Naval Shipyard on Seavey Island, because the state had taken the opposite position in the 1970s. The Court didn't rule on the history.",
+          "The 1639 royal grant of the Province of Maine to Gorges already ran its western line 'att the entrance of Pascataway Harbor and soe to passe upp the same into the River of Newichewanocke and through the same unto the furthest heade thereof.' The 1740 order used nearly the same words."
         ],
         "narrative": "The southern part of this border is one of the oldest lines in the country. In 1622 the Council for New England granted the land between the Merrimack and Kennebec rivers to two men, Captain John Mason and Sir Ferdinando Gorges. In 1629 they split it. Mason took the land southwest of the Piscataqua River and named it New Hampshire, after his home county of Hampshire in England. Gorges took the land to the northeast, which became the Province of Maine. Their deal made the Piscataqua and its upper branch, the Salmon Falls River, the dividing line, and it has stayed that way for almost 400 years.\n\nThe rest of the history was messier. Massachusetts Bay absorbed Maine's settlements in the 1650s, and from 1641 to 1679 it controlled New Hampshire as well. When the Crown made New Hampshire a separate royal province in 1679, the Piscataqua went back to being a line between two colonies. Massachusetts wanted to push the line north and west. In 1740 the king in council confirmed the rivers as the boundary.\n\nThe tidal mouth of the river was argued over long after Maine became a state in 1820. The Portsmouth Naval Shipyard, despite the name, sits on Seavey's Island, which is on the Maine side of the harbor. New Hampshire took Maine to the Supreme Court twice, first over lobster grounds (settled by a consent decree in 1976–77 based on the 1740 order) and then over the shipyard itself. In 2001 the court dismissed New Hampshire's claim, ruling that the state couldn't take back the position it had agreed to in 1976.",
         "tags": [
@@ -43,11 +40,8 @@
           "boundary-dispute",
           "supreme-court"
         ],
-        "verify": "Unconfirmed: the dates of the 1622 grant and 1629 division; Massachusetts' control of NH from 1641 to 1679.",
-        "sources": [
-          "https://en.wikipedia.org/wiki/New_Hampshire_v._Maine",
-          "https://www.govinfo.gov/content/pkg/USREPORTS-434/pdf/USREPORTS-434-1.pdf"
-        ]
+        "verify": "Secondary only (Newberry atlas): the grant of August 20, 1622, Mason's grant of November 7, 1629, Massachusetts taking over New Hampshire on June 14, 1641, and New Hampshire becoming a royal province on September 18, 1679. The Newberry atlas dates the 1740 decision to August 5, 1740; the Supreme Court decree says April 9, 1740.",
+        "sources": ["https://en.wikipedia.org/wiki/New_Hampshire_v._Maine", "https://www.govinfo.gov/content/pkg/USREPORTS-434/pdf/USREPORTS-434-1.pdf", "https://www.law.cornell.edu/supremecourt/text/426/363", "https://www.law.cornell.edu/supremecourt/text/532/742", "https://publications.newberry.org/ahcb/documents/ME_Consolidated_Chronology.htm", "https://avalon.law.yale.edu/17th_century/me02.asp"]
       },
       {
         "segment_id": "ME-NH-north-line",
@@ -59,17 +53,15 @@
           "type": "survey_line",
           "name": "Line 'north, two degrees westerly' from the head of the Salmon Falls River"
         },
-        "agreements": [
-          "nh-maine-line-1740",
-          "maine-statehood-1820"
-        ],
+        "agreements": ["nh-maine-line-1740", "maine-statehood-1820", "province-of-maine-1639"],
         "established": "1740",
         "summary": "North of the Salmon Falls River's source, the 1740 royal decision drew a straight line 'north, two degrees westerly', a bearing that comes from colonial compass surveying.",
         "points": [
-          "The April 9, 1740 decree ran the line from the head of the Salmon Falls River 'north, two degrees westerly'.",
+          "The April 9, 1740 order ran the line from the head of the Salmon Falls River 'North two Degrees Westerly until One Hundred and Twenty Miles be finished from the Mouth of Piscataqua Harbour … or until it meets with His Majestys other Governments.'",
           "The bearing reflects compass surveying in the 1700s, when magnetic north was several degrees west of true north.",
           "The line runs through the White Mountains, and few people lived along it.",
-          "When Maine split from Massachusetts in 1820, paired with Missouri in the Missouri Compromise, the line became a state border without any change."
+          "When Maine split from Massachusetts in 1820, paired with Missouri in the Missouri Compromise, the line became a state border without any change.",
+          "The 120 miles also come from the 1639 grant, which ran the line from the head of the Newichewanocke 'Northwestwards till one hundred and twenty miles bee finished.' The 1740 order kept the length but changed the direction to 'North two Degrees Westerly.'"
         ],
         "narrative": "Above the source of the Salmon Falls River, at Great East Lake, the rivers stop helping and the border becomes a straight line running almost exactly north into the White Mountains. That line goes back to the same 1740 royal decision that ended New Hampshire's long boundary fights with Massachusetts, which then governed Maine. The king's council ordered the line to run from the head of the Salmon Falls River 'north, two degrees westerly' until it reached the edge of British territory.\n\nThe 'two degrees westerly' tells you how colonial surveyors worked. They used magnetic compasses, and in eighteenth-century New England a compass pointed several degrees west of true north. A bearing tied to the compass, or corrected for it, sets a line's angle for good, even after the magnetic field has moved and the original markers have rotted away. The tilt you can see on a modern map is a record of that early survey method.\n\nMost of the line runs through forest and mountains, past the Presidential Range, and few people lived along it for most of its history. When Maine split from Massachusetts in 1820, as part of the Missouri Compromise, which paired Maine as a free state with Missouri as a slave state, the old provincial line became a state border without any change. Later surveys in the 1800s re-marked it with granite posts.",
         "tags": [
@@ -78,10 +70,8 @@
           "slavery",
           "congressional-equality"
         ],
-        "verify": "Unconfirmed: that the head of the Salmon Falls is at Great East Lake; when the line was re-marked.",
-        "sources": [
-          "https://www.govinfo.gov/content/pkg/USREPORTS-434/pdf/USREPORTS-434-1.pdf"
-        ]
+        "verify": "Unconfirmed: that the head of the Salmon Falls is at Great East Lake; when the line was re-marked. 'Few people lived along it' (point 3) is from memory.",
+        "sources": ["https://www.govinfo.gov/content/pkg/USREPORTS-434/pdf/USREPORTS-434-1.pdf", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg544.pdf", "https://www.law.cornell.edu/supremecourt/text/426/363", "https://avalon.law.yale.edu/17th_century/me02.asp"]
       }
     ]
   },
@@ -958,17 +948,14 @@
           "type": "ridge",
           "name": "The 'highlands' dividing St. Lawrence and Atlantic watersheds"
         },
-        "agreements": [
-          "treaty-of-paris-1783",
-          "webster-ashburton-1842"
-        ],
+        "agreements": ["treaty-of-paris-1783", "webster-ashburton-1842", "treaty-of-ghent-1814", "netherlands-arbitration-1831", "boundary-treaty-1908"],
         "established": "1842-08-09",
         "summary": "The 1783 Treaty of Paris put Maine's northern edge on vaguely described 'highlands'. The 1842 Webster–Ashburton Treaty kept the actual watershed along this stretch.",
         "points": [
           "The treaty described the line as the 'highlands which divide those rivers that empty themselves into the river St. Lawrence, from those which fall into the Atlantic Ocean'.",
           "In much of the area there is no clear ridge, only low hills, bogs and lakes.",
-          "The United States and Britain claimed very different 'highlands', leaving about 12,000 square miles in dispute.",
-          "On this stretch, from the New Hampshire corner northeast, the 1842 treaty follows the actual watershed."
+          "The United States and Britain claimed very different 'highlands', leaving 12,027 square miles in dispute, by Webster's estimate.",
+          "On this stretch the 1842 treaty runs 'down along the said highlands which divide the waters which empty themselves into the river Saint Lawrence from those which fall into the Atlantic Ocean, to the head of Hall's Stream.'"
         ],
         "narrative": "The 1783 Treaty of Paris drew the northern boundary of Maine, then part of Massachusetts, in words rather than on a map. It ran along 'the highlands which divide those rivers that empty themselves into the river St. Lawrence, from those which fall into the Atlantic Ocean'. The negotiators in Paris had never seen this country, and the words described something that doesn't really exist. There's no single ridge, only a confusing area of low hills, bogs and lakes where the watersheds meet.\n\nWhere were the highlands? Americans pointed to a line far to the north, close to the St. Lawrence. The British pointed to a line far to the south, near Mars Hill, which would have given them a direct route for a road and later a railway from Halifax to Quebec that didn't pass through American land. The 12,000 or so square miles in between were claimed by both sides for nearly 60 years.\n\nAlong the stretch from the New Hampshire corner northeast toward the Canadian town of Saint-Zacharie, the Webster–Ashburton Treaty of 1842 kept the treaty's idea and followed the actual watershed between rivers that flow north to the St. Lawrence and rivers that flow south to the Atlantic. Today the line runs through commercial timberland and the headwaters of the Kennebec and Chaudière, and it's crossed by a handful of logging roads. The watershed is there, but the land is so flat in places that it's hard to see.",
         "tags": [
@@ -978,9 +965,7 @@
           "boundary-dispute"
         ],
         "verify": "",
-        "sources": [
-          "https://history.state.gov/milestones/1830-1860/webster-treaty"
-        ]
+        "sources": ["https://history.state.gov/milestones/1830-1860/webster-treaty", "https://avalon.law.yale.edu/19th_century/br-1842.asp", "https://archive.org/details/historyanddiges02statgoog"]
       },
       {
         "segment_id": "ME-CAN-1842-lines",
@@ -992,15 +977,12 @@
           "type": "survey_line",
           "name": "Webster–Ashburton compromise lines (Southwest Branch of the St. John to Lake Pohenagamook)"
         },
-        "agreements": [
-          "webster-ashburton-1842",
-          "netherlands-arbitration-1831"
-        ],
+        "agreements": ["webster-ashburton-1842", "netherlands-arbitration-1831"],
         "established": "1842-08-09",
         "summary": "Straight compromise lines from the 1842 Webster–Ashburton Treaty, which ended the Aroostook War by splitting the disputed land.",
         "points": [
-          "In 1831 the King of the Netherlands, acting as arbitrator, proposed a split. The United States rejected it.",
-          "In 1838–39 lumbermen clashed in the Aroostook Valley, both sides sent militia, and Winfield Scott was sent to calm things down. No one was killed in battle.",
+          "In 1831 the King of the Netherlands, as arbitrator, found that 'the vague and not sufficiently determinate stipulations of the Treaty of 1783' did not let him award either side's line, and proposed a compromise line. The US minister protested, and in June 1832 the Senate resolved, 35 to 8, that the award 'was not obligatory.'",
+          "In 1838–39 a Maine land agent sent 'to arrest British subjects who were cutting the fine timber' on the Aroostook was seized and jailed by New Brunswick, both sides armed, and General Scott was sent to calm things down.",
           "Daniel Webster won over Maine partly with an old 'red line' map that seemed to support Britain's claim.",
           "The United States got about 7,015 square miles and Britain about 5,012, including its route from Halifax to Quebec."
         ],
@@ -1010,12 +992,8 @@
           "surveying",
           "boundary-dispute"
         ],
-        "verify": "",
-        "sources": [
-          "https://history.state.gov/milestones/1830-1860/webster-treaty",
-          "https://en.wikipedia.org/wiki/Aroostook_War",
-          "https://bigthink.com/?p=73611"
-        ]
+        "verify": "The first name Winfield and that no one was killed in battle are from memory (Moore says 'General Scott').",
+        "sources": ["https://history.state.gov/milestones/1830-1860/webster-treaty", "https://en.wikipedia.org/wiki/Aroostook_War", "https://bigthink.com/?p=73611", "https://avalon.law.yale.edu/19th_century/br-1842.asp", "https://archive.org/details/historyanddiges02statgoog"]
       },
       {
         "segment_id": "ME-CAN-st-john",
@@ -1027,14 +1005,12 @@
           "type": "river",
           "name": "St. Francis and St. John rivers"
         },
-        "agreements": [
-          "webster-ashburton-1842"
-        ],
+        "agreements": ["webster-ashburton-1842"],
         "established": "1842-08-09",
         "summary": "The 1842 treaty used the St. Francis and St. John rivers, which split the Acadian Madawaska community between two countries.",
         "points": [
           "French-speaking Acadians, displaced by the British in the 1750s, settled on both banks of the upper St. John.",
-          "The treaty put the line down the river, which divided parishes and families.",
+          "The treaty put the line 'up the middle of the main channel of the said river St. John, to the mouth of the river St. Francis.' Its Article IV confirmed existing land grants and possessory claims on both sides.",
           "Madawaska, Maine and Edmundston, New Brunswick still share language and family ties, and the area's people still joke about the 'Republic of Madawaska'.",
           "Maine wanted the Aroostook timber south of the river, and Britain wanted land to the north for its military road."
         ],
@@ -1045,7 +1021,7 @@
           "boundary-dispute"
         ],
         "verify": "Unconfirmed: when the Acadians settled the upper St. John; the 'Republic of Madawaska' name.",
-        "sources": []
+        "sources": ["https://avalon.law.yale.edu/19th_century/br-1842.asp"]
       },
       {
         "segment_id": "ME-CAN-north-line",
@@ -1057,16 +1033,12 @@
           "type": "meridian",
           "name": "Line due north from the source of the St. Croix River ('Monument Line')"
         },
-        "agreements": [
-          "treaty-of-paris-1783",
-          "jay-treaty-1794",
-          "webster-ashburton-1842"
-        ],
+        "agreements": ["treaty-of-paris-1783", "jay-treaty-1794", "webster-ashburton-1842", "treaty-of-ghent-1814", "st-croix-declaration-1798", "boundary-treaty-1908"],
         "established": "1798",
         "summary": "The 1783 treaty's line 'due north' from the source of the St. Croix, a straight line of about 78 miles (125 km) through Aroostook County.",
         "points": [
           "The Treaty of Paris ran the line due north from the St. Croix's source to the highlands.",
-          "A Jay Treaty commission identified the source in the 1790s, and the line was surveyed and re-marked in the 1800s.",
+          "The 1798 St. Croix declaration fixed the source. Surveyors under the Treaty of Ghent ran an 'exploring line' due north in 1817 and 1818. The 1842 treaty adopted it ('thence, north, following the exploring line run and marked by the Surveyors of the two Governments in the years 1817 and 1818'), and commissioners marked it, reporting on June 28, 1847. The 1908 treaty provided for repairing and replacing its monuments.",
           "Errors in the hand survey left small, permanent bends in the line.",
           "Aroostook potato country lies to the west, with border towns such as Houlton and Fort Fairfield."
         ],
@@ -1076,8 +1048,8 @@
           "graticule",
           "surveying"
         ],
-        "verify": "Unconfirmed: when the 'due north' line was surveyed.",
-        "sources": []
+        "verify": "The 'small, permanent bends' (point 3) and the Aroostook towns (point 4) are from memory.",
+        "sources": ["https://avalon.law.yale.edu/19th_century/br-1842.asp", "https://avalon.law.yale.edu/19th_century/ghent.asp", "https://www.govinfo.gov/content/pkg/STATUTE-35/pdf/STATUTE-35-Pg2003.pdf"]
       },
       {
         "segment_id": "ME-CAN-st-croix",
@@ -1089,10 +1061,7 @@
           "type": "river",
           "name": "St. Croix River and the Chiputneticook Lakes"
         },
-        "agreements": [
-          "treaty-of-paris-1783",
-          "jay-treaty-1794"
-        ],
+        "agreements": ["treaty-of-paris-1783", "jay-treaty-1794", "st-croix-declaration-1798"],
         "established": "1798",
         "summary": "The 1783 treaty began the boundary at the St. Croix River, but which river that meant had to be settled by archaeology in 1797.",
         "points": [
@@ -1100,7 +1069,8 @@
           "The Jay Treaty of 1794 created a joint commission to decide.",
           "In 1797 a team led by Robert Pagan, using Champlain's maps, found the remains of Champlain's 1604 settlement on an island in the Schoodic.",
           "St. Croix Island is now an international historic site shared by both countries.",
-          "Calais, Maine and St. Stephen, New Brunswick face each other across the lower river."
+          "Calais, Maine and St. Stephen, New Brunswick face each other across the lower river.",
+          "On October 25, 1798, at Providence, the commission declared the river's mouth to be 'in Passamaquoddy Bay, at a point of land called Joe's Point,' and its source at the head of the northern branch, the Chiputnaticook, by a yellow birch 'hooped with iron' and marked by the surveyors in 1797. The declaration gives no reasons."
         ],
         "narrative": "The 1783 Treaty of Paris made the St. Croix River the starting point of the boundary between the United States and British Nova Scotia (later New Brunswick). But nobody in the area could agree on which river was the St. Croix. The British said it was the Magaguadavic, farther west. The Americans said it was the Schoodic, farther east. The difference was hundreds of square miles.\n\nThe Jay Treaty of 1794 created one of the first international arbitration commissions to settle the question. The commissioners decided by archaeology. Samuel de Champlain had named the river in 1604 and built a short-lived French settlement on an island in it. In 1797 investigators led by Robert Pagan used Champlain's maps and dug on an island in the Schoodic and found the foundations of Champlain's buildings. That proved the Schoodic was Champlain's St. Croix, and the commission declared it the boundary in 1797–98.\n\nSt. Croix Island, where Champlain's men spent a brutal winter and nearly half died of scurvy, is now an international historic site, managed by both countries. It's one of the oldest European settlements in North America north of Florida. The river's lower course runs past Calais, Maine and St. Stephen, New Brunswick. The two towns are so close that during the War of 1812 they reportedly lent each other gunpowder for Fourth of July celebrations.",
         "tags": [
@@ -1108,11 +1078,8 @@
           "river",
           "boundary-dispute"
         ],
-        "verify": "Unconfirmed: the Calais/St. Stephen gunpowder story; the scurvy death toll.",
-        "sources": [
-          "https://www.nps.gov/sacr/learn/historyculture/saint-croix-island-timeline.htm",
-          "https://www.nps.gov/articles/000/saint-croix-island-settlement.htm"
-        ]
+        "verify": "Unconfirmed: that St. Croix Island is an international historic site shared by both countries (the NPS timeline page couldn't be reached).",
+        "sources": ["https://www.nps.gov/sacr/learn/historyculture/saint-croix-island-timeline.htm", "https://www.nps.gov/articles/000/saint-croix-island-settlement.htm", "https://avalon.law.yale.edu/18th_century/paris.asp", "https://avalon.law.yale.edu/18th_century/jay.asp", "https://archive.org/details/historyanddiges02statgoog"]
       }
     ]
   },

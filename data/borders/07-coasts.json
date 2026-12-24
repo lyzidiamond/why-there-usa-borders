@@ -7,18 +7,19 @@
         "segment_id": "ME-coast",
         "anchor": [-69.5, 43.9],
         "physical": { "type": "coast", "name": "Gulf of Maine (Atlantic Ocean)" },
-        "agreements": ["submerged-lands-act-1953", "us-v-maine-1975", "new-hampshire-v-maine-1976", "gulf-of-maine-case-1984"],
+        "agreements": ["submerged-lands-act-1953", "us-v-maine-1975", "new-hampshire-v-maine-1976", "gulf-of-maine-case-1984", "passamaquoddy-islands-1817", "boundary-treaty-1908", "passamaquoddy-treaty-1910"],
         "established": "1953-05-22",
         "summary": "Maine's state waters end 3 nautical miles off its ragged, island-studded coast. In 1975 the Supreme Court rejected the Atlantic states' bid to own the seabed far beyond that.",
         "points": [
           "Glaciers drowned the river valleys here, leaving thousands of islands and thousands of miles of tidal shoreline.",
           "The Submerged Lands Act (1953) gave coastal states the seabed out to 3 nautical miles. Beyond that it is federal.",
-          "Maine led the Atlantic states in claiming the whole continental shelf, based on colonial charters. In United States v. Maine (1975), the Supreme Court said no.",
-          "The line at sea with New Hampshire was fixed in 1976, after the 'lobster war' of the early 1970s.",
+          "Maine and the other Atlantic states each claimed the seabed beyond 3 miles 'as successor in title to certain grantees of the Crown of England.' In United States v. Maine (March 17, 1975), the Supreme Court ruled for the United States.",
+          "The line at sea with New Hampshire was fixed by a consent decree in 1977. The case 'arose out of a dispute over lobster fishing in the seabed.'",
           "Out in the Gulf of Maine, the international line with Canada was set by the World Court in 1984. It splits the Georges Bank fishing grounds, and Machias Seal Island is still disputed."
         ],
+        "sources": ["https://www.law.cornell.edu/supremecourt/text/420/515", "https://www.law.cornell.edu/supremecourt/text/426/363", "https://www.govinfo.gov/content/pkg/USREPORTS-434/pdf/USREPORTS-434-1.pdf", "https://www.icj-cij.org/case/67", "https://www.govinfo.gov/content/pkg/STATUTE-36/pdf/STATUTE-36-Pg2477.pdf"],
         "tags": ["seaward-boundary", "supreme-court", "boundary-dispute", "industry"],
-        "verify": "The tidal shoreline length (about 3,500 mi); the 1984 ICJ chamber decision date (October 12, 1984)."
+        "verify": "The tidal shoreline length (about 3,500 mi); that Machias Seal Island is still disputed (from memory)."
       }
     ]
   },
